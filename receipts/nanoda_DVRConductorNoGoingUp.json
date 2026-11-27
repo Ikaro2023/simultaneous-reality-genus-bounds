@@ -1,0 +1,13 @@
+{
+  "export_file_path": "C:\\Users\\OFFICE3\\.gemini\\antigravity\\scratch\\grand_goal_20261125\\W3_clean_formal_spinoffs\\global_conductor_genus_oss\\DVRConductorNoGoingUp.export",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_to_stdout": false
+}

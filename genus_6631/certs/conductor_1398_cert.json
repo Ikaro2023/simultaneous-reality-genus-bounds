@@ -1,0 +1,33 @@
+{
+  "p": 1000003,
+  "degree_bounds_checked": {
+    "deg_R_ell_bar": 234,
+    "deg_R_D0": 12,
+    "D0_divides_ell_bar": true,
+    "deg_R_ell_over_D0": 222,
+    "deg_R_Nt_red": 1168,
+    "deg_R_Ns_red": 1172,
+    "deg_R_cleared_t": 1390,
+    "deg_R_cleared_tau_sigma": 1394,
+    "lagrange_bound_t": 1393,
+    "lagrange_bound_tau_sigma": 1397,
+    "deg_b_max": 268
+  },
+  "full_fiber_verification": {
+    "required_slices_exceeding_1397": 1398,
+    "verified_full_slices": 1398,
+    "first_slice_r": 30,
+    "last_slice_r": 1427,
+    "skipped_slices_count": 0,
+    "skipped_slices": [],
+    "total_irreducible_factor_fields_verified": 8479,
+    "total_geometric_sheets_verified": 376062,
+    "t_interpolation_points": 32,
+    "all_slices_exact_CRT_field_decomposition": true,
+    "all_factor_fields_gcd_S1_S2_eq_t_minus_tb_sq": true,
+    "all_factor_fields_distinct_2plus2_eigenvalues": true,
+    "all_factor_fields_spectral_projector_tau_sigma_exact": true,
+    "accepted_slices_sha256": "37899543c5d90ad62e8931b2541e1cbf59b52c500c65b29bbe08d7e2170c63ae"
+  },
+  "all_passed": true
+}

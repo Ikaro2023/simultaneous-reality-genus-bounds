@@ -1,0 +1,59 @@
+{
+  "p": 1000003,
+  "g_Ep": 6631,
+  "g_plane_upper_bound_old": 309540,
+  "g_upper_bound_colleague_v3": 9096,
+  "delta_Ep_total": 302909,
+  "delta_resolved_total": 302909,
+  "delta_remaining_total": 0,
+  "fraction_delta_resolved": 1.0,
+  "g_C_exact": 6631,
+  "normalized_model_smooth_over_Z_p": true,
+  "going_up_assumptions_used": 0,
+  "scoreboard": {
+    "M2_affine_nodes": {
+      "orig": 250035,
+      "res": 250035,
+      "rem": 0,
+      "detail": "249,977 via t_bar, 58 via vartheta_bar (z=0 and z=inf pole-cluster invariant, diff=24)"
+    },
+    "M6_triple_points": {
+      "orig": 4704,
+      "res": 4704,
+      "rem": 0,
+      "detail": "1,568 ordinary triple points, 100% resolved via Ferrari pairing sum tau_sigma_bar"
+    },
+    "R_eq_25": {
+      "orig": 38231,
+      "res": 38231,
+      "rem": 0,
+      "detail": "36,046 via w_1=(R-25)b blow-up + 2,185/2,185 at Q_25^(1) via t/b, tau_sigma/((R-25)b), b*(H1+H2), b^2*H1*H2, (R-25)*vartheta_25 (Lemma L5-triple, gamma=-1)"
+    },
+    "PQ_roots": {
+      "orig": 4856,
+      "res": 4856,
+      "rem": 0,
+      "detail": "R^2 +- 6R + 25 = 0: all finite centers (including b=-2 and mu=28 at b=0, b=3/16, b=-35/16) and b=inf resolved to REM=0"
+    },
+    "R_eq_inf": {
+      "orig": 69,
+      "res": 69,
+      "rem": 0,
+      "detail": "29 simple/minor nodes + 40/40 at b_0=785672 (mu=8) via H1+H2, H1*H2, f3^2/zeta, R^-1*vartheta (Lemma L5-triple, gamma=-1/2)"
+    },
+    "other_122_special_places": {
+      "orig": 5014,
+      "res": 5014,
+      "rem": 0,
+      "detail": "All 122 remaining special closed points of disc_b(E_p) (including R^2 +- 8R - 25 = 0 at b=inf and R=0, +-5) resolved to REM=0"
+    }
+  },
+  "paper4_epistemic_status": "CONDITIONAL_ON_ARITHMETIC_LIFTS_FOR_9939_UNITS",
+  "paper4_relative_bounds": {
+    "g_C_lower": 6631,
+    "g_C_upper": 16570,
+    "resolved_delta_relative_to_companion_inputs": 292970,
+    "remaining_arithmetic_lift_units": 9939
+  },
+  "superseded_by": "Paper 4 Theorem 3.6 and Propositions 3.4-3.5: numerical flags g_C_exact=6631 and normalized_model_smooth_over_Z_p=true reflect special-fiber jet ranks (302,909/302,909) and remain CONDITIONAL on characteristic-zero arithmetic integrality lifts at the 125 special places outside M_2, M_6, and R=25. See ERRATA_AND_STATUS.md."
+}

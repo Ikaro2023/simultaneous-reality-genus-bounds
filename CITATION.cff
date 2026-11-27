@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite this release (Lean 4.33.1 formalization, FLINT/SymPy certificates, open-source genus verifier, and manuscript) using the metadata below. Code is licensed under Apache-2.0; the manuscript and documentation are licensed under CC-BY-4.0."
+title: "Genus Bounds, Symmetric Monodromy, Cover Rigidity, and Formal Algebraic Descent for the Curve of Simultaneous Reality"
+type: software
+authors:
+  - family-names: "Kadlec"
+    given-names: "Robert"
+    affiliation: "Masaryk University, Brno, Czech Republic"
+    email: "kadlecr@mail.muni.cz"
+    orcid: "https://orcid.org/0009-0003-9245-8130"
+version: "1.0.0"
+doi: "10.5281/zenodo.24559397"
+url: "https://doi.org/10.5281/zenodo.24559397"
+date-released: "2026-11-26"
+license:
+  - "Apache-2.0"
+  - "CC-BY-4.0"
+abstract: "Characteristic-zero genus bounds (6,631 <= g(C) <= 16,570, assuming Global Inputs (G1)-(G3) of [kadlec2026rw]), exact Q-factorization of ell(R) and full 1,398-slice CRT conductor proof, full symmetric monodromy S_269, smooth-cover and characteristic-zero cover rigidity via a semistable contracted-genus bound and Temkin's stable modification theorem, Castelnuovo-Severi bounds (d >= 26 for target genus at most 7), multi-checker Lean 4.33.1 algebraic descent (DVRConductorNoGoingUp.lean), and an auxiliary self-contained dual-route rational plane-curve genus verifier for the simultaneous-reality curve E(R,b)=0 of bidegree (1156, 269). Pure AI-generated research directed and supervised by Robert Kadlec."
+keywords:
+  - "algebraic curves"
+  - "arithmetic normalization"
+  - "genus bounds"
+  - "symmetric monodromy"
+  - "cover rigidity"
+  - "Lean 4"
+  - "formal algebraic descent"
+  - "plane curve genus"
+  - "pure AI-generated research"

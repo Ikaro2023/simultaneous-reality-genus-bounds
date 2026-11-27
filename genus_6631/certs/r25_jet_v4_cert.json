@@ -1,0 +1,30 @@
+{
+  "place": "R = 25",
+  "orig_total": 38231,
+  "blowup_1_w1_eq_Rm25_b": {
+    "deg_smooth": 203,
+    "delta_drop": 36046
+  },
+  "Q_25_1": {
+    "mu": 66,
+    "C_JET": 80,
+    "TOT_DIM": 5280,
+    "dim_A_I": 3095,
+    "delta_0": 2185,
+    "gain": 2185,
+    "remaining": 0,
+    "certified_generators": [
+      "t/b",
+      "tau_sigma/((R-25)*b)",
+      "b*(H_1+H_2)",
+      "b^2*H_1*H_2",
+      "(R-25)*vartheta_25"
+    ],
+    "char0_proof": "Unique surviving residue bar(u_t) = 25/39 + distinct reg jet values + Symbolic Lemma L5-triple (gamma = -1)"
+  },
+  "resolved_total": 38231,
+  "remaining_total": 0,
+  "elapsed_seconds": 171.65,
+  "paper4_epistemic_status": "SUPERSEDED_RESIDUE_CLAIM_REPAIRED_IN_PAPER4",
+  "superseded_by": "paper4_new_checks_cert.json (Proposition 3.5: unique-residue claim bar(u_t)=25/39 is FALSE on simple tangents lambda=982798,306247 giving 84186; 38,231/38,231 resolution relative to the global companion inputs is instead established across all 66 branches via 8 triple-pole + 58 regular-root branches and single integral separator S_25=t/b+(R-25)*vartheta_25)."
+}

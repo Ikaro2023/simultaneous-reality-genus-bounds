@@ -1,0 +1,3497 @@
+{
+  "PQ_roots": {
+    "orig": 4856,
+    "res": 4856,
+    "rem": 0,
+    "n_cluster_centers_certified": 48,
+    "cluster_certified_centers": [
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "gRc0^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "gRc0^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "t",
+          "wPQ",
+          "tauPQ",
+          "bmt*(H1+H2)",
+          "bmt/Ffer"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "t",
+          "wPQ",
+          "tauPQ",
+          "bmt*(H1+H2)",
+          "bmt/Ffer"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 2,
+        "orig": 72,
+        "res": 72,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=9"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "bmt/gR0^2",
+          "gR0/PQr_loc",
+          "gR0/wPQ"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 2,
+        "orig": 72,
+        "res": 72,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=9"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "bmt/gR0^2",
+          "gR0/PQr_loc",
+          "gR0/wPQ"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 12,
+        "gm": 2,
+        "orig": 132,
+        "res": 132,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=12"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "tau_Prem/Ffer",
+          "RP^2/discG",
+          "Ffer/gRc0",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "gR0/discG",
+          "gR0/wPQ",
+          "discG/wPQ",
+          "PQr_loc/Ffer",
+          "wPQ/gR0",
+          "f1*gR1/PQr_loc",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 21,
+        "gm": 2,
+        "orig": 126,
+        "res": 126,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=21"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "bmt*(H1+H2)",
+          "bmt^2/discG",
+          "f1*tshift/bmt"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 28,
+        "gm": 2,
+        "orig": 808,
+        "res": 808,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=28"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "Ffer/g25_0",
+          "Ffer/I",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "tbary*gR0/I",
+          "bmt*(H1+H2)",
+          "bmt^2*H1H2",
+          "bmt/discG",
+          "bmt^2/discG",
+          "bmt/Ffer^2",
+          "bmt*trA_k1",
+          "bmt*trA_k2",
+          "bmt*trA_k3",
+          "t*(H1+H2)",
+          "Psi1_t",
+          "t/discG",
+          "t/Ffer^2",
+          "t*trA_k1",
+          "t*trA_k2",
+          "t*trA_k3",
+          "t/bmt",
+          "bmt/t",
+          "gR0^2*gRc0*(H1+H2)",
+          "gR0^3*gRc0*(H1+H2)",
+          "gR0^4*gRc0^2*H1H2",
+          "bmt/gRc0",
+          "RQ^2*(tauP-f2)*Ffer/discG",
+          "f1*Ffer/gR0",
+          "bmt/gR0^2"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 28,
+        "gm": 2,
+        "orig": 360,
+        "res": 360,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=28"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^6*H1H2",
+          "discG^2*H1H2",
+          "Ffer/f0",
+          "Ffer/zt",
+          "Ffer/g25_0",
+          "discG/Ffer^2",
+          "tau_Prem/Ffer",
+          "RP^4/discG",
+          "tr_z0P2h",
+          "tr_z1P2h",
+          "tr_z2P2h",
+          "gRc0^2*H1H2",
+          "gR0^2*gRc0*(H1+H2)",
+          "bmt/gRc0",
+          "gRc1*RP^2/discG",
+          "gRc1*Ffer/gR0",
+          "gR0/Ffer",
+          "gR0^2/Ffer^2",
+          "gR0^3/PQr_loc",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "gRc0/discG"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 12,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 12,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "P=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 6, 1]",
+        "type": "binf",
+        "mu": 26,
+        "gm": 2,
+        "orig": 652,
+        "res": 652,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "PQ_binf_u0_eq_1",
+            "P=0"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "wPQ_inf",
+          "tauPQ_inf",
+          "g25_0*(H1+H2)",
+          "g25_0^2*H1H2",
+          "Ffer/f0",
+          "Ffer/zt",
+          "Ffer/I",
+          "Ffer^2/discG",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "tbary*gR0/I",
+          "tau_Qrem/t",
+          "bmt*(H1+H2)",
+          "bmt^2*H1H2",
+          "bmt/discG",
+          "bmt/Ffer^2",
+          "bmt*trA_k1",
+          "bmt*trA_k2",
+          "bmt*trA_k3",
+          "discG/t",
+          "Ffer/t",
+          "Ffer^2/t",
+          "y*trA_k1",
+          "y*trA_k2",
+          "gRc0^2*H1H2",
+          "gR0^3*gRc0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "gRc0^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=4"
+        ],
+        "active_generators": [
+          "gRc0^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "t",
+          "wPQ",
+          "tauPQ",
+          "t*(H1+H2)",
+          "t/Ffer"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "tauPQ",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=6"
+        ],
+        "active_generators": [
+          "t",
+          "wPQ",
+          "tauPQ",
+          "t*(H1+H2)",
+          "t/Ffer"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 2,
+        "orig": 72,
+        "res": 72,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=9"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "t/gR0^2",
+          "gR0/PQr_loc",
+          "gR0/wPQ"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 2,
+        "orig": 72,
+        "res": 72,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=9"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "t/gR0^2",
+          "gR0/PQr_loc",
+          "gR0/wPQ"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=10"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 12,
+        "gm": 2,
+        "orig": 132,
+        "res": 132,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=12"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "tau_Qrem/Ffer",
+          "RQ^2/discG",
+          "Ffer/gRc0",
+          "gR0/Ffer",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "gR0/discG",
+          "gR0/wPQ",
+          "discG/wPQ",
+          "PQr_loc/Ffer",
+          "wPQ/gR0",
+          "f1*gR1/PQr_loc",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 21,
+        "gm": 2,
+        "orig": 126,
+        "res": 126,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=21"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "t*(H1+H2)",
+          "t^2/discG",
+          "f1*tshift/t"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 28,
+        "gm": 2,
+        "orig": 808,
+        "res": 808,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=28"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "Ffer/g25_0",
+          "Ffer/I",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "tbary*gR0/I",
+          "bmt*(H1+H2)",
+          "bmt^2*H1H2",
+          "Psi1_bmt",
+          "bmt/discG",
+          "bmt^2/discG",
+          "bmt/Ffer^2",
+          "bmt*trA_k1",
+          "bmt*trA_k2",
+          "bmt*trA_k3",
+          "t*(H1+H2)",
+          "t^2*H1H2",
+          "t/discG",
+          "t/Ffer^2",
+          "t*trA_k1",
+          "t*trA_k2",
+          "t*trA_k3",
+          "t/bmt",
+          "bmt/t",
+          "gR0^2*gRc0*(H1+H2)",
+          "gR0^3*gRc0*(H1+H2)",
+          "gR0^4*gRc0^2*H1H2",
+          "t/gRc0",
+          "RP^2*(tauQ-f2)*Ffer/discG",
+          "f1*Ffer/gR0",
+          "bmt/gR0^2"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 28,
+        "gm": 2,
+        "orig": 360,
+        "res": 360,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=28"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "wPQ",
+          "tauPQ",
+          "gR0^6*H1H2",
+          "discG^2*H1H2",
+          "Ffer/f0",
+          "Ffer/zt",
+          "Ffer/g25_0",
+          "discG/Ffer^2",
+          "tau_Qrem/Ffer",
+          "RQ^4/discG",
+          "tr_z0Q2h",
+          "tr_z1Q2h",
+          "tr_z2Q2h",
+          "gRc0^2*H1H2",
+          "gR0^2*gRc0*(H1+H2)",
+          "t/gRc0",
+          "gRc1*RQ^2/discG",
+          "gRc1*Ffer/gR0",
+          "gR0/Ffer",
+          "gR0^2/Ffer^2",
+          "gR0^3/PQr_loc",
+          "discG/PQr_loc",
+          "discG/gR0",
+          "gRc0/discG"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 4,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 4,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 10,
+        "orig": 10,
+        "res": 10,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=2"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 10,
+        "orig": 10,
+        "res": 10,
+        "rem": 0,
+        "char0_surviving_config": [
+          "PQ_Regime_ii",
+          "Q=0",
+          "mu=3"
+        ],
+        "active_generators": [
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 999997, 1]",
+        "type": "binf",
+        "mu": 26,
+        "gm": 2,
+        "orig": 652,
+        "res": 652,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "PQ_binf_u0_eq_1",
+            "Q=0"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "wPQ_inf",
+          "tauPQ_inf",
+          "g25_0*(H1+H2)",
+          "g25_0^2*H1H2",
+          "Ffer/f0",
+          "Ffer/zt",
+          "Ffer/I",
+          "Ffer^2/discG",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "tbary*gR0/I",
+          "tau_Prem/bmt",
+          "discG/bmt",
+          "Ffer/bmt",
+          "Ffer^2/bmt",
+          "t*(H1+H2)",
+          "t^2*H1H2",
+          "t/discG",
+          "t/Ffer^2",
+          "t*trA_k1",
+          "t*trA_k2",
+          "t*trA_k3",
+          "y*trA_k1",
+          "y*trA_k2",
+          "gRc0^2*H1H2",
+          "gR0^3*gRc0*(H1+H2)"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "R_eq_inf": {
+    "orig": 69,
+    "res": 69,
+    "rem": 0,
+    "n_cluster_centers_certified": 1,
+    "cluster_certified_centers": [
+      {
+        "place": "None",
+        "type": "fin",
+        "mu": 8,
+        "gm": 1,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^2_triple_with_R",
+          "reg_deg2^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau_R4",
+          "f3^2/zt",
+          "u*vartheta"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "other_122_special_places": {
+    "orig": 5014,
+    "res": 5014,
+    "rem": 0,
+    "n_cluster_centers_certified": 104,
+    "cluster_certified_centers": [
+      {
+        "place": "[312872, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 1,
+        "res": 1,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "deg2^1"
+          ]
+        ],
+        "active_generators": [
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[999978, 8, 1]",
+        "type": "binf_R8",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Regime_B_L6_ord_bt_ge_2u"
+        ],
+        "active_generators": [
+          "(b/t)/(R-r0)^2"
+        ]
+      },
+      {
+        "place": "[724326, 818983, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "deg2^1"
+          ]
+        ],
+        "active_generators": [
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[999978, 999995, 1]",
+        "type": "binf_R8",
+        "mu": 2,
+        "gm": 2,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Regime_B_L6_ord_bt_ge_2u"
+        ],
+        "active_generators": [
+          "(b/t)/(R-r0)^2"
+        ]
+      },
+      {
+        "place": "[115063, 701499, 900905, 757396,",
+        "type": "binf",
+        "mu": 2,
+        "gm": 8,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "reg^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[587576, 667508, 898382, 274985,",
+        "type": "binf",
+        "mu": 2,
+        "gm": 18,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "deg2^1"
+          ]
+        ],
+        "active_generators": [
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[19636, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "inf^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[119324, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "0^1",
+            "25^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[137774, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "R^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[214009, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "0^1",
+            "25^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[277841, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "inf^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[354503, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "0^2",
+            "25^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[645500, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "0^2",
+            "25^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[709505, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "inf^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[980367, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 1,
+        "orig": 2,
+        "res": 2,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "inf^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[75, 4, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "inf^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "sb",
+          "g25_0*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[666677, 666670, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "inf^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[124279, 821534, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 2,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "R^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[78093, 916068, 2724, 1]",
+        "type": "fin",
+        "mu": 2,
+        "gm": 3,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "R^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[74414, 795721, 390680, 228116, ",
+        "type": "fin",
+        "mu": 2,
+        "gm": 6,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "inf^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[32451, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 1,
+        "orig": 4,
+        "res": 4,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[223666, 0, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 2,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[348400, 0, 1]",
+        "type": "binf",
+        "mu": 2,
+        "gm": 2,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[614305, 885415, 745219, 380963,",
+        "type": "fin",
+        "mu": 3,
+        "gm": 4,
+        "orig": 16,
+        "res": 16,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "deg2^1"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[839176, 887088, 986753, 201590,",
+        "type": "fin",
+        "mu": 3,
+        "gm": 9,
+        "orig": 36,
+        "res": 36,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[496927, 230444, 68486, 542101, ",
+        "type": "fin",
+        "mu": 3,
+        "gm": 29,
+        "orig": 116,
+        "res": 116,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[450185, 34216, 942793, 983097, ",
+        "type": "fin",
+        "mu": 3,
+        "gm": 36,
+        "orig": 144,
+        "res": 144,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "deg2^1"
+        ],
+        "active_generators": [
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2"
+        ]
+      },
+      {
+        "place": "[63689, 7847, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^1",
+          "reg^2"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[454537, 275373, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^1",
+          "reg^2"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[68209, 882706, 972104, 44692, 1",
+        "type": "fin",
+        "mu": 3,
+        "gm": 4,
+        "orig": 24,
+        "res": 24,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "R^1",
+          "reg^2"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[943293, 797709, 973907, 88092, ",
+        "type": "fin",
+        "mu": 3,
+        "gm": 4,
+        "orig": 24,
+        "res": 24,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "R^1",
+          "reg^2"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[583674, 583049, 376648, 296679,",
+        "type": "fin",
+        "mu": 3,
+        "gm": 4,
+        "orig": 24,
+        "res": 24,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^1",
+          "reg^2"
+        ],
+        "active_generators": [
+          "tau",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[435375, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 1,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "f0*(H1+H2)",
+          "Ffer/f0"
+        ]
+      },
+      {
+        "place": "[452414, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "g25_0/Ffer"
+        ]
+      },
+      {
+        "place": "[496351, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "g25_0/Ffer"
+        ]
+      },
+      {
+        "place": "[700991, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 1,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "zt*(H1+H2)",
+          "Ffer/zt"
+        ]
+      },
+      {
+        "place": "[922843, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 1,
+        "orig": 6,
+        "res": 6,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "zt*(H1+H2)",
+          "Ffer/zt"
+        ]
+      },
+      {
+        "place": "[951589, 166120, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "zt*(H1+H2)",
+          "Ffer/zt"
+        ]
+      },
+      {
+        "place": "[595306, 304760, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 2,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "g25_0/Ffer"
+        ]
+      },
+      {
+        "place": "[167575, 772450, 311106, 1]",
+        "type": "fin",
+        "mu": 3,
+        "gm": 3,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "f0*(H1+H2)",
+          "Ffer/f0"
+        ]
+      },
+      {
+        "place": "[270582, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "R^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[485342, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[893470, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 8,
+        "res": 8,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[25, 76933, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "Q_root^1",
+            "Q_root^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[662422, 254575, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 16,
+        "res": 16,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "inf^2",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[685395, 263889, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_root^1",
+          "P_root^2",
+          "inf^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "zt*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[827593, 379315, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "Q_root^1",
+          "Q_root^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[358494, 433963, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "P_root^1",
+          "P_root^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[768437, 696602, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_root^1",
+          "Q_root^2",
+          "inf^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "zt*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[25, 923070, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 2,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "P_root^1",
+            "P_root^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)"
+        ]
+      },
+      {
+        "place": "[131289, 10849, 62755, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 3,
+        "orig": 24,
+        "res": 24,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "R^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[7, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "Q_pair^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "Ffer^2/t",
+          "f1*g25_1/Ffer"
+        ]
+      },
+      {
+        "place": "[58834, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_pair^1",
+          "inf^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer^2/t",
+          "f1*f3/Ffer"
+        ]
+      },
+      {
+        "place": "[439019, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_pair^1",
+          "inf^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer^2/bmt",
+          "f1*f3/Ffer"
+        ]
+      },
+      {
+        "place": "[999992, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "P_pair^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "Ffer^2/bmt",
+          "f1*g25_1/Ffer"
+        ]
+      },
+      {
+        "place": "[1000002, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "Q_pair^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer^2/t",
+          "f1*f3/Ffer"
+        ]
+      },
+      {
+        "place": "[227491, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^1",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[396074, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^1",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[603929, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^1",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[772512, 1]",
+        "type": "binf",
+        "mu": 3,
+        "gm": 1,
+        "orig": 12,
+        "res": 12,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "R^1",
+            "reg^2"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "gR0^2*(H1+H2)",
+          "Ffer/gR0",
+          "gR0/Ffer"
+        ]
+      },
+      {
+        "place": "[375028, 1]",
+        "type": "fin",
+        "mu": 5,
+        "gm": 1,
+        "orig": 14,
+        "res": 14,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[738540, 81584, 1]",
+        "type": "fin",
+        "mu": 5,
+        "gm": 2,
+        "orig": 28,
+        "res": 28,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[170840, 614667, 243405, 1]",
+        "type": "fin",
+        "mu": 5,
+        "gm": 3,
+        "orig": 42,
+        "res": 42,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[523887, 571766, 832721, 18, 795",
+        "type": "fin",
+        "mu": 5,
+        "gm": 6,
+        "orig": 84,
+        "res": 84,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "zt*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[340470, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 1,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "R^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[904389, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 1,
+        "orig": 18,
+        "res": 18,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "R^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[923199, 755155, 1]",
+        "type": "binf",
+        "mu": 4,
+        "gm": 2,
+        "orig": 36,
+        "res": 36,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^2",
+            "R^1",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "Ffer/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[68287, 0, 1]",
+        "type": "binf",
+        "mu": 5,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "reg^3"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[614643, 0, 1]",
+        "type": "binf",
+        "mu": 5,
+        "gm": 2,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "reg^3"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/I"
+        ]
+      },
+      {
+        "place": "[525740, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 1,
+        "orig": 30,
+        "res": 30,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_pair^1",
+          "R^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "t/Ffer^2",
+          "t/gR0^2",
+          "gR0/Ffer",
+          "Ffer^2/gR0",
+          "f1*gR1/Ffer",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[975376, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 1,
+        "orig": 30,
+        "res": 30,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_pair^1",
+          "R^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "bmt/Ffer^2",
+          "bmt/gR0^2",
+          "gR0/Ffer",
+          "Ffer^2/gR0",
+          "f1*gR1/Ffer",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[650352, 341681, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_root^1",
+          "P_root^1",
+          "R^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "bmt/Ffer^2",
+          "bmt/gR0^2",
+          "gR0/Ffer",
+          "Ffer^2/gR0",
+          "f1*gR1/Ffer",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[894233, 650765, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_root^1",
+          "Q_root^1",
+          "R^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "t/Ffer^2",
+          "t/gR0^2",
+          "gR0/Ffer",
+          "Ffer^2/gR0",
+          "f1*gR1/Ffer",
+          "gR1*Ffer/gR0"
+        ]
+      },
+      {
+        "place": "[313639, 44727, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_root^1",
+          "P_root^2",
+          "R^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "RP/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[487295, 483051, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_root^1",
+          "P_root^2",
+          "R^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "RP/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[802177, 579047, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_root^1",
+          "Q_root^2",
+          "R^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "RQ/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[697038, 814157, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 2,
+        "orig": 60,
+        "res": 60,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_root^1",
+          "Q_root^2",
+          "R^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "RQ/gR0",
+          "gR0^2/Ffer"
+        ]
+      },
+      {
+        "place": "[22500, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 1,
+        "orig": 32,
+        "res": 32,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/gR0",
+          "discG*trA_k1",
+          "gR0^2/Ffer",
+          "discG/gR0^2",
+          "gR1*gR1/gR0"
+        ]
+      },
+      {
+        "place": "[896431, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 1,
+        "orig": 32,
+        "res": 32,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/gR0",
+          "discG*trA_k1",
+          "gR0^2/Ffer",
+          "discG/gR0^2",
+          "gR1*gR1/gR0"
+        ]
+      },
+      {
+        "place": "[856608, 453969, 192220, 1]",
+        "type": "fin",
+        "mu": 6,
+        "gm": 3,
+        "orig": 96,
+        "res": 96,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/gR0",
+          "discG*trA_k1",
+          "gR0^2/Ffer",
+          "discG/gR0^2",
+          "gR1*gR1/gR0"
+        ]
+      },
+      {
+        "place": "[924459, 685914, 37535, 186650, ",
+        "type": "fin",
+        "mu": 6,
+        "gm": 7,
+        "orig": 224,
+        "res": 224,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^2",
+          "reg^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/gR0",
+          "discG*trA_k1",
+          "gR0^2/Ffer",
+          "discG/gR0^2",
+          "gR1*gR1/gR0"
+        ]
+      },
+      {
+        "place": "[403959, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 1,
+        "orig": 42,
+        "res": 42,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "tr_z3P2h",
+          "f1*f1/Ffer^2"
+        ]
+      },
+      {
+        "place": "[596040, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 1,
+        "orig": 42,
+        "res": 42,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "f0*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "tr_z3P2h",
+          "f1*f1/Ffer^2"
+        ]
+      },
+      {
+        "place": "[745354, 316692, 1]",
+        "type": "fin",
+        "mu": 7,
+        "gm": 2,
+        "orig": 84,
+        "res": 84,
+        "rem": 0,
+        "char0_surviving_config": [
+          "inf^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "zt*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/gR0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "wsub_bmt_k3",
+          "f1*f3/Ffer"
+        ]
+      },
+      {
+        "place": "[614699, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 1,
+        "orig": 54,
+        "res": 54,
+        "rem": 0,
+        "char0_surviving_config": [
+          "reg^4"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/gR0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "Ffer^2*Ffer/discG",
+          "tshift*tbary/Ffer^2"
+        ]
+      },
+      {
+        "place": "[432449, 686158, 1]",
+        "type": "fin",
+        "mu": 9,
+        "gm": 2,
+        "orig": 108,
+        "res": 108,
+        "rem": 0,
+        "char0_surviving_config": [
+          "reg^4"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/gR0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "Ffer^2*Ffer/discG",
+          "tshift*tbary/Ffer^2"
+        ]
+      },
+      {
+        "place": "[404404, 519852, 587308, 703549,",
+        "type": "fin",
+        "mu": 9,
+        "gm": 5,
+        "orig": 270,
+        "res": 270,
+        "rem": 0,
+        "char0_surviving_config": [
+          "reg^4"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/gR0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "Ffer^2*Ffer/discG",
+          "tshift*tbary/Ffer^2"
+        ]
+      },
+      {
+        "place": "[35165, 130060, 1]",
+        "type": "fin",
+        "mu": 8,
+        "gm": 2,
+        "orig": 112,
+        "res": 112,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_root^1",
+          "Q_root^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "t*(H1+H2)",
+          "t^2/discG",
+          "Ffer^2/t",
+          "f1*tshift/t",
+          "Ffer^2*Ffer/discG"
+        ]
+      },
+      {
+        "place": "[379003, 212203, 1]",
+        "type": "fin",
+        "mu": 8,
+        "gm": 2,
+        "orig": 112,
+        "res": 112,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_root^1",
+          "P_root^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "bmt*(H1+H2)",
+          "bmt^2/discG",
+          "Ffer^2/bmt",
+          "f1*tshift/bmt",
+          "Ffer^2*Ffer/discG"
+        ]
+      },
+      {
+        "place": "[999998, 1]",
+        "type": "binf",
+        "mu": 10,
+        "gm": 1,
+        "orig": 55,
+        "res": 55,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "reg^3"
+          ],
+          [
+            "25^1",
+            "R^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/f0",
+          "Ffer/I",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "y*trA_k1"
+        ]
+      },
+      {
+        "place": "[226346, 1]",
+        "type": "binf",
+        "mu": 7,
+        "gm": 1,
+        "orig": 63,
+        "res": 63,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^3",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "y*trA_k1",
+          "discG/y^2",
+          "y^2/discG"
+        ]
+      },
+      {
+        "place": "[773663, 1]",
+        "type": "binf",
+        "mu": 7,
+        "gm": 1,
+        "orig": 63,
+        "res": 63,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^3",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "vartheta_R",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "y*trA_k1",
+          "discG/y^2",
+          "y^2/discG"
+        ]
+      },
+      {
+        "place": "[818182, 1]",
+        "type": "fin",
+        "mu": 11,
+        "gm": 1,
+        "orig": 61,
+        "res": 61,
+        "rem": 0,
+        "char0_surviving_config": [
+          "P_pair^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "vartheta_R",
+          "Ffer/gR0",
+          "tau_Prem/Ffer",
+          "RP^2/discG",
+          "tr_z0P2h",
+          "tr_z1P2h",
+          "bmt^2*H1H2",
+          "bmt/Ffer",
+          "a3_P*a3_P/Ffer",
+          "a3_P^4/discG"
+        ]
+      },
+      {
+        "place": "[857149, 1]",
+        "type": "fin",
+        "mu": 11,
+        "gm": 1,
+        "orig": 61,
+        "res": 61,
+        "rem": 0,
+        "char0_surviving_config": [
+          "Q_pair^2"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "vartheta_R",
+          "Ffer/gR0",
+          "tau_Qrem/Ffer",
+          "RQ^2/discG",
+          "tr_z0Q2h",
+          "tr_z1Q2h",
+          "t^2*H1H2",
+          "t/Ffer",
+          "a3_Q*a3_Q/Ffer",
+          "a3_Q^4/discG"
+        ]
+      },
+      {
+        "place": "[5, 1]",
+        "type": "fin",
+        "mu": 4,
+        "gm": 1,
+        "orig": 9,
+        "res": 9,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "P_pair^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "discG*(H1+H2)",
+          "Ffer^2/bmt",
+          "f1*f3/Ffer"
+        ]
+      },
+      {
+        "place": "[5, 1]",
+        "type": "binf",
+        "mu": 10,
+        "gm": 1,
+        "orig": 55,
+        "res": 55,
+        "rem": 0,
+        "char0_surviving_config": [
+          [
+            "25^1",
+            "reg^3"
+          ],
+          [
+            "25^1",
+            "R^2",
+            "reg^1"
+          ]
+        ],
+        "active_generators": [
+          "tb",
+          "sb",
+          "g25_0*(H1+H2)",
+          "discG^2*H1H2",
+          "Ffer/f0",
+          "Ffer/I",
+          "discG/Ffer^2",
+          "discG/I^3",
+          "y*trA_k1"
+        ]
+      },
+      {
+        "place": "[0, 1]",
+        "type": "fin",
+        "mu": 8,
+        "gm": 1,
+        "orig": 40,
+        "res": 40,
+        "rem": 0,
+        "char0_surviving_config": [
+          "0^2",
+          "reg^1",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "Ffer/zt",
+          "f0/gR0",
+          "f0/discG",
+          "f0/Ffer",
+          "gR0/f0",
+          "gR0/Ffer",
+          "Ffer^2/f0",
+          "f1*f3/Ffer",
+          "f1*Ffer/f0",
+          "f1*Ffer/gR0",
+          "f3*gR1/Ffer"
+        ]
+      },
+      {
+        "place": "[618079, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 1,
+        "orig": 67,
+        "res": 67,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/gR0",
+          "Ffer/I",
+          "tbary*gR0/I",
+          "gR0^2/Ffer",
+          "f1*tshift/gR0",
+          "f1*tshift/gR0^2",
+          "tbary*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[651478, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 1,
+        "orig": 67,
+        "res": 67,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/gR0",
+          "Ffer/I",
+          "tbary*gR0/I",
+          "gR0^2/Ffer",
+          "f1*tshift/gR0",
+          "f1*tshift/gR0^2",
+          "tbary*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[67506, 339471, 396981, 1]",
+        "type": "fin",
+        "mu": 10,
+        "gm": 3,
+        "orig": 201,
+        "res": 201,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/gR0",
+          "Ffer/I",
+          "tbary*gR0/I",
+          "gR0^2/Ffer",
+          "f1*tshift/gR0",
+          "f1*tshift/gR0^2",
+          "tbary*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[124976, 177606, 975775, 594680,",
+        "type": "fin",
+        "mu": 10,
+        "gm": 7,
+        "orig": 469,
+        "res": 469,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^1",
+          "reg^3"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/gR0",
+          "Ffer/I",
+          "tbary*gR0/I",
+          "gR0^2/Ffer",
+          "f1*tshift/gR0",
+          "f1*tshift/gR0^2",
+          "tbary*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[858355, 1]",
+        "type": "fin",
+        "mu": 11,
+        "gm": 1,
+        "orig": 110,
+        "res": 110,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/f0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "gR0/Ffer",
+          "gR0^2/discG",
+          "discG/gR0^2",
+          "f1*gR1/Ffer",
+          "f1*tshift/gR0",
+          "gR1*gR1/Ffer^2",
+          "gR1*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[784023, 808995, 1]",
+        "type": "fin",
+        "mu": 11,
+        "gm": 2,
+        "orig": 220,
+        "res": 220,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/f0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "gR0/Ffer",
+          "gR0^2/discG",
+          "discG/gR0^2",
+          "f1*gR1/Ffer",
+          "f1*tshift/gR0",
+          "gR1*gR1/Ffer^2",
+          "gR1*tbary/gR0"
+        ]
+      },
+      {
+        "place": "[206020, 493889, 120926, 167834,",
+        "type": "fin",
+        "mu": 11,
+        "gm": 5,
+        "orig": 550,
+        "res": 550,
+        "rem": 0,
+        "char0_surviving_config": [
+          "R^3",
+          "reg^1"
+        ],
+        "active_generators": [
+          "t",
+          "tau",
+          "gR0^2*(H1+H2)",
+          "gR0^3*(H1+H2)",
+          "discG*(H1+H2)",
+          "I*J*(H1+H2)",
+          "Ffer/f0",
+          "Ffer/I",
+          "I^3/discG",
+          "discG/I^3",
+          "gR0/Ffer",
+          "gR0^2/discG",
+          "discG/gR0^2",
+          "f1*gR1/Ffer",
+          "f1*tshift/gR0",
+          "gR1*gR1/Ffer^2",
+          "gR1*tbary/gR0"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "total_orig_125_places": 9939,
+  "total_resolved_125_places": 9939,
+  "total_remaining_125_places": 0,
+  "elapsed_seconds": 2622.1
+}

@@ -1,0 +1,121 @@
+{
+  "p": 1000003,
+  "degree_b": 269,
+  "R_eq_37_factor_degrees": [
+    269
+  ],
+  "R_eq_18_factor_degrees": [
+    2,
+    9,
+    61,
+    197
+  ],
+  "R_eq_18_odd_lcm": 108153,
+  "simple_branch_point": {
+    "r0_mod_p": 782212,
+    "b0_mod_p": 17723,
+    "disc_r0_mod_p": 0,
+    "disc_prime_r0_mod_p": 775583,
+    "deg_f_r0": 269,
+    "deg_gcd_f_fprime": 1,
+    "E_bb_mod_p": 530499,
+    "E_R_mod_p": 936426,
+    "remaining_267_roots_distinct": true
+  },
+  "galois_arithmetic_Q": "S_269",
+  "galois_geometric_Qbar": "S_269",
+  "galois_arithmetic_Fp": "S_269",
+  "galois_geometric_Fbar_p": "S_269",
+  "aut_C_over_P1_R": "trivial ({1})",
+  "aut_Eptilde_over_P1_R": "trivial ({1})",
+  "smooth_cover_mobius_rigidity": {
+    "method": "Semistable-model specialization (Lemma 4.1 and Theorem 4.2(b), assuming Global Inputs (G1)-(G3) without assuming global good reduction, using only y-integrality at R=25 from Step 1 of Prop. 3.5 giving delta <= 2185 < 6631 and local delta <= 5014 < 6631 elsewhere from Global Input (G2)): T = E_p~ is the unique normalized genus-6631 component of the stable fiber; unique ramification profiles of T -> P^1_{Fbar_p} at R=5 (f=5, (3,3,2)), R=-5 (f=6, (3,3,2,2)), and P(R)Q(R)=0 (4 pts, f=120) force bar(sigma)_0 in {id, R -> 25/R}; involution R -> 25/R maps branch points R_1=381924 and R_2=348525 (both having odd v_R(Disc)=141, hence model-independently ramified, and ramification (4,4,2), f=7) to unramified points 889355 and 53081 (deg_b=269, disc_b != 0); finally 2*g(C)+1 <= 619081 < p excludes p-torsion in Aut_{Qbar}(C), yielding Aut_{Qbar}(C, pi_R) = {1}.",
+    "w_coord_PQ_set": [
+      "i/2",
+      "-i/2",
+      "2i",
+      "-2i"
+    ],
+    "preserving_lambdas_in_Fp2": [
+      "+1 (id)",
+      "-1 (R -> 25/R)"
+    ],
+    "disc_valuations": {
+      "v_disc_at_R_eq_5": 115,
+      "v_disc_at_R_eq_neg5": 134,
+      "v_disc_at_R1_381924": 141,
+      "v_disc_at_R2_348525": 141
+    },
+    "witness_1": {
+      "r1_mod_p": 381924,
+      "r1_deg_b": 269,
+      "r1_lc_b269_mod_p": 567687,
+      "r1_disc_mod_p": 0,
+      "r1_disc_valuation_odd": 141,
+      "image_25_over_r1_mod_p": 889355,
+      "image_disc_mod_p": 433249,
+      "image_deg_b": 269,
+      "image_squarefree_in_b": true
+    },
+    "witness_2": {
+      "r2_mod_p": 348525,
+      "r2_deg_b": 269,
+      "r2_lc_b269_mod_p": 40994,
+      "r2_disc_mod_p": 0,
+      "r2_disc_valuation_odd": 141,
+      "image_25_over_r2_mod_p": 53081,
+      "image_disc_mod_p": 854844,
+      "image_deg_b": 269,
+      "image_squarefree_in_b": true
+    },
+    "aut_C_preserving_pi_R": "trivial ({1})",
+    "puiseux_cross_check": {
+      "special_places_json_loaded": true,
+      "num_special_closed_points_checked": 131,
+      "geom_count_with_dP_5": 1,
+      "geom_count_with_dP_6": 1,
+      "geom_count_with_dP_7": 12,
+      "geom_count_with_dP_120": 4,
+      "r5_ramified_indices": [
+        3,
+        3,
+        2
+      ],
+      "rneg5_ramified_indices": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "r1_381924_ramified_indices": [
+        4,
+        4,
+        2
+      ],
+      "r2_348525_ramified_indices": [
+        4,
+        4,
+        2
+      ],
+      "pq_dP_per_point": [
+        120,
+        120
+      ]
+    }
+  },
+  "castelnuovo_severi_lower_bounds": {
+    "g_C_lower_bound": 6631,
+    "sharp_formula": "d >= ceil((6631 + 268) / (268 + g_Y)) = ceil(6899 / (268 + g_Y))",
+    "sharp_gonality_g0_min_deg": 26,
+    "sharp_elliptic_g1_min_deg": 26,
+    "sharp_genus2_g2_min_deg": 26,
+    "sharp_genus3_g3_min_deg": 26,
+    "relaxed_formula": "d >= 1 + ceil((6631 - 269*g_Y) / 268)",
+    "relaxed_g0_g1_g2_g3": [
+      26,
+      25,
+      24,
+      23
+    ]
+  }
+}

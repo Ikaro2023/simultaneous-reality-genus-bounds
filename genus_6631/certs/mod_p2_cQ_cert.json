@@ -1,0 +1,11 @@
+{
+  "p": 1000003,
+  "p2": 1000006000009,
+  "E_delta_mod_p_file": "E_delta_mod_p.npy",
+  "char0_G65_G68_mod_p2_verified": true,
+  "M2_aff_250035_nodes_cQ_all_zero": true,
+  "R25_Q25_cQ": 0,
+  "other_singular_orbits_checked": 195,
+  "nonzero_cQ_count": 0,
+  "nonzero_cQ_list": []
+}

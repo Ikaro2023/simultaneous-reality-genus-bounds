@@ -1,0 +1,58 @@
+{
+  "method": "Direct projective reduction Lemma S1 + Sextic Covariant Lemma E0 + Lemma 1.3(b) (ZERO Going-Up)",
+  "sanity_check_R68": {
+    "place": "[999935, 1]",
+    "deg": 1,
+    "rad_inf_deg": 10,
+    "excluded_by_Lemma_E0_deg": 9,
+    "surviving_deg": 1,
+    "u0_matches_rational_formula": true,
+    "vinf_regular_roots_verified": true,
+    "certified": true
+  },
+  "orbits_certified": 4,
+  "total_degree_units_certified": 29,
+  "universal_surviving_u0_formula": "u_0(R) = [R(2R+6)Q(R) - (7/4)P(R)Q(R)] / [(9/20)P(R)Q(R) - 12R(R^2-25)]",
+  "places": [
+    {
+      "place": "[312872, 1]",
+      "deg": 1,
+      "rad_inf_deg": 10,
+      "excluded_by_Lemma_E0_deg": 9,
+      "surviving_deg": 1,
+      "u0_matches_rational_formula": true,
+      "vinf_regular_roots_verified": true,
+      "certified": true
+    },
+    {
+      "place": "[724326, 818983, 1]",
+      "deg": 2,
+      "rad_inf_deg": 10,
+      "excluded_by_Lemma_E0_deg": 9,
+      "surviving_deg": 1,
+      "u0_matches_rational_formula": true,
+      "vinf_regular_roots_verified": true,
+      "certified": true
+    },
+    {
+      "place": "[115063, 701499, 900905, 757396,",
+      "deg": 8,
+      "rad_inf_deg": 10,
+      "excluded_by_Lemma_E0_deg": 9,
+      "surviving_deg": 1,
+      "u0_matches_rational_formula": true,
+      "vinf_regular_roots_verified": true,
+      "certified": true
+    },
+    {
+      "place": "[587576, 667508, 898382, 274985,",
+      "deg": 18,
+      "rad_inf_deg": 10,
+      "excluded_by_Lemma_E0_deg": 9,
+      "surviving_deg": 1,
+      "u0_matches_rational_formula": true,
+      "vinf_regular_roots_verified": true,
+      "certified": true
+    }
+  ]
+}

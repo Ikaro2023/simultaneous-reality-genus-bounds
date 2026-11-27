@@ -1,0 +1,142 @@
+{
+  "p": 1000003,
+  "ell_bar_first_principles": {
+    "degree": 234,
+    "interpolation_points": 240,
+    "holdout_points_verified": 22,
+    "fourteen_class_exponents": {
+      "R": 3,
+      "R+1": 8,
+      "R-5": 6,
+      "R+5": 6,
+      "R-25": 57,
+      "R^2+25": 9,
+      "P(R)": 9,
+      "Q(R)": 9,
+      "R^2+8R-25": 17,
+      "R^2-8R-25": 17,
+      "R-214011": 8,
+      "R-119326": 8,
+      "R^2+245963": 4,
+      "R^2+434030": 4
+    },
+    "residual_cofactor_degree": 0,
+    "exact_support_equals_fourteen_classes": true
+  },
+  "M2_affine_nodes": {
+    "deg_M2": 250035,
+    "M2_squarefree": true,
+    "M2_sq_exact_divides_Disc": true,
+    "gcd_ell_bar_M2_deg": 0,
+    "hessian_and_Ebb_units_mod_M2": true,
+    "nodes_separated_by_t_directly": 249977,
+    "exceptional_nodes_count": 58,
+    "matches_gt58_npy": true,
+    "exceptional_orbits_z0": [
+      1,
+      2,
+      26
+    ],
+    "exceptional_orbits_zinf": [
+      2,
+      2,
+      25
+    ],
+    "exceptional_orbits_detail": [
+      {
+        "degree": 1,
+        "pole_cluster": "z=0",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      },
+      {
+        "degree": 2,
+        "pole_cluster": "z=0",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      },
+      {
+        "degree": 2,
+        "pole_cluster": "z=inf",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      },
+      {
+        "degree": 2,
+        "pole_cluster": "z=inf",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      },
+      {
+        "degree": 25,
+        "pole_cluster": "z=inf",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      },
+      {
+        "degree": 26,
+        "pole_cluster": "z=0",
+        "regular_quadratic_separable_and_pole_free": true,
+        "theta_diff": 24,
+        "f11_sq_eq_24_f02_f20": true
+      }
+    ],
+    "delta_units_M2": 250035
+  },
+  "M6_ordinary_triple_points": {
+    "num_closed_places": 5,
+    "degrees": [
+      1,
+      9,
+      146,
+      526,
+      886
+    ],
+    "total_triple_points": 1568,
+    "delta_units_M6": 4704,
+    "places_detail": [
+      {
+        "degree": 1,
+        "v_disc": 6,
+        "ell_unit": true,
+        "cone_separable": true,
+        "tau_sigma_separates": true
+      },
+      {
+        "degree": 9,
+        "v_disc": 6,
+        "ell_unit": true,
+        "cone_separable": true,
+        "tau_sigma_separates": true
+      },
+      {
+        "degree": 146,
+        "v_disc": 6,
+        "ell_unit": true,
+        "cone_separable": true,
+        "tau_sigma_separates": true
+      },
+      {
+        "degree": 526,
+        "v_disc": 6,
+        "ell_unit": true,
+        "cone_separable": true,
+        "tau_sigma_separates": true
+      },
+      {
+        "degree": 886,
+        "v_disc": 6,
+        "ell_unit": true,
+        "cone_separable": true,
+        "tau_sigma_separates": true
+      }
+    ]
+  },
+  "total_M2_M6_delta_units": 254739,
+  "all_passed": true
+}

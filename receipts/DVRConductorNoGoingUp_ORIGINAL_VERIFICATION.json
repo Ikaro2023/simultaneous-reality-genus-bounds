@@ -1,0 +1,55 @@
+{
+  "module": "DVRConductorNoGoingUp",
+  "targets": [
+    "DVRConductorNoGoingUp.dvd_of_cleared_monic_relation",
+    "DVRConductorNoGoingUp.dvr_integral_closed_in_away_of_reduced_quotient",
+    "DVRConductorNoGoingUp.normal_of_reduced_special_fiber_and_normal_generic_fiber",
+    "DVRConductorNoGoingUp.genus_squeeze_exact",
+    "DVRConductorNoGoingUp.cm_curve_bidegree_pa",
+    "DVRConductorNoGoingUp.cm_curve_exact_genus_6631",
+    "DVRConductorNoGoingUp.conic_completing_square",
+    "DVRConductorNoGoingUp.conic_strictly_pos_of_neg_disc"
+  ],
+  "lean": {
+    "exit": 0,
+    "sec": 28.881,
+    "stdout": "'DVRConductorNoGoingUp.dvd_of_cleared_monic_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DVRConductorNoGoingUp.dvr_integral_closed_in_away_of_reduced_quotient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'DVRConductorNoGoingUp.normal_of_reduced_special_fiber_and_normal_generic_fiber' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'DVRConductorNoGoingUp.genus_squeeze_exact' depends on axioms: [propext, Quot.sound]\n'DVRConductorNoGoingUp.cm_curve_bidegree_pa' does not depend on any axioms\n'DVRConductorNoGoingUp.cm_curve_exact_genus_6631' depends on axioms: [propext, Quot.sound]\n'DVRConductorNoGoingUp.conic_completing_square' depends on axioms: [propext]\n'DVRConductorNoGoingUp.conic_strictly_pos_of_neg_disc' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 110.897,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 30.166,
+    "stdout": "<written to DVRConductorNoGoingUp.export>",
+    "stderr": "",
+    "bytes": 60545266,
+    "sha256": "62b212ec2b989c5082195ac68d6dca8605f9f7ace0a202801fae7611090eccbe"
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 2.053,
+    "stdout": "con-leche: accepted 13287 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 2.828,
+    "stdout": "con-ron: accepted 13287 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 2.722,
+    "stdout": "Checked 14336 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "source_lines": 250,
+  "source_sha256": "c8a4c67791a980646f16317c2537287c4bc1af869b37e179e88548243b3217cc",
+  "olean_sha256": "1c739996bd1be6480133bf2014041b5df4f0de53adaa94fe4a26e84df33a1557",
+  "all_five_passed": true
+}

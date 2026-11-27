@@ -1,0 +1,27 @@
+{
+  "title": "Genus Bounds, Symmetric Monodromy, Cover Rigidity, and Formal Algebraic Descent for the Curve of Simultaneous Reality",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-11-26",
+  "description": "Pure AI-generated research directed and supervised by Robert Kadlec (Masaryk University, Brno, Czech Republic; executed by Antigravity/Gemini, OpenAI Codex/ChatGPT, and Anthropic Claude Code), forming part of a broader research project investigating the respective competencies of humans and large language models. Release v1.0.0 archives the standalone LaTeX/PDF manuscript (CC BY 4.0) alongside Lean 4.33.1 formalizations, archived multi-checker receipts, five portable deterministic FLINT/SymPy verification scripts and JSON certificates, shipped singular-locus and ramification tables, and an auxiliary open-source dual-route plane-curve genus verifier (Apache-2.0) for the simultaneous-reality curve E(R,b)=0 of bidegree (1156, 269). Main verified results (Tier B results proved assuming Global Inputs (G1)-(G3) of [kadlec2026rw], with all local analytic lemmas, the Q-factorization of ell(R), and the 1,398-slice CRT conductor proof established self-contained in Section 3): (1) Characteristic-zero genus bounds 6,631 <= g(C) <= 16,570 resolving 292,970 of 302,909 special-fiber delta units at p = 1,000,003 (exact Q-factorization of ell(R) of degree 234 with c_ell = 953,287 mod p; full 1,398-slice CRT proof of conductor identities across 8,479 factor fields / 376,062 sheets; M_2 = 250,035 nodes incl. 58 across 6 Frobenius orbits; M_6 = 1,568 triple points -> 4,704 units; and R = 25 -> 38,231 units via a closed-form degree-66 separator), while exact genus g(C) = 6,631 and good reduction at p remain conditional on arithmetic integrality lifts for 9,939 delta units at 125 special places; (2) Full arithmetic and geometric monodromy S_269, trivial deck group, smooth-cover and characteristic-zero cover rigidity Aut(C, pi_R) = {1} via the semistable contracted-genus bound (Lemma 4.1) and Temkin's stable modification theorem without assuming global good reduction, and Castelnuovo-Severi lower bounds d >= 26 for all target genera g_Y <= 7 (Theorem 4.2); (3) Five archived checker invocations spanning three independent codebases across four runtimes (lean and leanchecker on Lean 4.33.1, plus con-leche, its Rust port con-ron, and nanoda_bin 0.4.17 on one lean4export stream) verifying DVRConductorNoGoingUp.lean (zero sorry, standard axioms only, Mathlib pinned at 0df444a360ea); and (4) Auxiliary dual-route exact rational plane-curve genus verifier for a restricted rational class certifying genera 0, 2, 8 (including a trigonal non-hyperelliptic septic). Dual license: Apache-2.0 (code) and CC BY 4.0 (manuscript and documentation).",
+  "creators": [
+    {
+      "name": "Kadlec, Robert",
+      "affiliation": "Masaryk University, Brno, Czech Republic",
+      "orcid": "0009-0003-9245-8130"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "algebraic curves",
+    "arithmetic normalization",
+    "genus bounds",
+    "symmetric monodromy",
+    "cover rigidity",
+    "Castelnuovo-Severi inequality",
+    "Lean 4",
+    "formal algebraic descent",
+    "plane curve genus",
+    "pure AI-generated research"
+  ]
+}

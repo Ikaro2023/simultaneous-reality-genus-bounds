@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.lake/
+*.aux
+*.log
+!receipts/verify_run.log
+*.out
+*.toc
+*.xdv
+*.synctex.gz

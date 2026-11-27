@@ -1,0 +1,247 @@
+{
+ "title": "NEW_CURVES_CERT: three new singular plane curves, exact genus by two independent routes",
+ "all_pass": true,
+ "baseline_and_infinity_regressions": {
+  "y^2=x^3-x+1": {
+   "A": 1,
+   "RH": 1,
+   "expected": 1,
+   "local_deltas": [],
+   "all_agree": true
+  },
+  "y^2=x^2(x+1)": {
+   "A": 0,
+   "RH": 0,
+   "expected": 0,
+   "local_deltas": [
+    1
+   ],
+   "all_agree": true
+  },
+  "x^2=y^5 (B1 infinity regression)": {
+   "A": 0,
+   "RH": 0,
+   "expected": 0,
+   "local_deltas": [
+    2,
+    4
+   ],
+   "all_agree": true
+  },
+  "(x-y)^2=(2x+y)^5 (shifted infinity)": {
+   "A": 0,
+   "RH": 0,
+   "expected": 0,
+   "local_deltas": [
+    2,
+    4
+   ],
+   "all_agree": true
+  },
+  "x^2*y^2-x^2-y^2-x*y+1 (two inf nodes)": {
+   "A": 1,
+   "RH": 1,
+   "expected": 1,
+   "local_deltas": [
+    1,
+    1
+   ],
+   "all_agree": true
+  }
+ },
+ "curves": {
+  "C1_ramphoid_A4": {
+   "degree": 5,
+   "arithmetic_genus": 6,
+   "local_conductors": [
+    {
+     "point": "[0:0:1]",
+     "delta": 2,
+     "multiplicity_sequence": [
+      2,
+      2
+     ]
+    },
+    {
+     "point": "[0:1:0]",
+     "delta": 4,
+     "multiplicity_sequence": [
+      3,
+      2
+     ]
+    }
+   ],
+   "sum_delta": 6,
+   "genus_A_local_conductor_sum": 0,
+   "genus_B_riemann_hurwitz": 0,
+   "abs_irreducible": true,
+   "irreducibility_certificate": "Q-irreducible, smooth Q-point (1, 2)",
+   "internal_all_agree": true,
+   "independent_check": {
+    "method": "rational parametrisation x=t^2, y=t^4+t^5 (birational, inverse t=(y-x^2)/x^2)",
+    "parametrisation_satisfies_f": true,
+    "inverse_rational": true,
+    "genus": 0,
+    "hand_deltas": {
+     "[0:0:1]": 2,
+     "[0:1:0]": 4
+    }
+   },
+   "expected_deltas": [
+    2,
+    4
+   ],
+   "agree_with_independent": true,
+   "equation": "(y - x^2)^2 - x^5",
+   "PASS": true
+  },
+  "C2_superelliptic_E6_A2_infty": {
+   "degree": 7,
+   "arithmetic_genus": 15,
+   "local_conductors": [
+    {
+     "point": "[1:0:1]",
+     "delta": 1,
+     "multiplicity_sequence": [
+      2
+     ]
+    },
+    {
+     "point": "[0:0:1]",
+     "delta": 3,
+     "multiplicity_sequence": [
+      3
+     ]
+    },
+    {
+     "point": "[0:1:0]",
+     "delta": 9,
+     "multiplicity_sequence": [
+      4,
+      3
+     ]
+    }
+   ],
+   "sum_delta": 13,
+   "genus_A_local_conductor_sum": 2,
+   "genus_B_riemann_hurwitz": 2,
+   "abs_irreducible": true,
+   "irreducibility_certificate": "Q-irreducible, smooth Q-point (-1, 0)",
+   "internal_all_agree": true,
+   "independent_check": {
+    "method": "normalisation w=y/x, w^3 = x(x-1)^2(x+1): cyclic 3-cover of P^1 totally ramified at 0, 1, -1, inf  =>  2g-2 = -2*3 + 4*2",
+    "branch_points": [
+     "0",
+     "1",
+     "-1",
+     "inf"
+    ],
+    "all_totally_ramified": true,
+    "genus": 2,
+    "hand_deltas": {
+     "[0:0:1] (y^3=x^4, E6)": 3,
+     "[1:0:1] (y^3=u^2, A2)": 1,
+     "[0:1:0] (z^4 = x^7)": 9
+    },
+    "hand_arithmetic_genus": 15,
+    "hand_genus_via_deltas": 2
+   },
+   "expected_deltas": [
+    1,
+    3,
+    9
+   ],
+   "agree_with_independent": true,
+   "equation": "y^3 - x^4 (x-1)^2 (x+1)",
+   "PASS": true
+  },
+  "C3_quadruple_point_plus_cusp": {
+   "degree": 7,
+   "arithmetic_genus": 15,
+   "local_conductors": [
+    {
+     "point": "[1:0:1]",
+     "delta": 1,
+     "multiplicity_sequence": [
+      2
+     ]
+    },
+    {
+     "point": "[0:0:1]",
+     "delta": 6,
+     "multiplicity_sequence": [
+      4
+     ]
+    }
+   ],
+   "sum_delta": 7,
+   "genus_A_local_conductor_sum": 8,
+   "genus_B_riemann_hurwitz": 8,
+   "abs_irreducible": true,
+   "irreducibility_certificate": "Q-irreducible, smooth Q-point (2, 1)",
+   "internal_all_agree": true,
+   "independent_check": {
+    "method": "direct Taylor expansion + independent SymPy completeness check: ordinary quadruple point (tangent cone x*y*(x-y)*(x+2y)) at [0:0:1], ordinary cusp at [1:0:1], lex Groebner elimination x^5*(x-1)^2 with specialized y-gcds y^3, y, and squarefree degree-7 form at infinity; delta = 4*3/2 + 1 = 7; g = 15 - 7",
+    "ordinary_quadruple_point_at_origin": true,
+    "ordinary_cusp_at_(1,0)": true,
+    "independent_completeness_verified": true,
+    "lex_elim_x": "x**7 - 2*x**6 + x**5",
+    "gcd_y_at_x0": "y**3",
+    "gcd_y_at_x1": "y",
+    "infinity_smooth_verified": true,
+    "hand_deltas": {
+     "[0:0:1]": 6,
+     "[1:0:1]": 1
+    },
+    "hand_genus": 8,
+    "non_hyperelliptic_argument": "g^1_3 from projection at the quadruple point + Castelnuovo-Severi (g <= 2 if a g^1_2 existed) vs g = 8"
+   },
+   "expected_deltas": [
+    1,
+    6
+   ],
+   "agree_with_independent": true,
+   "equation": "3*x**7 - 6*x**6 + 2*x**5*y**2 - 5*x**5*y + 3*x**5 - x**4*y**2 + 4*x**4*y - 3*x**3*y**3 + x**3*y**2 + x**3*y + 3*x**2*y**5 + 3*x**2*y**4 + x**2*y**3 + x**2*y**2 + 3*x*y**5 - 2*x*y**4 - 2*x*y**3 - 3*y**7 + 3*y**6 - 70*y**5",
+   "PASS": true
+  }
+ },
+ "files_sha256": {
+  "compute_exact_genus.py": "17e52828cc6dd920d7061c70d0d1aad85b18b43bb36c899c9cd2719859785e9f",
+  "test_new_curves.py": "c10d058e092ea2f23f954b5fc400a42ed2979595dd9687206dd2f750e9aed3e0",
+  "DVRConductorNoGoingUp.lean": "c8a4c67791a980646f16317c2537287c4bc1af869b37e179e88548243b3217cc"
+ },
+ "lean_receipt_DVRConductorNoGoingUp": {
+  "module": "DVRConductorNoGoingUp",
+  "all_five_passed": true,
+  "kernels": [
+   "lean.exe",
+   "leanchecker.exe",
+   "con-leche.exe --verified",
+   "con-ron.exe --verified",
+   "nanoda_bin.exe"
+  ],
+  "source_sha256": "c8a4c67791a980646f16317c2537287c4bc1af869b37e179e88548243b3217cc",
+  "olean_sha256": "1c739996bd1be6480133bf2014041b5df4f0de53adaa94fe4a26e84df33a1557",
+  "export_sha256": "62b212ec2b989c5082195ac68d6dca8605f9f7ace0a202801fae7611090eccbe",
+  "targets": [
+   "DVRConductorNoGoingUp.dvd_of_cleared_monic_relation",
+   "DVRConductorNoGoingUp.dvr_integral_closed_in_away_of_reduced_quotient",
+   "DVRConductorNoGoingUp.normal_of_reduced_special_fiber_and_normal_generic_fiber",
+   "DVRConductorNoGoingUp.genus_squeeze_exact",
+   "DVRConductorNoGoingUp.cm_curve_bidegree_pa",
+   "DVRConductorNoGoingUp.cm_curve_exact_genus_6631",
+   "DVRConductorNoGoingUp.conic_completing_square",
+   "DVRConductorNoGoingUp.conic_strictly_pos_of_neg_disc"
+  ],
+  "lean_stdout_axioms": "'DVRConductorNoGoingUp.dvd_of_cleared_monic_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DVRConductorNoGoingUp.dvr_integral_closed_in_away_of_reduced_quotient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'DVRConductorNoGoingUp.normal_of_reduced_special_fiber_and_normal_generic_fiber' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'DVRConductorNoGoingUp.genus_squeeze_exact' depends on axioms: [propext, Quot.sound]\n'DVRConductorNoGoingUp.cm_curve_bidegree_pa' does not depend on any axioms\n'DVRConductorNoGoingUp.cm_curve_exact_genus_6631' depends on axioms: [propext, Quot.sound]\n'DVRConductorNoGoingUp.conic_completing_square' depends on axioms: [propext]\n'DVRConductorNoGoingUp.conic_strictly_pos_of_neg_disc' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "con_leche": "con-leche: accepted 13287 declarations (--verified)",
+  "con_ron": "con-ron: accepted 13287 declarations (--verified)",
+  "nanoda": "Checked 14336 declarations with no typechecker errors, 1 pretty printer errors: [ \"Unable to print axioms\", ]",
+  "receipt_file": "DVRConductorNoGoingUp_VERIFICATION.json"
+ },
+ "honest_scope": [
+  "Route A/B are exact rational computations; singular points, multiple tangent directions, and multiple Newton residual roots must be Q-rational (and irrational branch fibers in Route B must be simple, v(disc)=1); the code raises Unsupported otherwise.",
+  "Absolute irreducibility is certified by Q-irreducibility + a smooth Q-point (not by a general algorithm).",
+  "The Lean module certifies abstract algebraic integral descent (Liu Lemma 4.1.18) and conditional bidegree-(1156,269) genus-squeeze arithmetic (g_p = 6631); in Paper 4 the characteristic-zero bounds 6631 <= g(C) <= 16570 hold assuming Global Inputs (G1)-(G3), and the Lean module does NOT formalise the Python algorithm."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "note": "SHA-256 digests of the checker binaries and all Lean 4.33.1 Windows shared libraries (libleanshared.dll, libleanshared_1.dll, libleanshared_2.dll, libInit_shared.dll) used to generate DVRConductorNoGoingUp_VERIFICATION.json.",
+  "export_header": {
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+        "version": "4.33.1"
+      }
+    }
+  },
+  "nanoda_config": {
+    "config_file": "nanoda_DVRConductorNoGoingUp.json",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "binaries": {
+    "lean.exe": {
+      "bytes": 83456,
+      "sha256": "af49bacfabaa1fea71332ca0feae0fa1a60912219d5902291adc79f905bffb8d",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "official Lean C++ kernel (launcher)"
+    },
+    "libleanshared.dll": {
+      "bytes": 69859328,
+      "sha256": "9a3fdb05f1383ff50780d864d33d05e7385f74dec73209cdefd752ce3c8650cd",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "Lean 4.33.1 Windows shared library (part 0 of split libleanshared)"
+    },
+    "leanchecker.exe": {
+      "bytes": 115200,
+      "sha256": "31b506f83737b7d629fd11699df5aaf88c3b50be23c28219e6b283f0de98f85c",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "official Lean C++ kernel (.olean replay)"
+    },
+    "lean4export.exe": {
+      "bytes": 333312,
+      "sha256": "cd51ec5333203959273ef178556b93b4abdea77fcab5921aa0c50d0f2bd13c15",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "source_repo": "https://github.com/leanprover/lean4export",
+      "source_git_commit": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+      "implementation": "lean4export NDJSON exporter (version 3.1.0)"
+    },
+    "con-leche.exe": {
+      "bytes": 23436288,
+      "sha256": "5dc6d10f2608e217464b92fbcf823dbff3fc82f80f2610654da5d0b5f58e8538",
+      "toolchain_context": "executed from v4.36.0 bin dir",
+      "source_git_commit": "not recorded in prebuilt binary; pinned by executable SHA-256",
+      "implementation": "con-leche (Lean-implemented checker with formal consistency proof)"
+    },
+    "con-ron.exe": {
+      "bytes": 3703808,
+      "sha256": "d9cfda21442da3b5151da9387cecf7ab64ff6a82cede8f6689a36ab92d204f74",
+      "toolchain_context": "executed from v4.36.0 bin dir",
+      "source_git_commit": "not recorded in prebuilt binary; pinned by executable SHA-256",
+      "implementation": "con-ron (Rust port of con-leche)"
+    },
+    "nanoda_bin.exe": {
+      "bytes": 1088512,
+      "sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+      "toolchain_context": "executed from v4.36.0 bin dir",
+      "source_git_commit": "not recorded in prebuilt binary (reports version 0.4.17); pinned by executable SHA-256",
+      "implementation": "nanoda_bin 0.4.17 (independent Rust checker by Chris Bailey)"
+    },
+    "libleanshared_1.dll": {
+      "bytes": 52355072,
+      "sha256": "f66e47f5c96556b6592e81ca82ea22a73f835f4f0a3b9863111b459f20048114",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "Lean 4.33.1 Windows shared library (part 1 of split libleanshared, carrying kernel type checker symbols)"
+    },
+    "libleanshared_2.dll": {
+      "bytes": 57940480,
+      "sha256": "b300c2b440f7ed036f56dca5e2de92bedabddfd33fa5f7921866c72127b68b28",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "Lean 4.33.1 Windows shared library (part 2 of split libleanshared)"
+    },
+    "libInit_shared.dll": {
+      "bytes": 28137472,
+      "sha256": "78a70f06876c01c67d44e7ae5595f1447a0df5acaeca642db115d4089cc7002c",
+      "toolchain_context": "leanprover/lean4:v4.33.1",
+      "implementation": "Lean 4.33.1 Windows Init shared library"
+    }
+  }
+}
