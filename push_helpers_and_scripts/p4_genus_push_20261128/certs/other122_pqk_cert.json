@@ -1,0 +1,369 @@
+{
+  "Res_q3_equal_depth": 317520,
+  "centres": [
+    {
+      "L3_eps_c0": "138726*z + 343646",
+      "L3_eps_c1": "460980*z + 129737",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "438469*z + 506036",
+      "L3_stationarity_at_R": true,
+      "base_gain_per_point": 20,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^4": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR1/Fd": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "gR1^2/gR0": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^1 R^3",
+      "delta_per_point": 30,
+      "gain_per_point": 30,
+      "generators": [
+        "V/gR0^2",
+        "gR0^2/V",
+        "gR0/Fd^2",
+        "Fd^2/gR0",
+        "V/Fd^4",
+        "gR1/Fd",
+        "gR1^2/gR0",
+        "Fd*thR"
+      ],
+      "geom_points": 2,
+      "h": [
+        650352,
+        341681,
+        1
+      ],
+      "key": "[650352, 341681, 1]|fin|fin|mu6|d30",
+      "kind": "fin",
+      "max_H": 13,
+      "mu": 6,
+      "n_branches": 5,
+      "n_hensel": 288,
+      "new_units": 20,
+      "open_units": 0,
+      "rule": "PQ11R3",
+      "vanishing_factor": "P"
+    },
+    {
+      "L3_eps_c0": "977025*z + 559443",
+      "L3_eps_c1": "353811*z + 939800",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "383357*z + 988386",
+      "L3_stationarity_at_R": true,
+      "base_gain_per_point": 20,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^4": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR1/Fd": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "gR1^2/gR0": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^1 R^3",
+      "delta_per_point": 30,
+      "gain_per_point": 30,
+      "generators": [
+        "V/gR0^2",
+        "gR0^2/V",
+        "gR0/Fd^2",
+        "Fd^2/gR0",
+        "V/Fd^4",
+        "gR1/Fd",
+        "gR1^2/gR0",
+        "Fd*thR"
+      ],
+      "geom_points": 2,
+      "h": [
+        894233,
+        650765,
+        1
+      ],
+      "key": "[894233, 650765, 1]|fin|fin|mu6|d30",
+      "kind": "fin",
+      "max_H": 13,
+      "mu": 6,
+      "n_branches": 5,
+      "n_hensel": 288,
+      "new_units": 20,
+      "open_units": 0,
+      "rule": "PQ11R3",
+      "vanishing_factor": "Q"
+    },
+    {
+      "L3_eps_c0": "753887",
+      "L3_eps_c1": "814243",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "618002",
+      "L3_stationarity_at_R": true,
+      "base_gain_per_point": 20,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^4": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR1/Fd": [
+          "0",
+          "0",
+          "1"
+        ],
+        "gR1^2/gR0": [
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      "centre": [
+        103377,
+        1
+      ],
+      "config": "PQ^1 PQ^1 R^3 | PQ^1(d2) R^3",
+      "delta_per_point": 30,
+      "gain_per_point": 30,
+      "generators": [
+        "V/gR0^2",
+        "gR0^2/V",
+        "gR0/Fd^2",
+        "Fd^2/gR0",
+        "V/Fd^4",
+        "gR1/Fd",
+        "gR1^2/gR0",
+        "Fd*thR"
+      ],
+      "geom_points": 1,
+      "h": [
+        525740,
+        1
+      ],
+      "key": "[525740, 1]|fin|[103377, 1]|mu6|d30",
+      "kind": "fin",
+      "max_H": 13,
+      "mu": 6,
+      "n_branches": 3,
+      "n_hensel": 288,
+      "new_units": 10,
+      "open_units": 0,
+      "rule": "PQ11R3",
+      "vanishing_factor": "Q"
+    },
+    {
+      "L3_eps_c0": "170768",
+      "L3_eps_c1": "275856",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "449965",
+      "L3_stationarity_at_R": true,
+      "base_gain_per_point": 20,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^4": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR1/Fd": [
+          "0",
+          "0",
+          "1"
+        ],
+        "gR1^2/gR0": [
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      "centre": [
+        898472,
+        1
+      ],
+      "config": "PQ^1 PQ^1 R^3 | PQ^1(d2) R^3",
+      "delta_per_point": 30,
+      "gain_per_point": 30,
+      "generators": [
+        "V/gR0^2",
+        "gR0^2/V",
+        "gR0/Fd^2",
+        "Fd^2/gR0",
+        "V/Fd^4",
+        "gR1/Fd",
+        "gR1^2/gR0",
+        "Fd*thR"
+      ],
+      "geom_points": 1,
+      "h": [
+        975376,
+        1
+      ],
+      "key": "[975376, 1]|fin|[898472, 1]|mu6|d30",
+      "kind": "fin",
+      "max_H": 13,
+      "mu": 6,
+      "n_branches": 3,
+      "n_hensel": 288,
+      "new_units": 10,
+      "open_units": 0,
+      "rule": "PQ11R3",
+      "vanishing_factor": "P"
+    }
+  ],
+  "centres_total": 4,
+  "elapsed_sec": 177.36,
+  "lemma": "Lemma PQ11R3 (L3 second-order exclusion of {z_rho, z_rhobar} pairing + regular 3-cluster equal depth)",
+  "open_after": 0,
+  "open_before": 60,
+  "prime": 1000003,
+  "proved_new": 60,
+  "script_sha256": "1779f092c6c3478176254af308507203f9d041bc883aa44e36478cbe0cc37d15"
+}

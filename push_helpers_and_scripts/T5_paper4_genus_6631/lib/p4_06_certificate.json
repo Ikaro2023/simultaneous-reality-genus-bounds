@@ -1,0 +1,3264 @@
+{
+ "artifact_sha256": {
+  "base_sweep.json": "357b45d6f6b91e4cd1761109e38aa84680b85c418a4567ea481eed1886824ed1",
+  "rinf_r0_cert.json": "66914a6c41fdace274bcbbc5e60f38f0cfc45a528a2b166eca62252240781424",
+  "stage2.json": "4b8b2fa270e541364b2829f7b2e882baafef1b3d1cb71e30844a3f2801ac68de"
+ },
+ "inputs_sha256": {
+  "Ds_red.npy": "fe409d79f2322890a2edb621bc401b02f1e5a3f0fddabe9e65b5e9e26e3df895",
+  "Dt_red.npy": "fe409d79f2322890a2edb621bc401b02f1e5a3f0fddabe9e65b5e9e26e3df895",
+  "Ns_red.npy": "34da81675cb5766ea4a094e1acb4f5d36d24c689038e5766f26986faaa9d50b7",
+  "Nt_red.npy": "7bb0e51bd22fa992b0c1617275e675f208ac7eff4083110bfdfb7da2a2497fc5",
+  "cm_curve_E_mod_1000003.json.gz": "57ca947c1bc34d1b9af49116587a519fd7df2b7038fa516afc5a17062a6c2779",
+  "places.json": "1efe0a133c66ff912915a3dfe97667d1ea140abc29f8a963632d483e58ee7435",
+  "special_places.json": "cd79cd82add3c2020139dcceb50df89b3395695f99494970ccfbe82b8ee7ea62"
+ },
+ "lemmas": {
+  "lemma_T": {
+   "R=-5": {
+    "excluded": true,
+    "labels": [
+     [
+      "NI",
+      "L3 at z=0, gamma=-1/2"
+     ],
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "I",
+      "41666"
+     ],
+     [
+      "NI",
+      "L3 at z=inf, gamma=-1/2"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     false,
+     false
+    ],
+    "roots": [
+     "0^1",
+     "25^1",
+     "5^1",
+     "inf"
+    ]
+   },
+   "R=0": {
+    "excluded": true,
+    "labels": [
+     [
+      "I",
+      "643521"
+     ],
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "I",
+      "41666"
+     ],
+     [
+      "NI",
+      "L3 at z=inf, gamma=-1/2"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     false,
+     false
+    ],
+    "roots": [
+     "999998^1",
+     "25^1",
+     "5^1",
+     "inf"
+    ]
+   },
+   "R=5": {
+    "excluded": true,
+    "labels": [
+     [
+      "NI",
+      "L3 at z=0, gamma=-1/2"
+     ],
+     [
+      "I",
+      "643521"
+     ],
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "NI",
+      "L3 at z=inf, gamma=-1/2"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     false,
+     false
+    ],
+    "roots": [
+     "0^1",
+     "999998^1",
+     "25^1",
+     "inf"
+    ]
+   },
+   "R=inf": {
+    "excluded": true,
+    "labels": [
+     [
+      "NI",
+      "L3 at z=0, gamma=-1/2"
+     ],
+     [
+      "I",
+      "643521"
+     ],
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "I",
+      "41666"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     false,
+     false
+    ],
+    "roots": [
+     "0^1",
+     "999998^1",
+     "25^1",
+     "5^1"
+    ]
+   },
+   "R^2+8R-25": {
+    "excluded": false,
+    "labels": [
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "NI",
+      "L2 collision with singleton R"
+     ],
+     [
+      "L2",
+      "1000002*z + 999995"
+     ],
+     [
+      "L2",
+      "1000002*z + 999995"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     true,
+     true
+    ],
+    "roots": [
+     "25^1",
+     "z^1",
+     "1000002*z + 999995^2"
+    ]
+   },
+   "R^2-8R-25": {
+    "excluded": false,
+    "labels": [
+     [
+      "NI",
+      "L3 at z=25, gamma=-1"
+     ],
+     [
+      "NI",
+      "L2 collision with singleton R"
+     ],
+     [
+      "L2",
+      "1000002*z + 8"
+     ],
+     [
+      "L2",
+      "1000002*z + 8"
+     ]
+    ],
+    "partitions_compatible": [
+     false,
+     true,
+     true
+    ],
+    "roots": [
+     "25^1",
+     "z^1",
+     "1000002*z + 8^2"
+    ]
+   }
+  },
+  "symbolic": {
+   "G1_equals_paper_formula": true,
+   "R0_triple_cluster": {
+    "b0": "-1/14",
+    "b0_mod_p": 642859,
+    "d2_at_centre": "8/3125",
+    "t0": "b/2 + 1/12"
+   },
+   "Rinf_Phi_expansion_at_zinf": {
+    "c1": "0",
+    "c2": "-6*b + 12*t - 25",
+    "c3": "-14*b - 625",
+    "c4": "234*b - 468*t - 15625",
+    "c5": "-1054*b - 390625"
+   },
+   "Rinf_s4zeta_at_s0": "-6*b + 12*t - 25",
+   "Rinf_t_dominant_quartic": "12*z*(z - 25)*(z - 5)*(z + 5)",
+   "Rinf_triple_cluster": {
+    "b0": "-625/14",
+    "b0_mod_p": 785672,
+    "c4_at_centre": "-16600",
+    "t0": "b/2 + 25/12"
+   },
+   "phi_t_formula": "12(z^2-25)/(P(z)Q(z)) - 12R(R^2-25)/(P(R)Q(R) z)"
+  },
+  "triple_cluster_identity": {
+   "Phi2": "B0*xa*xb",
+   "Res(10x^2+11x+10, same at 1-x)": 317520,
+   "Theta_min_degree": 3,
+   "q2": "-20*xa**2 - 22*xa*xb - 20*xb**2",
+   "res_unit_mod_p": true
+  }
+ },
+ "open_centres_other122": [
+  {
+   "configs": [
+    "R^4 reg^1"
+   ],
+   "delta_per_point": 110,
+   "geom_points": 5,
+   "h": [
+    206020,
+    493889,
+    120926,
+    167834,
+    599421,
+    1
+   ],
+   "kind": "fin",
+   "mu": 11,
+   "open_units": 175,
+   "proved_per_point": 75,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 reg^3"
+   ],
+   "delta_per_point": 67,
+   "geom_points": 7,
+   "h": [
+    124976,
+    177606,
+    975775,
+    594680,
+    914363,
+    794501,
+    907554,
+    1
+   ],
+   "kind": "fin",
+   "mu": 10,
+   "open_units": 133,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^3 reg^2"
+   ],
+   "delta_per_point": 32,
+   "geom_points": 7,
+   "h": [
+    924459,
+    685914,
+    37535,
+    186650,
+    279891,
+    46454,
+    258699,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 98,
+   "proved_per_point": 18,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 reg^4"
+   ],
+   "delta_per_point": 54,
+   "geom_points": 5,
+   "h": [
+    404404,
+    519852,
+    587308,
+    703549,
+    696370,
+    1
+   ],
+   "kind": "fin",
+   "mu": 9,
+   "open_units": 85,
+   "proved_per_point": 37,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^4 reg^1"
+   ],
+   "delta_per_point": 110,
+   "geom_points": 2,
+   "h": [
+    784023,
+    808995,
+    1
+   ],
+   "kind": "fin",
+   "mu": 11,
+   "open_units": 70,
+   "proved_per_point": 75,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 reg^3"
+   ],
+   "delta_per_point": 67,
+   "geom_points": 3,
+   "h": [
+    67506,
+    339471,
+    396981,
+    1
+   ],
+   "kind": "fin",
+   "mu": 10,
+   "open_units": 57,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^3 reg^2"
+   ],
+   "delta_per_point": 32,
+   "geom_points": 3,
+   "h": [
+    856608,
+    453969,
+    192220,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 42,
+   "proved_per_point": 18,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^3 R^1"
+   ],
+   "delta_per_point": 56,
+   "geom_points": 2,
+   "h": [
+    35165,
+    130060,
+    1
+   ],
+   "kind": "fin",
+   "mu": 8,
+   "open_units": 38,
+   "proved_per_point": 37,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^3 R^1"
+   ],
+   "delta_per_point": 56,
+   "geom_points": 2,
+   "h": [
+    379003,
+    212203,
+    1
+   ],
+   "kind": "fin",
+   "mu": 8,
+   "open_units": 38,
+   "proved_per_point": 37,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^4 reg^1"
+   ],
+   "delta_per_point": 110,
+   "geom_points": 1,
+   "h": [
+    858355,
+    1
+   ],
+   "kind": "fin",
+   "mu": 11,
+   "open_units": 35,
+   "proved_per_point": 75,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 reg^4"
+   ],
+   "delta_per_point": 54,
+   "geom_points": 2,
+   "h": [
+    432449,
+    686158,
+    1
+   ],
+   "kind": "fin",
+   "mu": 9,
+   "open_units": 34,
+   "proved_per_point": 37,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 inf^3 reg^1"
+   ],
+   "delta_per_point": 42,
+   "geom_points": 2,
+   "h": [
+    745354,
+    316692,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 30,
+   "proved_per_point": 27,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 inf^1 reg^3"
+   ],
+   "delta_per_point": 14,
+   "geom_points": 6,
+   "h": [
+    523887,
+    571766,
+    832721,
+    18,
+    795766,
+    287043,
+    1
+   ],
+   "kind": "fin",
+   "mu": 5,
+   "open_units": 24,
+   "proved_per_point": 10,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^1 R^3"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    650352,
+    341681,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 20,
+   "proved_per_point": 20,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^1 R^3"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    894233,
+    650765,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 20,
+   "proved_per_point": 20,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 reg^3"
+   ],
+   "delta_per_point": 67,
+   "geom_points": 1,
+   "h": [
+    618079,
+    1
+   ],
+   "kind": "fin",
+   "mu": 10,
+   "open_units": 19,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 reg^3"
+   ],
+   "delta_per_point": 67,
+   "geom_points": 1,
+   "h": [
+    651478,
+    1
+   ],
+   "kind": "fin",
+   "mu": 10,
+   "open_units": 19,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^2"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    313639,
+    44727,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 18,
+   "proved_per_point": 21,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^2"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    487295,
+    483051,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 18,
+   "proved_per_point": 21,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^2"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    802177,
+    579047,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 18,
+   "proved_per_point": 21,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^2"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    697038,
+    814157,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 18,
+   "proved_per_point": 21,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 reg^4"
+   ],
+   "delta_per_point": 54,
+   "geom_points": 1,
+   "h": [
+    614699,
+    1
+   ],
+   "kind": "fin",
+   "mu": 9,
+   "open_units": 17,
+   "proved_per_point": 37,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^2 PQ^2 R^1",
+    "PQ^2(d2) R^1"
+   ],
+   "delta_per_point": 61,
+   "geom_points": 1,
+   "h": [
+    818182,
+    1
+   ],
+   "kind": "fin",
+   "mu": 11,
+   "open_units": 16,
+   "proved_per_point": 45,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^2 PQ^2 R^1",
+    "PQ^2(d2) R^1"
+   ],
+   "delta_per_point": 61,
+   "geom_points": 1,
+   "h": [
+    857149,
+    1
+   ],
+   "kind": "fin",
+   "mu": 11,
+   "open_units": 16,
+   "proved_per_point": 45,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 R^2 reg^1"
+   ],
+   "delta_per_point": 8,
+   "geom_points": 3,
+   "h": [
+    131289,
+    10849,
+    62755,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 15,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^3 R^1 reg^1"
+   ],
+   "delta_per_point": 42,
+   "geom_points": 1,
+   "h": [
+    403959,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 15,
+   "proved_per_point": 27,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^3 R^1 reg^1"
+   ],
+   "delta_per_point": 42,
+   "geom_points": 1,
+   "h": [
+    596040,
+    1
+   ],
+   "kind": "fin",
+   "mu": 7,
+   "open_units": 15,
+   "proved_per_point": 27,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^3 R^1 reg^1"
+   ],
+   "delta_per_point": 63,
+   "geom_points": 1,
+   "h": [
+    226346,
+    1
+   ],
+   "kind": "binf",
+   "mu": 7,
+   "open_units": 15,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^3 R^1 reg^1"
+   ],
+   "delta_per_point": 63,
+   "geom_points": 1,
+   "h": [
+    773663,
+    1
+   ],
+   "kind": "binf",
+   "mu": 7,
+   "open_units": 15,
+   "proved_per_point": 48,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^3 reg^2"
+   ],
+   "delta_per_point": 32,
+   "geom_points": 1,
+   "h": [
+    22500,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 14,
+   "proved_per_point": 18,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^3 reg^2"
+   ],
+   "delta_per_point": 32,
+   "geom_points": 1,
+   "h": [
+    896431,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 14,
+   "proved_per_point": 18,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 R^2 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 4,
+   "h": [
+    68209,
+    882706,
+    972104,
+    44692,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 12,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 R^2 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 4,
+   "h": [
+    943293,
+    797709,
+    973907,
+    88092,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 12,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 4,
+   "h": [
+    583674,
+    583049,
+    376648,
+    296679,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 12,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 R^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 3,
+   "h": [
+    167575,
+    772450,
+    311106,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 12,
+   "proved_per_point": 2,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 R^1 reg^3"
+   ],
+   "delta_per_point": 14,
+   "geom_points": 3,
+   "h": [
+    170840,
+    614667,
+    243405,
+    1
+   ],
+   "kind": "fin",
+   "mu": 5,
+   "open_units": 12,
+   "proved_per_point": 10,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^2 reg^1"
+   ],
+   "delta_per_point": 8,
+   "geom_points": 2,
+   "h": [
+    662422,
+    254575,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 10,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^2 reg^1"
+   ],
+   "delta_per_point": 18,
+   "geom_points": 2,
+   "h": [
+    923199,
+    755155,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 10,
+   "proved_per_point": 13,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^1 R^3",
+    "PQ^1(d2) R^3"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 1,
+   "h": [
+    525740,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 10,
+   "proved_per_point": 20,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^1 R^3",
+    "PQ^1(d2) R^3"
+   ],
+   "delta_per_point": 30,
+   "geom_points": 1,
+   "h": [
+    975376,
+    1
+   ],
+   "kind": "fin",
+   "mu": 6,
+   "open_units": 10,
+   "proved_per_point": 20,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 inf^2 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 2,
+   "h": [
+    951589,
+    166120,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 8,
+   "proved_per_point": 2,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 R^1 reg^3"
+   ],
+   "delta_per_point": 14,
+   "geom_points": 2,
+   "h": [
+    738540,
+    81584,
+    1
+   ],
+   "kind": "fin",
+   "mu": 5,
+   "open_units": 8,
+   "proved_per_point": 10,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^1 reg^3"
+   ],
+   "delta_per_point": 20,
+   "geom_points": 2,
+   "h": [
+    68287,
+    0,
+    1
+   ],
+   "kind": "binf",
+   "mu": 5,
+   "open_units": 8,
+   "proved_per_point": 16,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^1 reg^3"
+   ],
+   "delta_per_point": 20,
+   "geom_points": 2,
+   "h": [
+    614643,
+    0,
+    1
+   ],
+   "kind": "binf",
+   "mu": 5,
+   "open_units": 8,
+   "proved_per_point": 16,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 2,
+   "h": [
+    63689,
+    7847,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 6,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 2,
+   "h": [
+    454537,
+    275373,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 6,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 R^2 reg^1"
+   ],
+   "delta_per_point": 8,
+   "geom_points": 1,
+   "h": [
+    270582,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 5,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^2 reg^1"
+   ],
+   "delta_per_point": 8,
+   "geom_points": 1,
+   "h": [
+    485342,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 5,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^2 inf^2 reg^1"
+   ],
+   "delta_per_point": 8,
+   "geom_points": 1,
+   "h": [
+    893470,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 5,
+   "proved_per_point": 3,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^2 reg^1"
+   ],
+   "delta_per_point": 18,
+   "geom_points": 1,
+   "h": [
+    340470,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 5,
+   "proved_per_point": 13,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^2 reg^1"
+   ],
+   "delta_per_point": 18,
+   "geom_points": 1,
+   "h": [
+    904389,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 5,
+   "proved_per_point": 13,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^1 reg^3",
+    "25^1 R^3 reg^1"
+   ],
+   "delta_per_point": 55,
+   "geom_points": 1,
+   "h": [
+    999998,
+    1
+   ],
+   "kind": "binf",
+   "mu": 10,
+   "open_units": 5,
+   "proved_per_point": 50,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^1 reg^3",
+    "25^1 R^3 reg^1"
+   ],
+   "delta_per_point": 55,
+   "geom_points": 1,
+   "h": [
+    5,
+    1
+   ],
+   "kind": "binf",
+   "mu": 10,
+   "open_units": 5,
+   "proved_per_point": 50,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 R^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 1,
+   "h": [
+    435375,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 4,
+   "proved_per_point": 2,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 inf^2 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 1,
+   "h": [
+    700991,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 4,
+   "proved_per_point": 2,
+   "rule": null
+  },
+  {
+   "configs": [
+    "R^1 inf^2 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 1,
+   "h": [
+    922843,
+    1
+   ],
+   "kind": "fin",
+   "mu": 3,
+   "open_units": 4,
+   "proved_per_point": 2,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 2,
+   "h": [
+    595306,
+    304760,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 4,
+   "proved_per_point": 4,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 PQ^1 PQ^2 R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    76933,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^1 inf^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    685395,
+    263889,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 PQ^1 PQ^2 R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    827593,
+    379315,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 PQ^1 PQ^2 R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    358494,
+    433963,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1 PQ^2 R^1 inf^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    768437,
+    696602,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 PQ^1 PQ^2 R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    923070,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 4,
+   "proved_per_point": 7,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^1 R^1 reg^3"
+   ],
+   "delta_per_point": 14,
+   "geom_points": 1,
+   "h": [
+    375028,
+    1
+   ],
+   "kind": "fin",
+   "mu": 5,
+   "open_units": 4,
+   "proved_per_point": 10,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 PQ^1 PQ^1 R^1",
+    "25^2 PQ^1(d2) R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    7,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1(d2) R^1 inf^2"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    58834,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "PQ^1(d2) R^1 inf^2"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    439019,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 PQ^1 PQ^1 R^1",
+    "25^2 PQ^1(d2) R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    999992,
+    1
+   ],
+   "kind": "binf",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 PQ^1(d2) R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    1000002,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^2 reg^2"
+   ],
+   "delta_per_point": 12,
+   "geom_points": 1,
+   "h": [
+    227491,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 3,
+   "proved_per_point": 9,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^2 reg^2"
+   ],
+   "delta_per_point": 12,
+   "geom_points": 1,
+   "h": [
+    396074,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 3,
+   "proved_per_point": 9,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^2 reg^2"
+   ],
+   "delta_per_point": 12,
+   "geom_points": 1,
+   "h": [
+    603929,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 3,
+   "proved_per_point": 9,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^1 R^2 reg^2"
+   ],
+   "delta_per_point": 12,
+   "geom_points": 1,
+   "h": [
+    772512,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 3,
+   "proved_per_point": 9,
+   "rule": null
+  },
+  {
+   "configs": [
+    "0^2 PQ^1(d2) R^1"
+   ],
+   "delta_per_point": 9,
+   "geom_points": 1,
+   "h": [
+    5,
+    1
+   ],
+   "kind": "fin",
+   "mu": 4,
+   "open_units": 3,
+   "proved_per_point": 6,
+   "rule": null
+  },
+  {
+   "configs": [
+    "D14: t/b integrality unproved"
+   ],
+   "delta_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    999978,
+    8,
+    1
+   ],
+   "kind": "binf",
+   "mu": 2,
+   "open_units": 2,
+   "proved_per_point": 0,
+   "rule": null
+  },
+  {
+   "configs": [
+    "D14: t/b integrality unproved"
+   ],
+   "delta_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    999978,
+    999995,
+    1
+   ],
+   "kind": "binf",
+   "mu": 2,
+   "open_units": 2,
+   "proved_per_point": 0,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 1,
+   "h": [
+    452414,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 2,
+   "proved_per_point": 4,
+   "rule": null
+  },
+  {
+   "configs": [
+    "25^2 R^1 reg^2"
+   ],
+   "delta_per_point": 6,
+   "geom_points": 1,
+   "h": [
+    496351,
+    1
+   ],
+   "kind": "binf",
+   "mu": 3,
+   "open_units": 2,
+   "proved_per_point": 4,
+   "rule": null
+  }
+ ],
+ "places": [
+  {
+   "base_gain": 0,
+   "deg_P": 1,
+   "delta": 1,
+   "final_gain": 1,
+   "h": [
+    312872,
+    1
+   ],
+   "m_disc": 2,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 0,
+   "h": [
+    999978,
+    8,
+    1
+   ],
+   "m_disc": 2,
+   "status": "open:R^2+8R-25 (Lemma T not excluded: root collides with R)"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    724326,
+    818983,
+    1
+   ],
+   "m_disc": 2,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 0,
+   "h": [
+    999978,
+    999995,
+    1
+   ],
+   "m_disc": 2,
+   "status": "open:R^2-8R-25 (Lemma T not excluded: root collides with R)"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 8,
+   "delta": 8,
+   "final_gain": 8,
+   "h": [
+    115063,
+    701499,
+    900905,
+    757396,
+    406885,
+    104222,
+    980827,
+    232182,
+    1
+   ],
+   "m_disc": 2,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 18,
+   "delta": 18,
+   "final_gain": 18,
+   "h": [
+    587576,
+    667508,
+    898382,
+    274985,
+    846627,
+    309045,
+    686842,
+    331365,
+    865728,
+    997997,
+    447454,
+    309131,
+    636296,
+    374618,
+    151610,
+    341532,
+    319356,
+    998290,
+    1
+   ],
+   "m_disc": 2,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    80890,
+    0,
+    1
+   ],
+   "m_disc": 3,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    146063,
+    0,
+    1
+   ],
+   "m_disc": 3,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    425395,
+    0,
+    1
+   ],
+   "m_disc": 3,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    839105,
+    0,
+    1
+   ],
+   "m_disc": 3,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    3,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    19636,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    119324,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    137774,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    214009,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    277841,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    333326,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    354503,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    645500,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    666677,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    709505,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 1,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    980367,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    1000000,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 4,
+   "final_gain": 4,
+   "h": [
+    75,
+    4,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 4,
+   "final_gain": 4,
+   "h": [
+    666677,
+    666670,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 2,
+   "delta": 4,
+   "final_gain": 4,
+   "h": [
+    124279,
+    821534,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 3,
+   "deg_P": 3,
+   "delta": 6,
+   "final_gain": 6,
+   "h": [
+    78093,
+    916068,
+    2724,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 6,
+   "delta": 12,
+   "final_gain": 12,
+   "h": [
+    74414,
+    795721,
+    390680,
+    228116,
+    434301,
+    950076,
+    1
+   ],
+   "m_disc": 4,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    68347,
+    1
+   ],
+   "m_disc": 5,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 2,
+   "final_gain": 2,
+   "h": [
+    344104,
+    1
+   ],
+   "m_disc": 5,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 4,
+   "deg_P": 2,
+   "delta": 4,
+   "final_gain": 4,
+   "h": [
+    65548,
+    653944,
+    1
+   ],
+   "m_disc": 5,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 1,
+   "delta": 4,
+   "final_gain": 4,
+   "h": [
+    32451,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 2,
+   "delta": 8,
+   "final_gain": 8,
+   "h": [
+    223666,
+    0,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 2,
+   "delta": 8,
+   "final_gain": 8,
+   "h": [
+    348400,
+    0,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 4,
+   "delta": 16,
+   "final_gain": 16,
+   "h": [
+    614305,
+    885415,
+    745219,
+    380963,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 9,
+   "delta": 36,
+   "final_gain": 36,
+   "h": [
+    839176,
+    887088,
+    986753,
+    201590,
+    978579,
+    417298,
+    133272,
+    658011,
+    601601,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 29,
+   "delta": 116,
+   "final_gain": 116,
+   "h": [
+    496927,
+    230444,
+    68486,
+    542101,
+    169504,
+    781422,
+    624702,
+    916407,
+    375663,
+    834534,
+    958765,
+    47477,
+    36884,
+    226927,
+    25690,
+    848829,
+    646365,
+    468780,
+    415221,
+    362843,
+    930425,
+    983446,
+    505884,
+    520769,
+    263494,
+    974552,
+    44155,
+    711478,
+    521991,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 0,
+   "deg_P": 36,
+   "delta": 144,
+   "final_gain": 144,
+   "h": [
+    450185,
+    34216,
+    942793,
+    983097,
+    987367,
+    524159,
+    93429,
+    974638,
+    945196,
+    439227,
+    498146,
+    107554,
+    394251,
+    150105,
+    765445,
+    188325,
+    638994,
+    642634,
+    53316,
+    955456,
+    674846,
+    322574,
+    152213,
+    72286,
+    223292,
+    980252,
+    266462,
+    504448,
+    420410,
+    78196,
+    12527,
+    898784,
+    787886,
+    362042,
+    430548,
+    599584,
+    1
+   ],
+   "m_disc": 8,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 6,
+   "h": [
+    15,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 6,
+   "h": [
+    333336,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 6,
+   "h": [
+    666667,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 6,
+   "h": [
+    999988,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 6,
+   "h": [
+    63689,
+    7847,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 12,
+   "h": [
+    352979,
+    117668,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 6,
+   "h": [
+    454537,
+    275373,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 12,
+   "h": [
+    90898,
+    636361,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 12,
+   "h": [
+    142854,
+    714295,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 12,
+   "h": [
+    365870,
+    878038,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 4,
+   "delta": 24,
+   "final_gain": 12,
+   "h": [
+    68209,
+    882706,
+    972104,
+    44692,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 4,
+   "delta": 24,
+   "final_gain": 12,
+   "h": [
+    943293,
+    797709,
+    973907,
+    88092,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 12,
+   "deg_P": 4,
+   "delta": 24,
+   "final_gain": 12,
+   "h": [
+    583674,
+    583049,
+    376648,
+    296679,
+    1
+   ],
+   "m_disc": 12,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 2,
+   "h": [
+    435375,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 4,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 4,
+   "h": [
+    452414,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 4,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 4,
+   "h": [
+    496351,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 2,
+   "h": [
+    700991,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 2,
+   "deg_P": 1,
+   "delta": 6,
+   "final_gain": 2,
+   "h": [
+    922843,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 4,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 4,
+   "h": [
+    951589,
+    166120,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 8,
+   "deg_P": 2,
+   "delta": 12,
+   "final_gain": 8,
+   "h": [
+    595306,
+    304760,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 3,
+   "delta": 18,
+   "final_gain": 6,
+   "h": [
+    167575,
+    772450,
+    311106,
+    1
+   ],
+   "m_disc": 14,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 3,
+   "deg_P": 1,
+   "delta": 8,
+   "final_gain": 3,
+   "h": [
+    270582,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 3,
+   "deg_P": 1,
+   "delta": 8,
+   "final_gain": 3,
+   "h": [
+    485342,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 3,
+   "deg_P": 1,
+   "delta": 8,
+   "final_gain": 3,
+   "h": [
+    893470,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    25,
+    76933,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 2,
+   "delta": 16,
+   "final_gain": 6,
+   "h": [
+    662422,
+    254575,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    685395,
+    263889,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    827593,
+    379315,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    358494,
+    433963,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    768437,
+    696602,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 14,
+   "deg_P": 2,
+   "delta": 18,
+   "final_gain": 14,
+   "h": [
+    25,
+    923070,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 9,
+   "deg_P": 3,
+   "delta": 24,
+   "final_gain": 9,
+   "h": [
+    131289,
+    10849,
+    62755,
+    1
+   ],
+   "m_disc": 18,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 9,
+   "final_gain": 6,
+   "h": [
+    7,
+    1
+   ],
+   "m_disc": 19,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 9,
+   "final_gain": 6,
+   "h": [
+    58834,
+    1
+   ],
+   "m_disc": 19,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 9,
+   "final_gain": 6,
+   "h": [
+    439019,
+    1
+   ],
+   "m_disc": 19,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 9,
+   "final_gain": 6,
+   "h": [
+    999992,
+    1
+   ],
+   "m_disc": 19,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 6,
+   "deg_P": 1,
+   "delta": 9,
+   "final_gain": 6,
+   "h": [
+    1000002,
+    1
+   ],
+   "m_disc": 19,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 9,
+   "deg_P": 1,
+   "delta": 12,
+   "final_gain": 9,
+   "h": [
+    227491,
+    1
+   ],
+   "m_disc": 24,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 9,
+   "deg_P": 1,
+   "delta": 12,
+   "final_gain": 9,
+   "h": [
+    396074,
+    1
+   ],
+   "m_disc": 24,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 9,
+   "deg_P": 1,
+   "delta": 12,
+   "final_gain": 9,
+   "h": [
+    603929,
+    1
+   ],
+   "m_disc": 24,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 9,
+   "deg_P": 1,
+   "delta": 12,
+   "final_gain": 9,
+   "h": [
+    772512,
+    1
+   ],
+   "m_disc": 24,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 10,
+   "deg_P": 1,
+   "delta": 14,
+   "final_gain": 10,
+   "h": [
+    375028,
+    1
+   ],
+   "m_disc": 30,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 20,
+   "deg_P": 2,
+   "delta": 28,
+   "final_gain": 20,
+   "h": [
+    738540,
+    81584,
+    1
+   ],
+   "m_disc": 30,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 30,
+   "deg_P": 3,
+   "delta": 42,
+   "final_gain": 30,
+   "h": [
+    170840,
+    614667,
+    243405,
+    1
+   ],
+   "m_disc": 30,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 60,
+   "deg_P": 6,
+   "delta": 84,
+   "final_gain": 60,
+   "h": [
+    523887,
+    571766,
+    832721,
+    18,
+    795766,
+    287043,
+    1
+   ],
+   "m_disc": 30,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 13,
+   "deg_P": 1,
+   "delta": 18,
+   "final_gain": 13,
+   "h": [
+    340470,
+    1
+   ],
+   "m_disc": 38,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 13,
+   "deg_P": 1,
+   "delta": 18,
+   "final_gain": 13,
+   "h": [
+    904389,
+    1
+   ],
+   "m_disc": 38,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 26,
+   "deg_P": 2,
+   "delta": 36,
+   "final_gain": 26,
+   "h": [
+    923199,
+    755155,
+    1
+   ],
+   "m_disc": 38,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 32,
+   "deg_P": 2,
+   "delta": 40,
+   "final_gain": 32,
+   "h": [
+    68287,
+    0,
+    1
+   ],
+   "m_disc": 42,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 32,
+   "deg_P": 2,
+   "delta": 40,
+   "final_gain": 32,
+   "h": [
+    614643,
+    0,
+    1
+   ],
+   "m_disc": 42,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 20,
+   "deg_P": 1,
+   "delta": 30,
+   "final_gain": 20,
+   "h": [
+    525740,
+    1
+   ],
+   "m_disc": 61,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 20,
+   "deg_P": 1,
+   "delta": 30,
+   "final_gain": 20,
+   "h": [
+    975376,
+    1
+   ],
+   "m_disc": 61,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 40,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 40,
+   "h": [
+    650352,
+    341681,
+    1
+   ],
+   "m_disc": 61,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 40,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 40,
+   "h": [
+    894233,
+    650765,
+    1
+   ],
+   "m_disc": 61,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 42,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 42,
+   "h": [
+    313639,
+    44727,
+    1
+   ],
+   "m_disc": 63,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 42,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 42,
+   "h": [
+    487295,
+    483051,
+    1
+   ],
+   "m_disc": 63,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 42,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 42,
+   "h": [
+    802177,
+    579047,
+    1
+   ],
+   "m_disc": 63,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 42,
+   "deg_P": 2,
+   "delta": 60,
+   "final_gain": 42,
+   "h": [
+    697038,
+    814157,
+    1
+   ],
+   "m_disc": 63,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 18,
+   "deg_P": 1,
+   "delta": 32,
+   "final_gain": 18,
+   "h": [
+    22500,
+    1
+   ],
+   "m_disc": 68,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 18,
+   "deg_P": 1,
+   "delta": 32,
+   "final_gain": 18,
+   "h": [
+    896431,
+    1
+   ],
+   "m_disc": 68,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 54,
+   "deg_P": 3,
+   "delta": 96,
+   "final_gain": 54,
+   "h": [
+    856608,
+    453969,
+    192220,
+    1
+   ],
+   "m_disc": 68,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 126,
+   "deg_P": 7,
+   "delta": 224,
+   "final_gain": 126,
+   "h": [
+    924459,
+    685914,
+    37535,
+    186650,
+    279891,
+    46454,
+    258699,
+    1
+   ],
+   "m_disc": 68,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 27,
+   "deg_P": 1,
+   "delta": 42,
+   "final_gain": 27,
+   "h": [
+    403959,
+    1
+   ],
+   "m_disc": 84,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 27,
+   "deg_P": 1,
+   "delta": 42,
+   "final_gain": 27,
+   "h": [
+    596040,
+    1
+   ],
+   "m_disc": 84,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 54,
+   "deg_P": 2,
+   "delta": 84,
+   "final_gain": 54,
+   "h": [
+    745354,
+    316692,
+    1
+   ],
+   "m_disc": 84,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 37,
+   "deg_P": 1,
+   "delta": 54,
+   "final_gain": 37,
+   "h": [
+    614699,
+    1
+   ],
+   "m_disc": 111,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 74,
+   "deg_P": 2,
+   "delta": 108,
+   "final_gain": 74,
+   "h": [
+    432449,
+    686158,
+    1
+   ],
+   "m_disc": 111,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 185,
+   "deg_P": 5,
+   "delta": 270,
+   "final_gain": 185,
+   "h": [
+    404404,
+    519852,
+    587308,
+    703549,
+    696370,
+    1
+   ],
+   "m_disc": 111,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 74,
+   "deg_P": 2,
+   "delta": 112,
+   "final_gain": 74,
+   "h": [
+    35165,
+    130060,
+    1
+   ],
+   "m_disc": 112,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 74,
+   "deg_P": 2,
+   "delta": 112,
+   "final_gain": 74,
+   "h": [
+    379003,
+    212203,
+    1
+   ],
+   "m_disc": 112,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 50,
+   "deg_P": 1,
+   "delta": 55,
+   "final_gain": 50,
+   "h": [
+    999998,
+    1
+   ],
+   "m_disc": 115,
+   "status": "proved:Lemma T (R=5)"
+  },
+  {
+   "base_gain": 48,
+   "deg_P": 1,
+   "delta": 63,
+   "final_gain": 48,
+   "h": [
+    226346,
+    1
+   ],
+   "m_disc": 126,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 48,
+   "deg_P": 1,
+   "delta": 63,
+   "final_gain": 48,
+   "h": [
+    773663,
+    1
+   ],
+   "m_disc": 126,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 47,
+   "deg_P": 1,
+   "delta": 63,
+   "final_gain": 47,
+   "h": [
+    818182,
+    1
+   ],
+   "m_disc": 126,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 47,
+   "deg_P": 1,
+   "delta": 63,
+   "final_gain": 47,
+   "h": [
+    857149,
+    1
+   ],
+   "m_disc": 126,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 56,
+   "deg_P": 1,
+   "delta": 64,
+   "final_gain": 56,
+   "h": [
+    5,
+    1
+   ],
+   "m_disc": 134,
+   "status": "proved:Lemma T (R=-5)"
+  },
+  {
+   "base_gain": 26,
+   "deg_P": 1,
+   "delta": 69,
+   "final_gain": 69,
+   "h": [
+    0,
+    1
+   ],
+   "m_disc": 138,
+   "status": "proved:Lemma T (R=0)"
+  },
+  {
+   "base_gain": 48,
+   "deg_P": 1,
+   "delta": 67,
+   "final_gain": 48,
+   "h": [
+    618079,
+    1
+   ],
+   "m_disc": 141,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 48,
+   "deg_P": 1,
+   "delta": 67,
+   "final_gain": 48,
+   "h": [
+    651478,
+    1
+   ],
+   "m_disc": 141,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 144,
+   "deg_P": 3,
+   "delta": 201,
+   "final_gain": 144,
+   "h": [
+    67506,
+    339471,
+    396981,
+    1
+   ],
+   "m_disc": 141,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 336,
+   "deg_P": 7,
+   "delta": 469,
+   "final_gain": 336,
+   "h": [
+    124976,
+    177606,
+    975775,
+    594680,
+    914363,
+    794501,
+    907554,
+    1
+   ],
+   "m_disc": 141,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 75,
+   "deg_P": 1,
+   "delta": 110,
+   "final_gain": 75,
+   "h": [
+    858355,
+    1
+   ],
+   "m_disc": 220,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 150,
+   "deg_P": 2,
+   "delta": 220,
+   "final_gain": 150,
+   "h": [
+    784023,
+    808995,
+    1
+   ],
+   "m_disc": 220,
+   "status": "proved:l(r0) unit"
+  },
+  {
+   "base_gain": 375,
+   "deg_P": 5,
+   "delta": 550,
+   "final_gain": 375,
+   "h": [
+    206020,
+    493889,
+    120926,
+    167834,
+    599421,
+    1
+   ],
+   "m_disc": 220,
+   "status": "proved:l(r0) unit"
+  }
+ ],
+ "prime": 1000003,
+ "script_sha256": {
+  "p4_alg.py": "dd7b843f50973615845133f2e138b3137740260f2d774467d870091557146f8c",
+  "p4_branches.py": "3ffbcf7c13a80a1d9f6541deef9e996610cc501a29cd1025b3807e7021467806",
+  "p4_cluster3.py": "f7618069a43deb374265c59bfe1500f1b43499172c93d9b84411ef0ff625bec0",
+  "p4_common.py": "6ce7e3e33067d7e768a754a92ccf5ff702ba2303bc06296bcfffd529418c3eeb",
+  "p4_gens.py": "bc619199128a2ac336e358473cc7deccfaf0100f3d796f6d8734e121c991d527",
+  "p4_inspect.py": "4aaedd4065fe0aca5a5d2f52938cef88b6bf770354d16422610db7341a5d3cc0",
+  "p4_lemmas.py": "a71e8635c3a9451c474af8e9c1c4b079c86a1a322b3996fe1b5c4b417ed40708",
+  "p4_places.py": "f9dd76c36e005bba0da45e62f28ce2b886c2cbe4c93352736eb4b1335d840089",
+  "p4_puiseux.py": "83f72bacb4bfa8f01c0e1f7fdba384cfc6661368f86e9928ae5941b9d6a33f7a",
+  "p4_rinf_r0.py": "3e1fbd83065499958083a565a4eb161407e935f47b3eb1bff51776f87c3afe68",
+  "p4_stage2.py": "f361c443050247de091a45fad6279f213c5a252c0e93ccff9ea352b828c1053f",
+  "p4_triple.py": "3a09c34be5e44fa1019d1d29c8dcd09948731d096aeab497333944109aad35fd",
+  "run_base_sweep.py": "be979f1142c7d51f591e6fa184050c85728d1be1b018e71bf68c07d17cef72f8",
+  "verify_p4_06_base_and_rinf.py": "ee4536ae80757c3bdc7feecc74e7351505cf0df8015947458f9a10ff30a9c127"
+ },
+ "task": "P4-06",
+ "totals": {
+  "PQ_delta": 4856,
+  "PQ_proved": 0,
+  "Rinf_base_gain": 26,
+  "Rinf_delta": 69,
+  "Rinf_proved": 69,
+  "genus_upper_bound_new": 12909,
+  "genus_upper_bound_old": 16570,
+  "newly_proved_units": 3661,
+  "other122_delta": 5014,
+  "other122_open_D14_delta": 4,
+  "other122_proved_base": 3176,
+  "other122_proved_final": 3592,
+  "previously_open_units": 9939,
+  "remaining_open_units": 6278
+ }
+}

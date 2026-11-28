@@ -1,0 +1,62 @@
+{
+  "module": "PQPoleClusterLemma",
+  "targets": [
+    "PQPoleClusterLemma.F_star_P_divisibility",
+    "PQPoleClusterLemma.F_star_Q_divisibility",
+    "PQPoleClusterLemma.FP_leading_wP_factor",
+    "PQPoleClusterLemma.FQ_leading_wQ_factor",
+    "PQPoleClusterLemma.epsBar_simplified",
+    "PQPoleClusterLemma.epsBar_diff_general",
+    "PQPoleClusterLemma.epsBar_diff_Q_at_P_root",
+    "PQPoleClusterLemma.epsBar_diff_P_at_Q_root",
+    "PQPoleClusterLemma.pq_constants_units_mod_p",
+    "PQPoleClusterLemma.val_epsBar_diffs_unit",
+    "PQPoleClusterLemma.partition1_impossible_of_equal_rho",
+    "PQPoleClusterLemma.lemma_3_2_L3_gamma_neg_one_integral",
+    "PQPoleClusterLemma.partitions23_force_b_congruent_neg_two",
+    "PQPoleClusterLemma.lemma_PQ_integrality_dichotomy",
+    "PQPoleClusterLemma.ferrari_cubic_root_integral"
+  ],
+  "lean": {
+    "exit": 0,
+    "sec": 8.461,
+    "stdout": "'PQPoleClusterLemma.F_star_P_divisibility' depends on axioms: [propext, Quot.sound]\n'PQPoleClusterLemma.F_star_Q_divisibility' depends on axioms: [propext, Quot.sound]\n'PQPoleClusterLemma.FP_leading_wP_factor' depends on axioms: [propext, Quot.sound]\n'PQPoleClusterLemma.FQ_leading_wQ_factor' depends on axioms: [propext, Quot.sound]\n'PQPoleClusterLemma.epsBar_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.epsBar_diff_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.epsBar_diff_Q_at_P_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.epsBar_diff_P_at_Q_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.pq_constants_units_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.val_epsBar_diffs_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.partition1_impossible_of_equal_rho' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.lemma_3_2_L3_gamma_neg_one_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.partitions23_force_b_congruent_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.lemma_PQ_integrality_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PQPoleClusterLemma.ferrari_cubic_root_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 14.747,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 4.148,
+    "stdout": "<written to PQPoleClusterLemma.export>",
+    "stderr": "",
+    "bytes": 40012020,
+    "sha256": "50be3577db6996040e2a3cc9e878593324dc7d001ecdf1067d1dc0cbdbde72b2"
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 1.339,
+    "stdout": "con-leche: accepted 5441 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 1.768,
+    "stdout": "con-ron: accepted 5441 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 1.439,
+    "stdout": "Checked 6084 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "source_lines": 795,
+  "source_sha256": "d8442bab30ece807ae53d876fcf32c4632ef9d9c1e104eb6d0e74e131df931fb",
+  "olean_sha256": "a63047c8f818ea8a56a0595b97f6cb4cd6e18da11e0e76ab6c33d87095c5769f",
+  "all_five_passed": true
+}

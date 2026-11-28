@@ -1,0 +1,87 @@
+{
+  "module": "LocalClusterLemmas",
+  "targets": [
+    "LocalClusterLemmas.sylvesterQuadRes_eq",
+    "LocalClusterLemmas.sylvesterQuadRes_reciprocal",
+    "LocalClusterLemmas.reciprocal_quad_bezout",
+    "LocalClusterLemmas.reciprocal_quad_bezout_poly",
+    "LocalClusterLemmas.val_reciprocal_quad_not_both_lt_one",
+    "LocalClusterLemmas.hSharp_cleared",
+    "LocalClusterLemmas.lemma_3_2_L1_integral",
+    "LocalClusterLemmas.lemma_3_2_L1_congruence",
+    "LocalClusterLemmas.lemma_3_2_L2_h1_expansion",
+    "LocalClusterLemmas.lemma_3_2_L2_h2_local_expansion",
+    "LocalClusterLemmas.lemma_3_2_L2_h2_taylor_shift",
+    "LocalClusterLemmas.lemma_3_2_L2_congruences_and_separation",
+    "LocalClusterLemmas.lemma_3_2_L3_exact_expansion",
+    "LocalClusterLemmas.lemma_3_2_L3_gamma_zero_residue",
+    "LocalClusterLemmas.lemma_3_2_L3_gamma_zero_basepoint",
+    "LocalClusterLemmas.qDoublePole_neg_one",
+    "LocalClusterLemmas.qDoublePole_neg_half",
+    "LocalClusterLemmas.lemma_3_2_L4_exact_identity",
+    "LocalClusterLemmas.l4_resultant_neg_one",
+    "LocalClusterLemmas.l4_resultant_neg_half",
+    "LocalClusterLemmas.lemma_3_2_L4_not_both_integral_neg_one",
+    "LocalClusterLemmas.lemma_3_2_L4_not_both_integral_neg_half",
+    "LocalClusterLemmas.quartic_vieta_poly",
+    "LocalClusterLemmas.lemma_3_3_theta_identity",
+    "LocalClusterLemmas.lemma_3_3_a_cross_match_neg_half",
+    "LocalClusterLemmas.lemma_3_3_a_cross_match_neg_one",
+    "LocalClusterLemmas.lemma_3_3_a_double_pole_equal_depth",
+    "LocalClusterLemmas.lemma_3_3_b_eq_triple",
+    "LocalClusterLemmas.triple_pole_decomp_m1",
+    "LocalClusterLemmas.triple_pole_decomp_mh",
+    "LocalClusterLemmas.triple_pole_coeffs_and_spots",
+    "LocalClusterLemmas.appendixA_boundary_polynomials",
+    "LocalClusterLemmas.appendixA_res_C_m1",
+    "LocalClusterLemmas.appendixA_res_B_m1",
+    "LocalClusterLemmas.appendixA_res_C_mh",
+    "LocalClusterLemmas.appendixA_res_B_mh",
+    "LocalClusterLemmas.sqrt41_norm_and_unit_mod_p",
+    "LocalClusterLemmas.all_seven_paper4_constants_units_mod_p",
+    "LocalClusterLemmas.lemma_3_3_b_triple_pole_depth_m1",
+    "LocalClusterLemmas.lemma_3_3_b_triple_pole_depth_mh"
+  ],
+  "lean": {
+    "exit": 0,
+    "sec": 25.274,
+    "stdout": "'LocalClusterLemmas.sylvesterQuadRes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.sylvesterQuadRes_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.reciprocal_quad_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.reciprocal_quad_bezout_poly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.val_reciprocal_quad_not_both_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.hSharp_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L1_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L1_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L2_h1_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L2_h2_local_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L2_h2_taylor_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L2_congruences_and_separation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L3_exact_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L3_gamma_zero_residue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L3_gamma_zero_basepoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.qDoublePole_neg_one' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.qDoublePole_neg_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L4_exact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.l4_resultant_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.l4_resultant_neg_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L4_not_both_integral_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_2_L4_not_both_integral_neg_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.quartic_vieta_poly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_theta_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_a_cross_match_neg_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_a_cross_match_neg_one' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_a_double_pole_equal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_b_eq_triple' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.triple_pole_decomp_m1' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.triple_pole_decomp_mh' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.triple_pole_coeffs_and_spots' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.appendixA_boundary_polynomials' depends on axioms: [propext, Quot.sound]\n'LocalClusterLemmas.appendixA_res_C_m1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.appendixA_res_B_m1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.appendixA_res_C_mh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.appendixA_res_B_mh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.sqrt41_norm_and_unit_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.all_seven_paper4_constants_units_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_b_triple_pole_depth_m1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalClusterLemmas.lemma_3_3_b_triple_pole_depth_mh' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 24.665,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 11.637,
+    "stdout": "<written to LocalClusterLemmas.export>",
+    "stderr": "",
+    "bytes": 80961407,
+    "sha256": "1db31d28a3219190360ae0b986bb28203bbb74fcb4a95b1e929035e3fd63a4fa"
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 2.475,
+    "stdout": "con-leche: accepted 10207 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 3.206,
+    "stdout": "con-ron: accepted 10207 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 3.191,
+    "stdout": "Checked 11076 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "source_lines": 2676,
+  "source_sha256": "560d3e1868ea45261ecb2abe998778b6166753a3e9e074019087895637563bec",
+  "olean_sha256": "accf300fe2eca48177876aa2765d5b83847a897237ff187fc5f882f047a945f0",
+  "all_five_passed": true
+}

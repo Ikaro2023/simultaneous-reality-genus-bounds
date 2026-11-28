@@ -1,0 +1,479 @@
+{
+ "baseline_P4_06": {
+  "genus_lower": 6631,
+  "genus_upper": 12909,
+  "open": 6278,
+  "proved": 296631,
+  "total_delta": 302909
+ },
+ "disjointness": {
+  "open_partition": "4 (D14 = L_pm) + 1418 (other_122) + 4856 (PQ=0) = 6278",
+  "per_signature_credit_le_P4_06_open_units": true,
+  "strata_place_sets_pairwise_disjoint": true
+ },
+ "genus_bounds_after": "6631 <= g(C) <= 9037",
+ "genus_bounds_before": "6631 <= g(C) <= 12909",
+ "genus_upper_after": 9037,
+ "new_proved_total": 3872,
+ "open_after": 2406,
+ "prime": 1000003,
+ "proved_after": 300503,
+ "sha256": {
+  "scripts": {
+   "lib/base_sweep.json": "357b45d6f6b91e4cd1761109e38aa84680b85c418a4567ea481eed1886824ed1",
+   "lib/p4_06_certificate.json": "26d50ad3f692a4c35ea48c392c36d4140441d9739d0d36a363a8f49e9c3acfd1",
+   "lib/p4_alg.py": "9d47b07ff1986a7aef1cb47cd5024710f2d3bc3559204618113976eac450eb12",
+   "lib/p4_branches.py": "3ffbcf7c13a80a1d9f6541deef9e996610cc501a29cd1025b3807e7021467806",
+   "lib/p4_common.py": "0e8bbb41a6ac79599b19f34dc0c69e3f67380b3cf53bd6f023f4d2794b3a27c8",
+   "lib/p4_gens.py": "bc619199128a2ac336e358473cc7deccfaf0100f3d796f6d8734e121c991d527",
+   "lib/p4_inspect.py": "8e1f690170cb5292469c77dde414273de6b1b87ae4124dee93e8cee8b20a4f7e",
+   "lib/p4_lemmas.py": "a71e8635c3a9451c474af8e9c1c4b079c86a1a322b3996fe1b5c4b417ed40708",
+   "lib/p4_places.py": "f9dd76c36e005bba0da45e62f28ce2b886c2cbe4c93352736eb4b1335d840089",
+   "lib/p4_puiseux.py": "83f72bacb4bfa8f01c0e1f7fdba384cfc6661368f86e9928ae5941b9d6a33f7a",
+   "lib/p4_stage2.py": "f361c443050247de091a45fad6279f213c5a252c0e93ccff9ea352b828c1053f",
+   "lib/t5_gens.py": "cb1798046c16959b3a9055d9630374848ecfd80a4b4d2bd6252b60b4cb82f7d4",
+   "t5_T1_Lpm.py": "470b2ef764e35058204014a147aa307ad53d7864188c4f5141b88ee42600f1b7",
+   "t5_T2_apply.py": "5268664791a383bf57f2efe2aba8ea30a70660f1d237171533916de9147603bf",
+   "t5_T2_apply_C2.py": "985f5d9e94501d06cbcd101e19395ba5bb7dc057aebcab2a9f88cd3480857eaf",
+   "t5_T2_cluster_lemmas.py": "07868f356d695f4dfe85985af60417f39e6eb7b182bf592705b085e5261885d6",
+   "t5_T2_lemma_C2.py": "76947b3f664cb8c597ab16fffb8ad8291355783af5bd7914e89c5b9975b445a0",
+   "t5_T3_pq_base_gain.py": "481d911a82067d768fcb3120baabe4edfb11648c55f5c016484587f6feba5614",
+   "t5_T3_pq_lemma.py": "c0fd09d4b6a3fc62590a4f24974bf5c15639348d6811971ab3fe1320efd32c25",
+   "t5_T3_regimes.py": "e57c7d2ac9b841a3c993b4a1daf2ac97c2e8bbe180c15758f9bd0bc17d5b7e1c",
+   "t5_build_master.py": "1f76b22782336f72401ad85d82766c88011253351c317c78d7fffbc078a0102e",
+   "verify_t5_master.py": "3e212bf913a97942cd6fd0d4987dce9ac0af96fbe04c6106340147eb52b83ee2"
+  },
+  "subcertificates": {
+   "certs/T1_Lpm_cert.json": "9513be18503af310aba715e21fb612053586ef9fa30f912a86b6efbddece14cb",
+   "certs/T2_cluster_lemmas_cert.json": "2a135b30ac17963e2c29c63bd42ac1d1ba03d9873b48202b0db1c0ef701595ca",
+   "certs/T2_lemma_C2_cert.json": "cb62b2ed47c683a814064f4457fcf7631c1288ceb94dc577394f34a9a4a6d546",
+   "certs/T2_rule_C2.json": "5d4b1b43b7bec660263704553d966ce1686edb8cd7216a198055a124b3adc57f",
+   "certs/T2_rules.json": "c03a3790ab158d3403adf22db4686fd540955a4c9eb0cbda1cd2460c9283c915",
+   "certs/T3_pq_base_gain.json": "2961005232d9a34aefe7c039a7086eb35716aef9344acf048b5cbcc115349ca1",
+   "certs/T3_pq_lemma_cert.json": "4d6fbc017b81f40f6aecca2346da5c924ece8e3849a4a01376e5c17af7fc64c6",
+   "certs/T3_regimes.json": "f008f2e6706fb1f783903abff2ea68e14d80031cccc1fbd47a6dac3a75f18744"
+  }
+ },
+ "strata": {
+  "T1_Lpm": {
+   "centres": [
+    {
+     "h": [
+      999978,
+      8,
+      1
+     ],
+     "place": "L+",
+     "units": 2
+    },
+    {
+     "h": [
+      999978,
+      999995,
+      1
+     ],
+     "place": "L-",
+     "units": 2
+    }
+   ],
+   "lemma": "L_pm",
+   "open_before": 4,
+   "proved_new": 4
+  },
+  "T2_other122": {
+   "by_config": {
+    "0^1 PQ^1 PQ^2 R^1": {
+     "open_before": 8,
+     "proved_new": 0
+    },
+    "0^1 R^1 reg^3": {
+     "open_before": 24,
+     "proved_new": 0
+    },
+    "0^1 R^2 reg^2": {
+     "open_before": 24,
+     "proved_new": 0
+    },
+    "0^2 PQ^1(d2) R^1": {
+     "open_before": 6,
+     "proved_new": 0
+    },
+    "0^2 R^1 reg^2": {
+     "open_before": 16,
+     "proved_new": 0
+    },
+    "0^2 R^2 reg^1": {
+     "open_before": 20,
+     "proved_new": 0
+    },
+    "0^3 R^1 reg^1": {
+     "open_before": 30,
+     "proved_new": 0
+    },
+    "25^1 PQ^1 PQ^2 R^1": {
+     "open_before": 8,
+     "proved_new": 0
+    },
+    "25^1 R^1 reg^3": {
+     "open_before": 16,
+     "proved_new": 0
+    },
+    "25^1 R^1 reg^3 | 25^1 R^3 reg^1": {
+     "open_before": 10,
+     "proved_new": 0
+    },
+    "25^1 R^2 reg^2": {
+     "open_before": 12,
+     "proved_new": 0
+    },
+    "25^2 PQ^1 PQ^1 R^1 | 25^2 PQ^1(d2) R^1": {
+     "open_before": 6,
+     "proved_new": 0
+    },
+    "25^2 R^1 reg^2": {
+     "open_before": 8,
+     "proved_new": 0
+    },
+    "25^2 R^2 reg^1": {
+     "open_before": 20,
+     "proved_new": 0
+    },
+    "25^3 R^1 reg^1": {
+     "open_before": 30,
+     "proved_new": 0
+    },
+    "PQ^1 PQ^1 R^3": {
+     "open_before": 40,
+     "proved_new": 0
+    },
+    "PQ^1 PQ^1 R^3 | PQ^1(d2) R^3": {
+     "open_before": 20,
+     "proved_new": 0
+    },
+    "PQ^1 PQ^2 R^1 inf^1": {
+     "open_before": 8,
+     "proved_new": 0
+    },
+    "PQ^1 PQ^2 R^2": {
+     "open_before": 72,
+     "proved_new": 0
+    },
+    "PQ^1 PQ^3 R^1": {
+     "open_before": 76,
+     "proved_new": 0
+    },
+    "PQ^1(d2) R^1 inf^2": {
+     "open_before": 6,
+     "proved_new": 0
+    },
+    "PQ^2 PQ^2 R^1 | PQ^2(d2) R^1": {
+     "open_before": 32,
+     "proved_new": 0
+    },
+    "R^1 inf^1 reg^3": {
+     "open_before": 24,
+     "proved_new": 0
+    },
+    "R^1 inf^2 reg^2": {
+     "open_before": 16,
+     "proved_new": 0
+    },
+    "R^1 inf^3 reg^1": {
+     "open_before": 30,
+     "proved_new": 0
+    },
+    "R^1 reg^4": {
+     "open_before": 136,
+     "proved_new": 0
+    },
+    "R^2 inf^1 reg^2": {
+     "open_before": 24,
+     "proved_new": 0
+    },
+    "R^2 inf^2 reg^1": {
+     "open_before": 20,
+     "proved_new": 0
+    },
+    "R^2 reg^3": {
+     "open_before": 228,
+     "proved_new": 228
+    },
+    "R^3 reg^2": {
+     "open_before": 168,
+     "proved_new": 168
+    },
+    "R^4 reg^1": {
+     "open_before": 280,
+     "proved_new": 280
+    }
+   },
+   "by_rule": {
+    "C2": 228,
+    "C3": 168,
+    "C4": 280
+   },
+   "centres": [
+    {
+     "config": "R^4 reg^1",
+     "gain": "75 -> 110 / 110",
+     "geom_points": 5,
+     "key": "[206020, 493889, 120926, 167834, 599421, 1]|fin|fin|mu11|d110",
+     "new_units": 175,
+     "rule": "C4"
+    },
+    {
+     "config": "R^3 reg^2",
+     "gain": "18 -> 32 / 32",
+     "geom_points": 1,
+     "key": "[22500, 1]|fin|[374465, 1]|mu6|d32",
+     "new_units": 14,
+     "rule": "C3"
+    },
+    {
+     "config": "R^4 reg^1",
+     "gain": "75 -> 110 / 110",
+     "geom_points": 2,
+     "key": "[784023, 808995, 1]|fin|fin|mu11|d110",
+     "new_units": 70,
+     "rule": "C4"
+    },
+    {
+     "config": "R^3 reg^2",
+     "gain": "18 -> 32 / 32",
+     "geom_points": 3,
+     "key": "[856608, 453969, 192220, 1]|fin|fin|mu6|d32",
+     "new_units": 42,
+     "rule": "C3"
+    },
+    {
+     "config": "R^4 reg^1",
+     "gain": "75 -> 110 / 110",
+     "geom_points": 1,
+     "key": "[858355, 1]|fin|[240097, 1]|mu11|d110",
+     "new_units": 35,
+     "rule": "C4"
+    },
+    {
+     "config": "R^3 reg^2",
+     "gain": "18 -> 32 / 32",
+     "geom_points": 1,
+     "key": "[896431, 1]|fin|[177524, 1]|mu6|d32",
+     "new_units": 14,
+     "rule": "C3"
+    },
+    {
+     "config": "R^3 reg^2",
+     "gain": "18 -> 32 / 32",
+     "geom_points": 7,
+     "key": "[924459, 685914, 37535, 186650, 279891, 46454, 258699, 1]|fin|fin|mu6|d32",
+     "new_units": 98,
+     "rule": "C3"
+    },
+    {
+     "config": "R^2 reg^3",
+     "gain": "48 -> 67 / 67",
+     "geom_points": 7,
+     "key": "[124976, 177606, 975775, 594680, 914363, 794501, 907554, 1]|fin|fin|mu10|d67",
+     "new_units": 133,
+     "rule": "C2"
+    },
+    {
+     "config": "R^2 reg^3",
+     "gain": "48 -> 67 / 67",
+     "geom_points": 1,
+     "key": "[618079, 1]|fin|[177524, 1]|mu10|d67",
+     "new_units": 19,
+     "rule": "C2"
+    },
+    {
+     "config": "R^2 reg^3",
+     "gain": "48 -> 67 / 67",
+     "geom_points": 1,
+     "key": "[651478, 1]|fin|[374465, 1]|mu10|d67",
+     "new_units": 19,
+     "rule": "C2"
+    },
+    {
+     "config": "R^2 reg^3",
+     "gain": "48 -> 67 / 67",
+     "geom_points": 3,
+     "key": "[67506, 339471, 396981, 1]|fin|fin|mu10|d67",
+     "new_units": 57,
+     "rule": "C2"
+    }
+   ],
+   "lemmas": [
+    "C3",
+    "C4",
+    "C2"
+   ],
+   "open_before": 1418,
+   "proved_new": 676
+  },
+  "T3_PQ0": {
+   "centres_total": 58,
+   "centres_with_gain": [
+    {
+     "gain": "245 / 326",
+     "geom_points": 2,
+     "key": "P=0|binf|b=inf|mu26|d326",
+     "new_units": 490
+    },
+    {
+     "gain": "30 / 63",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (420038*z + 833642)|mu21|d63",
+     "new_units": 60
+    },
+    {
+     "gain": "19 / 36",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (451500*z + 850075)|mu9|d36",
+     "new_units": 38
+    },
+    {
+     "gain": "19 / 36",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (452383*z + 100800)|mu9|d36",
+     "new_units": 38
+    },
+    {
+     "gain": "1 / 6",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (547620*z + 386511)|mu6|d6",
+     "new_units": 2
+    },
+    {
+     "gain": "1 / 6",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (548503*z + 141081)|mu6|d6",
+     "new_units": 2
+    },
+    {
+     "gain": "30 / 66",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (579965*z + 313420)|mu12|d66",
+     "new_units": 60
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (68960*z + 684713)|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "P=0|fin|x + (931043*z + 270953)|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "1 / 1",
+     "geom_points": 2,
+     "key": "P=0|fin|x + 2|mu2|d1",
+     "new_units": 2
+    },
+    {
+     "gain": "109 / 180",
+     "geom_points": 2,
+     "key": "P=0|fin|x + 62500|mu28|d180",
+     "new_units": 218
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "P=0|fin|x + 898472|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "316 / 404",
+     "geom_points": 2,
+     "key": "P=0|fin|x|mu28|d404",
+     "new_units": 632
+    },
+    {
+     "gain": "245 / 326",
+     "geom_points": 2,
+     "key": "Q=0|binf|b=inf|mu26|d326",
+     "new_units": 490
+    },
+    {
+     "gain": "30 / 63",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (315295*z + 852944)|mu21|d63",
+     "new_units": 60
+    },
+    {
+     "gain": "1 / 6",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (463190*z + 7811)|mu6|d6",
+     "new_units": 2
+    },
+    {
+     "gain": "19 / 36",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (536813*z + 786945)|mu9|d36",
+     "new_units": 38
+    },
+    {
+     "gain": "19 / 36",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (64140*z + 166209)|mu9|d36",
+     "new_units": 38
+    },
+    {
+     "gain": "30 / 66",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (684708*z + 744708)|mu12|d66",
+     "new_units": 60
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (900652*z + 806914)|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "1 / 6",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (935863*z + 551049)|mu6|d6",
+     "new_units": 2
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + (99351*z + 210808)|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "9 / 20",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + 103377|mu10|d20",
+     "new_units": 18
+    },
+    {
+     "gain": "1 / 1",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + 2|mu2|d1",
+     "new_units": 2
+    },
+    {
+     "gain": "109 / 180",
+     "geom_points": 2,
+     "key": "Q=0|fin|x + 900003|mu28|d180",
+     "new_units": 218
+    },
+    {
+     "gain": "316 / 404",
+     "geom_points": 2,
+     "key": "Q=0|fin|x|mu28|d404",
+     "new_units": 632
+    }
+   ],
+   "lemma": "PQ-base",
+   "open_before": 4856,
+   "proved_new": 3192
+  }
+ },
+ "task": "T5 Paper 4 exact genus: consolidated certificate"
+}

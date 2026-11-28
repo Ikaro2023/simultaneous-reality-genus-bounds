@@ -1,0 +1,55 @@
+{
+  "note": "Exact interpreter, wheel tags, and library metadata used to generate all deterministic Tier (B) and Tier (C) JSON certificates and PDF builds in release v1.0.0. All five portable JSON writers enforce LF (\\n) line endings so byte-for-byte SHA-256 matching holds across Windows and Linux; independent Linux reproduction on Python 3.12.14 / NumPy 2.3.5 / SymPy 1.14.0 / python-flint 0.9.0 also confirmed identical JSON contents across all five scripts.",
+  "primary_workstation_environment": {
+    "platform": "Windows-x86_64",
+    "sys_executable": "python",
+    "sys_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "numpy": {
+        "version": "2.2.6",
+        "wheel_tag": "cp314-cp314-win_amd64",
+        "wheel_generator": "meson",
+        "module_file": "site-packages/numpy/__init__.py"
+      },
+      "sympy": {
+        "version": "1.14.0",
+        "wheel_tag": "py3-none-any",
+        "wheel_generator": "setuptools (79.0.1)"
+      },
+      "python-flint": {
+        "version": "0.9.0",
+        "wheel_tag": "cp314-cp314-win_amd64",
+        "wheel_generator": "meson"
+      }
+    }
+  },
+  "independent_linux_reproduction_environment": {
+    "platform": "Linux-x86_64",
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "sympy": "1.14.0",
+      "python-flint": "0.9.0"
+    },
+    "result": "All 5 portable verification scripts (verify_conductor_1398.py, verify_m2_m6.py, verify_paper4_new_checks.py, certify_monodromy_S269_smooth.py, test_new_curves.py) passed and reproduced identical parsed JSON certificates."
+  },
+  "latex_compiler": {
+    "engine": "Tectonic",
+    "version": "0.17.0"
+  },
+  "lean_toolchain_archived": {
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "lean_githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean4export_git_commit": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "lean4export_format_version": "3.1.0",
+    "shipped_lean_artifacts": [
+      "lean/DVRConductorNoGoingUp.lean (SHA-256 c8a4c67791a980646f16317c2537287c4bc1af869b37e179e88548243b3217cc)",
+      "lean/DVRConductorNoGoingUp.olean (SHA-256 1c739996bd1be648...)",
+      "lean/DVRConductorNoGoingUp.export.gz (decompresses to exact 60,545,266-byte stream SHA-256 62b212ec2b989c50...)",
+      "lean/reproduce_lean.sh (portable elan/lake/external-checker reproduction script)",
+      "receipts/nanoda_DVRConductorNoGoingUp_portable.json (relative-path nanoda config)"
+    ],
+    "external_checker_source_commits": "Not recorded in the prebuilt workstation binaries for con-leche.exe, con-ron.exe, and nanoda_bin.exe (0.4.17); all ten executables and Lean 4.33.1 Windows shared libraries are pinned by exact SHA-256 digests in CHECKER_BINARIES_SHA256.json."
+  }
+}

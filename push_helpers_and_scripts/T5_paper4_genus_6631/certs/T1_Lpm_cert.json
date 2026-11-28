@@ -1,0 +1,313 @@
+{
+ "engine": {
+  "L+": {
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "delta_per_point": 1,
+   "gain_per_point[u^2 t/b, u^2 tau/b]": 1,
+   "gain_per_point[u^2 t/b]": 1,
+   "geom_points": 2,
+   "h": [
+    999978,
+    8,
+    1
+   ],
+   "mu": 2,
+   "order_t/b": [
+    -2,
+    -2
+   ],
+   "order_u^2 t/b": [
+    0,
+    0
+   ],
+   "order_u^2 tau/b": [
+    0,
+    0
+   ],
+   "units_proved": 2
+  },
+  "L-": {
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "delta_per_point": 1,
+   "gain_per_point[u^2 t/b, u^2 tau/b]": 1,
+   "gain_per_point[u^2 t/b]": 1,
+   "geom_points": 2,
+   "h": [
+    999978,
+    999995,
+    1
+   ],
+   "mu": 2,
+   "order_t/b": [
+    -2,
+    -2
+   ],
+   "order_u^2 t/b": [
+    0,
+    0
+   ],
+   "order_u^2 tau/b": [
+    0,
+    0
+   ],
+   "units_proved": 2
+  }
+ },
+ "lemma": "v(t/b) >= -2 v(L_pm) at every centred valuation over (L_pm = 0, b = inf); generator L_pm^2 t/b",
+ "prime": 1000003,
+ "script_sha256": "470b2ef764e35058204014a147aa307ad53d7864188c4f5141b88ee42600f1b7",
+ "symbolic": {
+  "G1RR": "G1(R,R) = 12 (R-25)^2 (R^2+25) L_+ L_-  (exact)",
+  "L+": {
+   "G1_factor": true,
+   "exact_identity": {
+    "(r^2/25)^6 == (B'(r')/B_q(r))^2": true,
+    "sign (r^2/25)^3 B_q/B'": -1
+   },
+   "reduced_phase": "K (z-r)^2 (z-r')^2 / (z P Q),  K = -12 r (r^2-25)/(P(r)Q(r))",
+   "units": {
+    "25-r": {
+     "norm": "800",
+     "unit_mod_p": true,
+     "value": "29 - sqrt(41)"
+    },
+    "25-r'": {
+     "norm": "800",
+     "unit_mod_p": true,
+     "value": "sqrt(41) + 29"
+    },
+    "B'(r')": {
+     "norm": "-15129/256000000",
+     "unit_mod_p": true,
+     "value": "17097/500000 - 10947*sqrt(41)/2000000"
+    },
+    "B_q(r)": {
+     "norm": "-15129/256000000",
+     "unit_mod_p": true,
+     "value": "17097/500000 + 10947*sqrt(41)/2000000"
+    },
+    "Gb(r,r') (a2 numerator)": {
+     "norm": "1048576000000000000",
+     "unit_mod_p": true,
+     "value": "1024000000"
+    },
+    "L'(r) = 2r +- 8": {
+     "norm": "-164",
+     "unit_mod_p": true,
+     "value": "2*sqrt(41)"
+    },
+    "L_other(r)": {
+     "norm": "-6400",
+     "unit_mod_p": true,
+     "value": "64 - 16*sqrt(41)"
+    },
+    "P(r')": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "2*sqrt(41) + 58"
+    },
+    "P(r)": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "58 - 2*sqrt(41)"
+    },
+    "Q(r')": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "14*sqrt(41) + 106"
+    },
+    "Q(r)": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "106 - 14*sqrt(41)"
+    },
+    "a2 = -4 Gb(r,r')/(C H(r'))": {
+     "norm": "-10240000/369",
+     "unit_mod_p": true,
+     "value": "-2432*sqrt(41)/41 - 1024/3"
+    },
+    "dquad/dz(r,r) = 2r(r^2-57)": {
+     "norm": "262400",
+     "unit_mod_p": true,
+     "value": "-656 + 64*sqrt(41)"
+    },
+    "lead C = 12 r (r-25)(r^2-25)": {
+     "norm": "4608000000",
+     "unit_mod_p": true,
+     "value": "190176 - 27744*sqrt(41)"
+    },
+    "psi(25)": {
+     "norm": "36/15625",
+     "unit_mod_p": true,
+     "value": "6/125"
+    },
+    "r (not 0)": {
+     "norm": "-25",
+     "unit_mod_p": true,
+     "value": "-4 + sqrt(41)"
+    },
+    "r' (not 0)": {
+     "norm": "-25",
+     "unit_mod_p": true,
+     "value": "-sqrt(41) - 4"
+    },
+    "r'-25": {
+     "norm": "800",
+     "unit_mod_p": true,
+     "value": "-29 - sqrt(41)"
+    },
+    "r-25": {
+     "norm": "800",
+     "unit_mod_p": true,
+     "value": "-29 + sqrt(41)"
+    },
+    "r-r'": {
+     "norm": "-164",
+     "unit_mod_p": true,
+     "value": "2*sqrt(41)"
+    },
+    "r^2+25": {
+     "norm": "4100",
+     "unit_mod_p": true,
+     "value": "82 - 8*sqrt(41)"
+    }
+   }
+  },
+  "L-": {
+   "G1_factor": true,
+   "exact_identity": {
+    "(r^2/25)^6 == (B'(r')/B_q(r))^2": true,
+    "sign (r^2/25)^3 B_q/B'": -1
+   },
+   "reduced_phase": "K (z-r)^2 (z-r')^2 / (z P Q),  K = -12 r (r^2-25)/(P(r)Q(r))",
+   "units": {
+    "25-r": {
+     "norm": "400",
+     "unit_mod_p": true,
+     "value": "sqrt(41) + 21"
+    },
+    "25-r'": {
+     "norm": "400",
+     "unit_mod_p": true,
+     "value": "21 - sqrt(41)"
+    },
+    "B'(r')": {
+     "norm": "-15129/256000000",
+     "unit_mod_p": true,
+     "value": "17097/500000 - 10947*sqrt(41)/2000000"
+    },
+    "B_q(r)": {
+     "norm": "-15129/256000000",
+     "unit_mod_p": true,
+     "value": "17097/500000 + 10947*sqrt(41)/2000000"
+    },
+    "Gb(r,r') (a2 numerator)": {
+     "norm": "262144000000000000",
+     "unit_mod_p": true,
+     "value": "-512000000"
+    },
+    "L'(r) = 2r +- 8": {
+     "norm": "-164",
+     "unit_mod_p": true,
+     "value": "-2*sqrt(41)"
+    },
+    "L_other(r)": {
+     "norm": "-6400",
+     "unit_mod_p": true,
+     "value": "64 - 16*sqrt(41)"
+    },
+    "P(r')": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "14*sqrt(41) + 106"
+    },
+    "P(r)": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "106 - 14*sqrt(41)"
+    },
+    "Q(r')": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "2*sqrt(41) + 58"
+    },
+    "Q(r)": {
+     "norm": "3200",
+     "unit_mod_p": true,
+     "value": "58 - 2*sqrt(41)"
+    },
+    "a2 = -4 Gb(r,r')/(C H(r'))": {
+     "norm": "-10240000/369",
+     "unit_mod_p": true,
+     "value": "1024/3 + 2432*sqrt(41)/41"
+    },
+    "dquad/dz(r,r) = 2r(r^2-57)": {
+     "norm": "262400",
+     "unit_mod_p": true,
+     "value": "656 - 64*sqrt(41)"
+    },
+    "lead C = 12 r (r-25)(r^2-25)": {
+     "norm": "2304000000",
+     "unit_mod_p": true,
+     "value": "-83424 + 10656*sqrt(41)"
+    },
+    "psi(25)": {
+     "norm": "9/62500",
+     "unit_mod_p": true,
+     "value": "-3/250"
+    },
+    "r (not 0)": {
+     "norm": "-25",
+     "unit_mod_p": true,
+     "value": "4 - sqrt(41)"
+    },
+    "r' (not 0)": {
+     "norm": "-25",
+     "unit_mod_p": true,
+     "value": "4 + sqrt(41)"
+    },
+    "r'-25": {
+     "norm": "400",
+     "unit_mod_p": true,
+     "value": "-21 + sqrt(41)"
+    },
+    "r-25": {
+     "norm": "400",
+     "unit_mod_p": true,
+     "value": "-21 - sqrt(41)"
+    },
+    "r-r'": {
+     "norm": "-164",
+     "unit_mod_p": true,
+     "value": "-2*sqrt(41)"
+    },
+    "r^2+25": {
+     "norm": "4100",
+     "unit_mod_p": true,
+     "value": "82 - 8*sqrt(41)"
+    }
+   }
+  },
+  "quad": "G1 = 12(R-25)(z-25)(Rz+25)quad,  z1 z2 = -25,  R^2 quad(R,-25/R) = -25 L_+L_-  (exact)"
+ },
+ "task": "T5/Target1",
+ "units_proved_total": 4
+}

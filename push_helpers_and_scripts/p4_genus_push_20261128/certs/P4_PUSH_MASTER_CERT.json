@@ -1,0 +1,69 @@
+{
+  "after_push": {
+    "genus_bounds": "6631 <= g(C) <= 7423",
+    "genus_lower": 6631,
+    "genus_upper": 7423,
+    "open_breakdown": {
+      "PQ0_remaining": 624,
+      "other122_remaining": 168
+    },
+    "open_total": 792,
+    "proved_fraction": 0.997385,
+    "proved_total": 302117,
+    "total_delta": 302909
+  },
+  "baseline_T5": {
+    "genus_lower": 6631,
+    "genus_upper": 9037,
+    "open": 2406,
+    "proved": 300503,
+    "t5_master_sha256": "507d0e5d301fed7ee6185a3f5aab26731ec621f932ef6d33ef18a5b0d6349ac0",
+    "total_delta": 302909
+  },
+  "disjointness_checks": {
+    "all_other122_configs_had_zero_T5_credit": true,
+    "other122_centres_disjoint_from_T5_and_PQ_and_Lpm": true,
+    "pq_base_matches_T5_3192": true,
+    "weierstrass_pq_crosschecks_passed": 12
+  },
+  "new_disjoint_over_T5": {
+    "PQ_All_b_inf": 312,
+    "PQ_All_finite_b_ne_neg2": 728,
+    "PQ_All_total": 1040,
+    "other122_by_rule": {
+      "C1": 136,
+      "P1R2": 60,
+      "P1R3": 64,
+      "P2R2": 60,
+      "P2reg2": 28,
+      "P3": 90,
+      "PQ11R3": 60,
+      "PQ13R1": 76
+    },
+    "other122_new_clusters": 438,
+    "other122_pqk_extra": 136,
+    "total_new": 1614
+  },
+  "prime": 1000003,
+  "sha256": {
+    "scripts": {
+      "build_p4_push_master.py": "c14d53a9161614184a06f14fffd162d35ceecbeb377f7f00cb86abb310c3f09b",
+      "p4_apply_new_clusters.py": "504510468994a3abaed18fbf19134fd334763f362f4e56108845d94a0cc44682",
+      "p4_new_cluster_lemmas.py": "82dd41e79f57e646b0bc8521a167aeb2244c8fb5d529e7224625dada60530b19",
+      "p4_pq11r3_cert.py": "1779f092c6c3478176254af308507203f9d041bc883aa44e36478cbe0cc37d15",
+      "p4_pq13r1_cert.py": "6a6810ece6421b2bde92cd4819aa1b209b722d53ecac862c0eeb5cc1088fcfdb",
+      "p4_pq_all_theorem.py": "3192f03091a89e12ee5232e897bfcc6e3790f399b4103eeb16d6171d6fa558ad",
+      "p4_pq_dvr_replay.py": "5bf086fb013762b5689e34e4bcf06455ef913581f3cbba08686b175bad20f83d",
+      "verify_p4_push.py": "cdd054df598a3cd2f0ec782afce9beb020b4dd289e61873f2a88c9236f489535"
+    },
+    "subcertificates": {
+      "certs/new_cluster_lemmas_cert.json": "8d16d6316b1e1006b5a0518abc155b585de7e6675ff26a37abb9174f4a83e6f3",
+      "certs/other122_new_clusters_cert.json": "23c279ee08a2722e303908333e38d74d721811057d71c8038a3fb8635eada0ec",
+      "certs/other122_pq13r1_cert.json": "65c3a3411eb397f9a680d04274391f4196bf456ce2375a74e3a2cfc1826e55d5",
+      "certs/other122_pqk_cert.json": "55202f72cd8eb71d5dc8d37dbe8eda94da992dd358d5a632939747d9a54d7827",
+      "certs/pq_all_dvr_cert.json": "04900c32bbfdab95774e238efefae8a844dedb05f4202eb4b1a636a379a902b7",
+      "certs/theorem_pq_all_cert.json": "1096284e2b310169972deb8417d1a13a35741e1fc1c89500c64b7225381a98c9"
+    }
+  },
+  "task": "Paper 4 exact genus push (post-T5): Theorem PQ-All + six new other_122 cluster lemmas"
+}

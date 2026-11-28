@@ -252,12 +252,28 @@ def main():
     print("baseline", base, "ok" if base_ok else "FAIL")
 
     # Lean receipt of the formal no-going-up / genus-squeeze theorem
-    rec_path = os.path.join(HERE, "DVRConductorNoGoingUp_VERIFICATION.json")
-    if not os.path.exists(rec_path):
-        rec_path = os.path.join(HERE, "..", "receipts", "DVRConductorNoGoingUp_VERIFICATION.json")
-    lean_path = os.path.join(HERE, "DVRConductorNoGoingUp.lean")
-    if not os.path.exists(lean_path):
-        lean_path = os.path.join(HERE, "..", "lean", "DVRConductorNoGoingUp.lean")
+    rec_path = next(
+        (
+            p for p in [
+                os.path.join(HERE, "DVRConductorNoGoingUp_VERIFICATION.json"),
+                os.path.join(HERE, "..", "receipts", "DVRConductorNoGoingUp_VERIFICATION.json"),
+                os.path.join(HERE, "..", "..", "lean", "receipts", "DVRConductorNoGoingUp_VERIFICATION.json"),
+            ]
+            if os.path.exists(p)
+        ),
+        os.path.join(HERE, "..", "..", "lean", "receipts", "DVRConductorNoGoingUp_VERIFICATION.json"),
+    )
+    lean_path = next(
+        (
+            p for p in [
+                os.path.join(HERE, "DVRConductorNoGoingUp.lean"),
+                os.path.join(HERE, "..", "lean", "DVRConductorNoGoingUp.lean"),
+                os.path.join(HERE, "..", "..", "lean", "DVRConductorNoGoingUp.lean"),
+            ]
+            if os.path.exists(p)
+        ),
+        os.path.join(HERE, "..", "..", "lean", "DVRConductorNoGoingUp.lean"),
+    )
     receipt = {}
     if os.path.exists(rec_path):
         r = json.load(open(rec_path, encoding="utf-8"))

@@ -1,0 +1,452 @@
+diff --git a/p4_alg.py b/p4_alg.py
+index d296333..dc132d7 100644
+--- a/p4_alg.py
++++ b/p4_alg.py
+@@ -36,6 +36,10 @@ def rx_xgcd(RX, K, A, B):
+ 
+ class Centre:
+     def __init__(self, F, E_rows, mu, prec, max_ypow=None):
++        if mu < 1:
++            raise ValueError(f"multiplicity mu must be >= 1, got {mu}")
++        if prec < 1:
++            raise ValueError(f"working precision prec must be >= 1, got {prec}")
+         self.F, self.K, self.RX = F, F.K, F.RX
+         self.mu, self.prec = mu, prec
+         K, RX = self.K, self.RX
+@@ -64,8 +68,8 @@ class Centre:
+         self.w = [RX([Wu[k][i] if i <= Wu[k].degree() else K(0) for k in range(prec)]) for i in range(mu)]
+         for i in range(mu):
+             assert self.w[i].is_zero() or self.w[i][0].is_zero(), "W not distinguished"
+-        # y^k mod W for k < max_ypow
+-        top = max(2 * mu - 1, (max_ypow or 0))
++        # y^k mod W for k < max_ypow (allocate at least 2 entries so ypow[1] exists for mu == 1)
++        top = max(2 * mu - 1, 2, (max_ypow or 0))
+         self.ypow = []
+         cur = [RX([K(1)])] + [RX([]) for _ in range(mu - 1)]
+         for k in range(top):
+@@ -82,10 +86,15 @@ class Centre:
+ 
+     # ---------- construction ----------
+     def from_rows(self, rows_y, n=None):
+-        """sum_j rows_y[j](u) y^j  as an element (0, c, n)."""
+-        n = self.prec if n is None else n
++        """sum_j rows_y[j](u) y^j  as an element (0, c, n), enforcing 0 < n <= self.prec."""
++        n = self.prec if n is None else int(n)
++        if n <= 0:
++            raise ValueError(f"precision n must be positive, got {n}")
++        if n > self.prec:
++            raise ValueError(f"requested precision n={n} exceeds Weierstrass table precision {self.prec}")
+         RX, mu = self.RX, self.mu
+-        assert len(rows_y) <= len(self.ypow), "ypow table too short"
++        if len(rows_y) > len(self.ypow):
++            raise ValueError(f"rows_y length {len(rows_y)} exceeds ypow table length {len(self.ypow)}")
+         c = [RX([]) for _ in range(mu)]
+         for j, r in enumerate(rows_y):
+             r = self.tr(r, n)
+@@ -113,11 +122,11 @@ class Centre:
+ 
+     def y_el(self):
+         K, RX = self.K, self.RX
+-        c = [RX([]) for _ in range(self.mu)]
+         if self.mu > 1:
++            c = [RX([]) for _ in range(self.mu)]
+             c[1] = RX([K(1)])
+         else:
+-            c = self.ypow[1]
++            c = [(-self.w[0]) % self.umod]
+         return (0, c, self.prec)
+ 
+     # ---------- arithmetic ----------
+@@ -173,16 +182,23 @@ class Centre:
+                 bj = b[1][j]
+                 if not bj.is_zero():
+                     prod[i + j] = prod[i + j] + self.tr(ai * self.tr(bj, vp), vp)
+-        c = prod[:mu]
++        eff_vp = vp
+         for k in range(mu, 2 * mu - 1):
+             pk = prod[k]
++            if not pk.is_zero():
++                vk = ordx(pk)
++                if vk is not None and vk + self.prec < eff_vp:
++                    eff_vp = vk + self.prec
++        c = [self.tr(prod[i], eff_vp) for i in range(mu)]
++        for k in range(mu, 2 * mu - 1):
++            pk = self.tr(prod[k], eff_vp)
+             if pk.is_zero():
+                 continue
+             yp = self.ypow[k]
+             for i in range(mu):
+                 if not yp[i].is_zero():
+-                    c[i] = c[i] + self.tr(pk * yp[i], vp)
+-        return self.norm((a[0] + b[0], c, vp))
++                    c[i] = c[i] + self.tr(pk * yp[i], eff_vp)
++        return self.norm((a[0] + b[0], c, eff_vp))
+ 
+     def shift(self, a, e):
+         """multiply by u^e."""
+diff --git a/p4_branches.py b/p4_branches.py
+index 56684aa..c09972e 100644
+--- a/p4_branches.py
++++ b/p4_branches.py
+@@ -4,9 +4,9 @@ eval_on_br), Apache-2.0."""
+ import sys
+ sys.dont_write_bytecode = True
+ from math import gcd
+-from p4_puiseux import extend, lower_hull, taylor_y, ordx
++from p4_puiseux import extend, lower_hull, taylor_y, ordx, PrecisionError
+ 
+-def extract_branches(rows, F, mu, target_s_prec):
++def extract_branches(rows, F, mu, target_s_prec, u_prec=None):
+     if mu == 1:
+         RX, K = F.RX, F.K
+         y_s = RX([])
+@@ -34,6 +34,8 @@ def extract_branches(rows, F, mu, target_s_prec):
+         return [{"F": F, "q_tot": 1, "u_s": RX([K(0), K(1)]), "y_s": y_s, "emb": lambda x: x}]
+ 
+     pts = [(j, ordx(rows[j])) for j in range(mu + 1) if ordx(rows[j]) is not None]
++    if not pts or pts[0][0] != 0 or pts[-1] != (mu, 0):
++        raise PrecisionError("Newton polygon incomplete at working precision")
+     hull = lower_hull(pts)
+     out = []
+     jmax = len(rows) - 1
+@@ -52,7 +54,9 @@ def extract_branches(rows, F, mu, target_s_prec):
+             while (1 + vv * h) % q: vv += 1
+             uu = (1 + vv * h) // q
+             xv, xu, zero = xi ** vv, xi ** uu, F2.K(0)
+-            s1_lim = target_s_prec + 60
++            new_u_prec = None if u_prec is None else (q * u_prec - M)
++            if new_u_prec is not None and new_u_prec < target_s_prec:
++                raise PrecisionError(f"Puiseux precision exhausted: {new_u_prec} < {target_s_prec}")
+             new_rows = []
+             for j in range(jmax + 1):
+                 cs = emb_p(rows[j]).coeffs()
+@@ -60,13 +64,13 @@ def extract_branches(rows, F, mu, target_s_prec):
+                 for i, c in enumerate(cs):
+                     if not c.is_zero():
+                         ee = q * i + h * j - M
+-                        if 0 <= ee < s1_lim:
++                        if ee >= 0 and (new_u_prec is None or ee < new_u_prec):
+                             if len(out_c) <= ee: out_c.extend([zero] * (ee + 1 - len(out_c)))
+                             out_c[ee] = c * pw
+                     pw = pw * xv
+                 new_rows.append(F2.RX(out_c))
+             while len(new_rows) - 1 > mpsi and new_rows[-1].is_zero(): new_rows.pop()
+-            for sb in extract_branches(taylor_y(new_rows, xu), F2, mpsi, target_s_prec):
++            for sb in extract_branches(taylor_y(new_rows, xu), F2, mpsi, target_s_prec, u_prec=new_u_prec):
+                 F_L = sb["F"]; RX_L, K_L = F_L.RX, F_L.K
+                 s_mod = RX_L([K_L(0)] * target_s_prec + [K_L(1)])
+                 xv_L, xu_L = sb["emb"](xv), sb["emb"](xu)
+diff --git a/p4_inspect.py b/p4_inspect.py
+index 129d335..89a4d4b 100644
+--- a/p4_inspect.py
++++ b/p4_inspect.py
+@@ -4,6 +4,7 @@ import sys
+ sys.dont_write_bytecode = True
+ import sympy as sp
+ from p4_common import P, N_B
++from p4_alg import PrecisionExhausted
+ from p4_puiseux import ordx, extend
+ from p4_branches import extract_branches, eval_on_br
+ from p4_lemmas import fstar_symbolic, z as Z_, R as R_, b as B_, t as T_, s as S_
+@@ -86,23 +87,39 @@ def branch_values(C_rows, F2, mu, num_rows, den_rows_list, s_prec=24):
+             e = eval_on_br(dr, br, s_prec)
+             d = e if d is None else d * e
+         vn, vd = ordx(n), ordx(d)
+-        if vn is None:
+-            out.append((br, FL, FL.K(0), None))
++        if vd is None or vd >= s_prec:
++            raise PrecisionExhausted(f"denominator order unresolved at s_prec={s_prec}")
++        if vn is None or vn >= s_prec:
++            if s_prec <= vd:
++                raise PrecisionExhausted(f"numerator unresolved at s_prec={s_prec} with vd={vd}")
++            out.append((br, FL, FL.K(0), s_prec - vd))
+             continue
+         out.append((br, FL, (n[vd] / d[vd]) if vn == vd else (FL.K(0) if vn > vd else None), vn - vd))
+     return out
+ 
+ 
+-def branch_orders(C, el, E_sh, mu, s_prec=None):
+-    """Orders (in the branch uniformiser) of a Laurent element on every branch of the centre."""
++def branch_orders(C, el, E_sh, mu, s_prec=None, require_nonneg=False):
++    """Orders (or certified lower bounds) in the branch uniformiser of a Laurent element.
++
++    If the numerator vanishes to available branch precision `avail = min(s_prec, vp * q)`,
++    the certified lower bound is `avail - ps * q`. Whenever `require_nonneg=True` and
++    `avail < ps * q`, raises `PrecisionExhausted` instead of returning an ambiguous None.
++    """
+     ps, c, vp = el
+     s_prec = s_prec or 24
+     out = []
+-    for br in extract_branches(E_sh, C.F, mu, s_prec):
++    for br in extract_branches(E_sh, C.F, mu, s_prec, u_prec=C.prec):
+         val = eval_on_br([C.RX(ci.coeffs()[:vp]) for ci in c], br, s_prec)
+         q = br["q_tot"]
++        avail = min(s_prec, vp * q)
+         v = ordx(val)
+-        if v is not None and v >= min(s_prec, vp * q):
+-            v = None
+-        out.append(None if v is None else v - ps * q)
++        if v is None or v >= avail:
++            lb = avail - ps * q
++            if require_nonneg and lb < 0:
++                raise PrecisionExhausted(
++                    f"unresolved branch numerator (avail={avail}) < pole ps*q={ps * q}; lower bound {lb} < 0"
++                )
++            out.append(lb if require_nonneg else None)
++        else:
++            out.append(v - ps * q)
+     return out
+diff --git a/p4_rinf_r0.py b/p4_rinf_r0.py
+index 6438493..e5c131a 100644
+--- a/p4_rinf_r0.py
++++ b/p4_rinf_r0.py
+@@ -53,8 +53,8 @@ def run_place(h):
+         fe = [el_of_f(C, tp, c["beta"], te) for tp in trip]
+         u = C.u_pow(1)
+         g_el = C.mul(u, C.div(fe[3], fe[4], 8)) if h is None else C.mul(u, C.div(fe[1], fe[0], 8))
+-        bo = branch_orders(C, g_el, E_sh, 2, 30)
+-        assert all(o is None or o >= 0 for o in bo)
++        bo = branch_orders(C, g_el, E_sh, 2, 30, require_nonneg=True)
++        assert all(o is not None and o >= 0 for o in bo), f"generator has a pole or unresolved order on a special branch: {bo}"
+         base = span_gain(C, [te, se], 1, 4)
+         g = span_gain(C, [te, se, g_el], 1, 4)
+         assert g == 1
+diff --git a/p4_stage2.py b/p4_stage2.py
+index 0320cc0..c78a0cb 100644
+--- a/p4_stage2.py
++++ b/p4_stage2.py
+@@ -22,6 +22,8 @@ Every generator is also checked to have no pole on any special branch (consisten
+ import sys, json
+ sys.dont_write_bytecode = True
+ from flint import fq_default_poly_ctx
++from p4_common import input_digests
++from p4_puiseux import PrecisionError
+ from p4_places import *
+ from p4_gens import f_elements, translate, vartheta
+ from p4_inspect import reduced_quintic, branch_values, branch_orders
+@@ -137,22 +139,35 @@ def stage2_centre(F, data, c, d0c, prec):
+     gens = cluster_generators(C, f, se, rule, cc, cel, kp, ntag)
+     rec["branch_orders"] = {}
+     for nm, g in gens.items():
+-        bo = branch_orders(C, g, E_sh, c["mu"], 4 * kp)
+-        assert all(o is None or o >= 0 for o in bo), f"{nm} has a pole on a special branch {bo}"
++        bo = branch_orders(C, g, E_sh, c["mu"], 4 * kp, require_nonneg=True)
++        assert all(o is not None and o >= 0 for o in bo), f"{nm} has a pole or unresolved order on a special branch {bo}"
+         rec["branch_orders"][nm] = bo
+     rec["rule"] = rule + ":" + ",".join(gens)
+     rec["gain"] = span_gain(C, [te, se] + list(gens.values()), d0c, kp)
+     return rec
+ 
+ 
++def centre_key(h, c):
++    return json.dumps([h, c["kind"], c["mu"], c["d_res"], c["psi"]], sort_keys=True)
++
++
+ def main():
+     src = sys.argv[1] if len(sys.argv) > 1 else "base_sweep.json"
+     sweep = json.load(open(src))
+     import os
++    digests = input_digests()
+     part = "stage2.partial.json" if src == "base_sweep.json" else "stage2.preview.partial.json"
+-    out = json.load(open(part)) if os.path.exists(part) else []
+-    done = len(out)
+-    idx = 0
++    done_by_key = {}
++    out = []
++    if os.path.exists(part):
++        saved = json.load(open(part))
++        if not (isinstance(saved, dict) and saved.get("inputs_sha256") == digests and "records" in saved):
++            raise RuntimeError(f"Partial file {part} failed digest/schema validation; remove or regenerate it")
++        for rec in saved["records"]:
++            if "centre_key" not in rec:
++                raise RuntimeError(f"Partial record missing centre_key in {part}")
++            done_by_key[rec["centre_key"]] = rec
++        out = list(saved["records"])
+     for pl in sweep:
+         h, m = pl["h"], pl["m_disc"]
+         gaps = [r for r in pl["centres"] if r["base_gain_per_point"] < r["delta_per_point"]]
+@@ -161,25 +176,38 @@ def main():
+         prec = min(WID, m + 260)
+         F, data, cs = enumerate_centres(h, prec)
+         assert len(cs) == len(pl["centres"])
++        centre_specs = [(centre_key(h, c), r) for c, r in zip(cs, pl["centres"])]
+         for c, r in zip(cs, pl["centres"]):
+             assert (c["kind"], c["mu"], c["d_res"]) == (r["kind"], r["mu"], r["d_res"])
++        for ckey, r in centre_specs:
+             if r["base_gain_per_point"] >= r["delta_per_point"]:
+                 continue
+-            idx += 1
+-            if idx <= done:
++            if ckey in done_by_key:
+                 continue
++            rec = None
++            last_exc = None
+             for attempt in range(3):
++                matches = [c for c in cs if centre_key(h, c) == ckey]
++                assert len(matches) == 1, f"centre identity lookup failed for {ckey}"
+                 try:
+-                    rec = stage2_centre(F, data, c, r["delta_per_point"], prec)
++                    rec = stage2_centre(F, data, matches[0], r["delta_per_point"], prec)
+                     break
+-                except PrecisionExhausted:
++                except (PrecisionExhausted, PrecisionError) as exc:
++                    last_exc = exc
++                    if attempt == 2 or prec >= WID:
++                        break
+                     prec = min(WID, prec * 2)
+-            rec.update({"h": h, "kind": r["kind"], "mu": r["mu"], "delta_per_point": r["delta_per_point"],
++                    F, data, cs = enumerate_centres(h, prec)
++            if rec is None:
++                raise PrecisionExhausted(f"Stage 2 exhausted after retries for {ckey} (prec={prec}): {last_exc}")
++            rec.update({"centre_key": ckey, "h": h, "kind": r["kind"], "mu": r["mu"],
++                        "delta_per_point": r["delta_per_point"],
+                         "geom_points": r["geom_points"], "base_gain_check": r["base_gain_per_point"]})
+             assert rec["base_gain"] == r["base_gain_per_point"]
+             print(h[:2], rec["kind"], rec["mu"], rec["delta_per_point"], rec["base_gain"], "->", rec["gain"], rec["rule"], rec["configs"], flush=True)
+             out.append(rec)
+-            json.dump(out, open(part, "w"))
++            done_by_key[ckey] = rec
++            json.dump({"inputs_sha256": digests, "records": out}, open(part, "w"), indent=1, sort_keys=True)
+     json.dump(out, open("stage2.json" if src == "base_sweep.json" else "stage2.preview.json", "w"), indent=1, sort_keys=True)
+ 
+ 
+diff --git a/p4_triple.py b/p4_triple.py
+index 34529db..2eaf141 100644
+--- a/p4_triple.py
++++ b/p4_triple.py
+@@ -124,7 +124,7 @@ def run_centre(name, h, b0_int, r0_val):
+         names = ["t", "tau", "f0/R^2", "R^2/f0", "f1/R", "tau/R", "R*vartheta"]
+     from p4_inspect import branch_orders
+     o1 = branch_orders(C, g1, E_sh, c["mu"], 4 * kp)
+-    assert all(o == 0 for o in o1), f"g1 not a unit on every branch: {o1}"
++    assert all(o is not None and o == 0 for o in o1), f"g1 not a unit on every branch: {o1}"
+     g1inv = C.div(C.const(K(1)), g1, kp)
+     tau = s_el
+     num = C.add(C.sub(C.mul(tau, tau), C.mul(fe[2], tau)), C.mul(fe[3], fe[1]))
+@@ -134,8 +134,8 @@ def run_centre(name, h, b0_int, r0_val):
+     rec["branch_orders"] = {}
+     for nm, g in zip(names, gens):
+         assert g[0] <= kp
+-        bo = branch_orders(C, g, E_sh, c["mu"], 4 * kp)
+-        assert all(o is None or o >= 0 for o in bo), f"{nm} has a pole on a special branch: {bo}"
++        bo = branch_orders(C, g, E_sh, c["mu"], 4 * kp, require_nonneg=True)
++        assert all(o is not None and o >= 0 for o in bo), f"{nm} has a pole or unresolved order on a special branch: {bo}"
+         rec["branch_orders"][nm] = bo
+     gains = {}
+     gains["base [t, tau]"] = span_gain(C, gens[:2], d0c, kp)
+diff --git a/verify_p4_06_base_and_rinf.py b/verify_p4_06_base_and_rinf.py
+index f0fd096..3f6f16b 100644
+--- a/verify_p4_06_base_and_rinf.py
++++ b/verify_p4_06_base_and_rinf.py
+@@ -13,13 +13,17 @@ Stages (each asserting):
+   B  rule-based centred-valuation generators RA/RB/RD/RE at the remaining centres
+      (p4_stage2.py -> stage2.json).
+   C  complete resolution of R = inf and R = 0 (p4_rinf_r0.py -> rinf_r0_cert.json).
+-Usage:  python verify_p4_06_base_and_rinf.py [--recompute]
+-  --recompute re-runs stages A, B, C from scratch (about 1.5 h); otherwise their JSON outputs are
+-  re-validated (structure, totals, digests) and the lemma stage L is recomputed.
++Usage:  python verify_p4_06_base_and_rinf.py [--recompute] [--write-cert] [--manifest PATH]
++  By default this verifier is strictly READ-ONLY: it recomputes stage L, cross-checks stages A/B/C,
++  and compares the stable semantic subset of the certificate (explicitly excluding script_sha256,
++  which is still recorded informatively) against --manifest, ./p4_06_pinned_manifest.json, or an
++  existing ./p4_06_certificate.json. Missing pins fail hard (exit 2) unless --write-cert is passed.
+ """
+ import sys, json, hashlib, subprocess
+ sys.dont_write_bytecode = True
+ from pathlib import Path
++import flint
++flint.ctx.threads = 1
+ from p4_common import input_digests
+ 
+ HERE = Path(__file__).resolve().parent
+@@ -33,8 +37,50 @@ def sha(p):
+     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+ 
+ 
++def semantic_cert_payload(cert):
++    """Stable semantic subset of the certificate (explicitly excludes volatile script_sha256)."""
++    return {k: v for k, v in cert.items() if k != "script_sha256"}
++
++
++def canonical_sha256(obj):
++    return hashlib.sha256((json.dumps(obj, indent=1, sort_keys=True) + "\n").encode("utf-8")).hexdigest()
++
++
++def verify_against_pin(cert, pin_path):
++    """Compare stable semantic subset against a semantic manifest or existing certificate JSON."""
++    if not pin_path.exists():
++        print(f"ERROR: pinned manifest not found: {pin_path}", file=sys.stderr)
++        sys.exit(2)
++    sem_sha = canonical_sha256(semantic_cert_payload(cert))
++    pin_data = json.loads(pin_path.read_text(encoding="utf-8"))
++    if isinstance(pin_data, dict) and pin_data.get("schema") == "p4_06_semantic_manifest_v1":
++        for fld in ("task", "prime", "inputs_sha256", "artifact_sha256", "totals"):
++            assert pin_data[fld] == cert[fld], f"manifest mismatch in field {fld!r} vs {pin_path}"
++        assert pin_data["lemmas_sha256"] == canonical_sha256(cert["lemmas"]), f"lemmas digest mismatch vs {pin_path}"
++        assert pin_data["places_sha256"] == canonical_sha256(cert["places"]), f"places digest mismatch vs {pin_path}"
++        assert pin_data["open_centres_sha256"] == canonical_sha256(cert["open_centres_other122"]), f"open_centres digest mismatch vs {pin_path}"
++        assert pin_data["semantic_payload_sha256"] == sem_sha, (
++            f"semantic payload mismatch vs pinned manifest {pin_path}: {sem_sha} != {pin_data['semantic_payload_sha256']}"
++        )
++    else:
++        pin_sem_sha = canonical_sha256(semantic_cert_payload(pin_data))
++        assert sem_sha == pin_sem_sha, (
++            f"semantic certificate mismatch vs pinned {pin_path}: {sem_sha} != {pin_sem_sha}"
++        )
++    return sem_sha
++
++
+ def main():
+-    if "--recompute" in sys.argv:
++    recompute = "--recompute" in sys.argv
++    write_cert = recompute or ("--write-cert" in sys.argv)
++    manifest_path = None
++    if "--manifest" in sys.argv:
++        mi = sys.argv.index("--manifest")
++        if mi + 1 >= len(sys.argv):
++            print("ERROR: --manifest requires a file path", file=sys.stderr)
++            sys.exit(2)
++        manifest_path = Path(sys.argv[mi + 1])
++    if recompute:
+         for f in ("base_sweep.json", "base_sweep.partial.json", "stage2.json", "stage2.partial.json"):
+             (HERE / f).unlink(missing_ok=True)
+         for script in ("run_base_sweep.py", "p4_stage2.py", "p4_rinf_r0.py"):
+@@ -144,9 +190,36 @@ def main():
+         "open_centres_other122": sorted(open_centres, key=lambda x: -x["open_units"]),
+     }
+     assert remaining == 4856 + (tot["other122_delta"] - tot["other122_proved_final"])
++    serialized = json.dumps(cert, indent=1, sort_keys=True) + "\n"
++    computed_sha = hashlib.sha256(serialized.encode("utf-8")).hexdigest()
++    sem_sha = canonical_sha256(semantic_cert_payload(cert))
+     out = HERE / "p4_06_certificate.json"
+-    out.write_text(json.dumps(cert, indent=1, sort_keys=True) + "\n", newline="\n")
+-    print(json.dumps(cert["totals"], indent=1))
++    default_manifest = HERE / "p4_06_pinned_manifest.json"
++    if manifest_path is not None:
++        pin = manifest_path
++    elif not write_cert:
++        pin = default_manifest if default_manifest.exists() else (out if out.exists() else None)
++    else:
++        pin = None
++    if pin is None and not write_cert:
++        print(
++            "ERROR: no pinned manifest or existing certificate available for read-only verification; "
++            "pass --manifest PATH or --write-cert",
++            file=sys.stderr,
++        )
++        sys.exit(2)
++    if pin is not None:
++        verify_against_pin(cert, pin)
++    if write_cert:
++        out.write_text(serialized, encoding="utf-8", newline="\n")
++    print(json.dumps({
++        **cert["totals"],
++        "semantic_sha256": sem_sha,
++        "computed_sha256": computed_sha,
++        "manifest_verified": pin is not None,
++        "pin_path": str(pin) if pin is not None else None,
++        "wrote_cert": write_cert,
++    }, indent=1))
+ 
+ 
+ if __name__ == "__main__":

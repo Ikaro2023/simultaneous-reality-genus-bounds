@@ -1,0 +1,53 @@
+{
+ "generators": [
+  "g0/g1@R",
+  "Y=Ffer'/(zeta g0)",
+  "Z=Y^3 g1/g0",
+  "A1=Ffer'^2 g1/(zeta^2 g0^3)",
+  "A2=tb zeta g0/Ffer'",
+  "A3=tb^2/g0",
+  "A4=tb^3/g0^2",
+  "A5=Pr/g0",
+  "A6=Pr/Ffer'"
+ ],
+ "identity_m2": {
+  "Theta_min_degree": 1,
+  "m": 2,
+  "q_m": "-20"
+ },
+ "identity_m3": {
+  "Theta_min_degree": 3,
+  "m": 3,
+  "max_exponent": 2,
+  "q_m": "-2*(10*x1**2 + 11*x1*x2 + 10*x2**2)"
+ },
+ "lemma": "C2 (R^2 reg^3): equal-depth regular triple, 3 v(xi - R) = 4 D",
+ "lemma_C2": {
+  "Res(q(1,1-s), (s+1) quartic)": 317520000,
+  "Res(q(1,1-s), q(s,s-1))": 317520,
+  "Res(q(1,s), quartic)": 119246400,
+  "Res(q(s,s-1), (s+1) quartic)": 317520000,
+  "U1_leading_sum": "0  (h(eta_j) + h(eta_k) = o(h(eta_j)), so h(eta_j) - h(eta_k) != 0 since p != 2)",
+  "equal_depth_condition": "(s + 1)*(10*s**4 - 41*s**3 + 72*s**2 - 41*s + 10)",
+  "q(1,-1)": 9,
+  "q3(X,X)": "-62 X^2",
+  "quartic(0), quartic(1)": [
+   10,
+   10
+  ],
+  "valuations": {
+   "A1 = Ffer'^2 g1/(zeta^2 g0^3)": "0",
+   "A2 = tb zeta g0/Ffer' (lower bound)": "D/3",
+   "A3 = tb^2/g0 (lower bound)": "2*D/3",
+   "A4 = tb^3/g0^2 (lower bound)": "D/3",
+   "A5 = Pr/g0": "2*D/3",
+   "A6 = Pr/Ffer'": "0",
+   "d": "4D/3",
+   "v(Y) >= 2D - d": "2*D/3",
+   "v(Z) >= 3 v(Y) - d": "2*D/3",
+   "v(w) = d": "4*D/3"
+  }
+ },
+ "prime": 1000003,
+ "script_sha256": "76947b3f664cb8c597ab16fffb8ad8291355783af5bd7914e89c5b9975b445a0"
+}

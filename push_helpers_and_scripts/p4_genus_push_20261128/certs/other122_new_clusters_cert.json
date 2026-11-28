@@ -1,0 +1,3579 @@
+{
+  "by_config": {
+    "0^1 R^1 reg^3": {
+      "open_after": 0,
+      "open_before": 24,
+      "proved_new": 24
+    },
+    "0^1 R^2 reg^2": {
+      "open_after": 0,
+      "open_before": 24,
+      "proved_new": 24
+    },
+    "0^2 R^1 reg^2": {
+      "open_after": 4,
+      "open_before": 16,
+      "proved_new": 12
+    },
+    "0^2 R^2 reg^1": {
+      "open_after": 0,
+      "open_before": 20,
+      "proved_new": 20
+    },
+    "0^3 R^1 reg^1": {
+      "open_after": 0,
+      "open_before": 30,
+      "proved_new": 30
+    },
+    "25^1 R^1 reg^3": {
+      "open_after": 0,
+      "open_before": 16,
+      "proved_new": 16
+    },
+    "25^1 R^2 reg^2": {
+      "open_after": 0,
+      "open_before": 12,
+      "proved_new": 12
+    },
+    "25^2 R^1 reg^2": {
+      "open_after": 4,
+      "open_before": 8,
+      "proved_new": 4
+    },
+    "25^2 R^2 reg^1": {
+      "open_after": 0,
+      "open_before": 20,
+      "proved_new": 20
+    },
+    "25^3 R^1 reg^1": {
+      "open_after": 0,
+      "open_before": 30,
+      "proved_new": 30
+    },
+    "R^1 inf^1 reg^3": {
+      "open_after": 0,
+      "open_before": 24,
+      "proved_new": 24
+    },
+    "R^1 inf^2 reg^2": {
+      "open_after": 4,
+      "open_before": 16,
+      "proved_new": 12
+    },
+    "R^1 inf^3 reg^1": {
+      "open_after": 0,
+      "open_before": 30,
+      "proved_new": 30
+    },
+    "R^1 reg^4": {
+      "open_after": 0,
+      "open_before": 136,
+      "proved_new": 136
+    },
+    "R^2 inf^1 reg^2": {
+      "open_after": 0,
+      "open_before": 24,
+      "proved_new": 24
+    },
+    "R^2 inf^2 reg^1": {
+      "open_after": 0,
+      "open_before": 20,
+      "proved_new": 20
+    }
+  },
+  "by_rule": {
+    "C1": 136,
+    "P1R2": 60,
+    "P1R3": 64,
+    "P2R2": 60,
+    "P2reg2": 28,
+    "P3": 90
+  },
+  "centres": [
+    {
+      "base_gain_per_point": 48,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0"
+        ],
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "Fd/gp2^2": [
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0"
+        ],
+        "Pr/gp1": [
+          "0",
+          "0"
+        ],
+        "Pr/gp2^2": [
+          "0",
+          "0"
+        ],
+        "gp0*gp2/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1": [
+          "1",
+          "1"
+        ],
+        "gp0/gp2^3": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/Pr": [
+          "0",
+          "0"
+        ],
+        "gp1/gp2": [
+          "1",
+          "1"
+        ],
+        "gp1/gp2^2": [
+          "0",
+          "0"
+        ],
+        "gp1^3/gp0^2": [
+          "0",
+          "0"
+        ],
+        "gp2*thp": [
+          "0",
+          "0"
+        ],
+        "gp2^2/gp1": [
+          "0",
+          "0"
+        ],
+        "gp2^3/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^3 R^1 reg^1",
+      "cp": 858,
+      "delta_per_point": 63,
+      "elapsed_sec": 46.82,
+      "gain_per_point": 63,
+      "generators": [
+        "gp2*thp",
+        "gp1/gp2^2",
+        "gp2^2/gp1",
+        "gp0/gp2^3",
+        "gp2^3/gp0",
+        "gp1^3/gp0^2",
+        "gp0*gp2/gp1^2",
+        "gp0/gp1",
+        "gp1/gp2",
+        "Fd/gp1",
+        "gp1/Fd",
+        "Pr/gp1",
+        "gp1/Pr",
+        "Fd/gp2^2",
+        "Pr/gp2^2",
+        "Fd/Pr",
+        "Pr/Fd"
+      ],
+      "geom_points": 1,
+      "h": [
+        226346,
+        1
+      ],
+      "key": "[226346, 1]|binf|binf|mu7|d63",
+      "kind": "binf",
+      "kp": 128,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 2,
+      "n_hensel": 552,
+      "new_units": 15,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P3"
+    },
+    {
+      "base_gain_per_point": 9,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^2 reg^2",
+      "cp": 332,
+      "delta_per_point": 12,
+      "elapsed_sec": 0.67,
+      "gain_per_point": 12,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 1,
+      "h": [
+        227491,
+        1
+      ],
+      "key": "[227491, 1]|binf|binf|mu3|d12",
+      "kind": "binf",
+      "kp": 26,
+      "max_H": 8,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 144,
+      "new_units": 3,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0"
+        ],
+        "gp0/gR0": [
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1/Fd": [
+          "0"
+        ],
+        "gp1/gR0": [
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        713108,
+        1
+      ],
+      "config": "0^2 R^2 reg^1",
+      "cp": 296,
+      "delta_per_point": 8,
+      "elapsed_sec": 1.39,
+      "gain_per_point": 8,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        270582,
+        1
+      ],
+      "key": "[270582, 1]|fin|[713108, 1]|mu4|d8",
+      "kind": "fin",
+      "kp": 18,
+      "max_H": 9,
+      "mu": 4,
+      "n_branches": 1,
+      "n_hensel": 112,
+      "new_units": 5,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 13,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "2",
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gR0": [
+          "4",
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp1*thp": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/gR0": [
+          "1",
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^2 reg^1",
+      "cp": 396,
+      "delta_per_point": 18,
+      "elapsed_sec": 1.15,
+      "gain_per_point": 18,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        340470,
+        1
+      ],
+      "key": "[340470, 1]|binf|binf|mu4|d18",
+      "kind": "binf",
+      "kp": 38,
+      "max_H": 19,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 192,
+      "new_units": 5,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 10,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0"
+        ]
+      },
+      "centre": [
+        451784,
+        1
+      ],
+      "config": "0^1 R^1 reg^3",
+      "cp": 360,
+      "delta_per_point": 14,
+      "elapsed_sec": 2.25,
+      "gain_per_point": 14,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        375028,
+        1
+      ],
+      "key": "[375028, 1]|fin|[451784, 1]|mu5|d14",
+      "kind": "fin",
+      "kp": 30,
+      "max_H": 12,
+      "mu": 5,
+      "n_branches": 2,
+      "n_hensel": 160,
+      "new_units": 4,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P1R3"
+    },
+    {
+      "base_gain_per_point": 9,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^2 reg^2",
+      "cp": 332,
+      "delta_per_point": 12,
+      "elapsed_sec": 0.63,
+      "gain_per_point": 12,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 1,
+      "h": [
+        396074,
+        1
+      ],
+      "key": "[396074, 1]|binf|binf|mu3|d12",
+      "kind": "binf",
+      "kp": 26,
+      "max_H": 8,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 144,
+      "new_units": 3,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 27,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*gp2/gp1^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gp1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gp0/gp2^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/gp2": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gp1/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1^3/gp0^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^2/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": [
+        357144,
+        1
+      ],
+      "config": "0^3 R^1 reg^1",
+      "cp": 648,
+      "delta_per_point": 42,
+      "elapsed_sec": 51.07,
+      "gain_per_point": 42,
+      "generators": [
+        "gp2*thp",
+        "gp1/gp2^2",
+        "gp2^2/gp1",
+        "gp0/gp2^3",
+        "gp2^3/gp0",
+        "gp1^3/gp0^2",
+        "gp0*gp2/gp1^2",
+        "gp0/gp1",
+        "gp1/gp2",
+        "Fd/gp1",
+        "gp1/Fd",
+        "Pr/gp1",
+        "gp1/Pr",
+        "Fd/gp2^2",
+        "Pr/gp2^2",
+        "Fd/Pr",
+        "Pr/Fd"
+      ],
+      "geom_points": 1,
+      "h": [
+        403959,
+        1
+      ],
+      "key": "[403959, 1]|fin|[357144, 1]|mu7|d42",
+      "kind": "fin",
+      "kp": 86,
+      "max_H": 12,
+      "mu": 7,
+      "n_branches": 3,
+      "n_hensel": 384,
+      "new_units": 15,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P3"
+    },
+    {
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        713108,
+        1
+      ],
+      "config": "0^2 R^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 0.47,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 1,
+      "h": [
+        435375,
+        1
+      ],
+      "key": "[435375, 1]|fin|[713108, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 3,
+      "open_units": 1,
+      "pole_mode": "0",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 0.29,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 1,
+      "h": [
+        452414,
+        1
+      ],
+      "key": "[452414, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 1,
+      "open_units": 1,
+      "pole_mode": "25",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0"
+        ],
+        "gp0/gR0": [
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1/Fd": [
+          "0"
+        ],
+        "gp1/gR0": [
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        870235,
+        1
+      ],
+      "config": "R^2 inf^2 reg^1",
+      "cp": 296,
+      "delta_per_point": 8,
+      "elapsed_sec": 1.43,
+      "gain_per_point": 8,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        485342,
+        1
+      ],
+      "key": "[485342, 1]|fin|[870235, 1]|mu4|d8",
+      "kind": "fin",
+      "kp": 18,
+      "max_H": 9,
+      "mu": 4,
+      "n_branches": 1,
+      "n_hensel": 112,
+      "new_units": 5,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 0.28,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 1,
+      "h": [
+        496351,
+        1
+      ],
+      "key": "[496351, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 1,
+      "open_units": 1,
+      "pole_mode": "25",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 27,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*gp2/gp1^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gp1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gp0/gp2^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/gp2": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gp1/gp2^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1^3/gp0^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^2/gp1": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": [
+        357144,
+        1
+      ],
+      "config": "0^3 R^1 reg^1",
+      "cp": 648,
+      "delta_per_point": 42,
+      "elapsed_sec": 49.18,
+      "gain_per_point": 42,
+      "generators": [
+        "gp2*thp",
+        "gp1/gp2^2",
+        "gp2^2/gp1",
+        "gp0/gp2^3",
+        "gp2^3/gp0",
+        "gp1^3/gp0^2",
+        "gp0*gp2/gp1^2",
+        "gp0/gp1",
+        "gp1/gp2",
+        "Fd/gp1",
+        "gp1/Fd",
+        "Pr/gp1",
+        "gp1/Pr",
+        "Fd/gp2^2",
+        "Pr/gp2^2",
+        "Fd/Pr",
+        "Pr/Fd"
+      ],
+      "geom_points": 1,
+      "h": [
+        596040,
+        1
+      ],
+      "key": "[596040, 1]|fin|[357144, 1]|mu7|d42",
+      "kind": "fin",
+      "kp": 86,
+      "max_H": 12,
+      "mu": 7,
+      "n_branches": 3,
+      "n_hensel": 384,
+      "new_units": 15,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P3"
+    },
+    {
+      "base_gain_per_point": 9,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^2 reg^2",
+      "cp": 332,
+      "delta_per_point": 12,
+      "elapsed_sec": 0.59,
+      "gain_per_point": 12,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 1,
+      "h": [
+        603929,
+        1
+      ],
+      "key": "[603929, 1]|binf|binf|mu3|d12",
+      "kind": "binf",
+      "kp": 26,
+      "max_H": 8,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 144,
+      "new_units": 3,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 37,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "I/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "J*g1^2/Pr^3": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "J^2/Pr^3": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g0/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^2*S/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^2*g2/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^2*tb/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^4/Pr^3": [
+          "2",
+          "2",
+          "2",
+          "0",
+          "0"
+        ],
+        "g2*S/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": [
+        240097,
+        1
+      ],
+      "config": "R^1 reg^4",
+      "cp": 776,
+      "delta_per_point": 54,
+      "elapsed_sec": 30.03,
+      "gain_per_point": 54,
+      "generators": [
+        "Fd/Pr",
+        "S^2/Pr",
+        "tb^2/Pr",
+        "S*tb/Pr",
+        "I/Pr",
+        "g0/Pr",
+        "g2^2/Pr",
+        "g2*S/Pr",
+        "g2*tb/Pr",
+        "g1^2*S/Pr^2",
+        "g1^2*tb/Pr^2",
+        "g1^2*g2/Pr^2",
+        "g1^4/Pr^3",
+        "J^2/Pr^3",
+        "J*g1^2/Pr^3"
+      ],
+      "geom_points": 1,
+      "h": [
+        614699,
+        1
+      ],
+      "key": "[614699, 1]|fin|[240097, 1]|mu9|d54",
+      "kind": "fin",
+      "kp": 110,
+      "max_H": 24,
+      "mu": 9,
+      "n_branches": 5,
+      "n_hensel": 480,
+      "new_units": 17,
+      "open_units": 0,
+      "pole_mode": null,
+      "rule": "C1"
+    },
+    {
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        870235,
+        1
+      ],
+      "config": "R^1 inf^2 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 0.42,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 1,
+      "h": [
+        700991,
+        1
+      ],
+      "key": "[700991, 1]|fin|[870235, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 3,
+      "open_units": 1,
+      "pole_mode": "inf",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 9,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^2 reg^2",
+      "cp": 332,
+      "delta_per_point": 12,
+      "elapsed_sec": 0.61,
+      "gain_per_point": 12,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 1,
+      "h": [
+        772512,
+        1
+      ],
+      "key": "[772512, 1]|binf|binf|mu3|d12",
+      "kind": "binf",
+      "kp": 26,
+      "max_H": 8,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 144,
+      "new_units": 3,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 48,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0"
+        ],
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "Fd/gp2^2": [
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0"
+        ],
+        "Pr/gp1": [
+          "0",
+          "0"
+        ],
+        "Pr/gp2^2": [
+          "0",
+          "0"
+        ],
+        "gp0*gp2/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1": [
+          "1",
+          "1"
+        ],
+        "gp0/gp2^3": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/Pr": [
+          "0",
+          "0"
+        ],
+        "gp1/gp2": [
+          "1",
+          "1"
+        ],
+        "gp1/gp2^2": [
+          "0",
+          "0"
+        ],
+        "gp1^3/gp0^2": [
+          "0",
+          "0"
+        ],
+        "gp2*thp": [
+          "0",
+          "0"
+        ],
+        "gp2^2/gp1": [
+          "0",
+          "0"
+        ],
+        "gp2^3/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^3 R^1 reg^1",
+      "cp": 858,
+      "delta_per_point": 63,
+      "elapsed_sec": 43.34,
+      "gain_per_point": 63,
+      "generators": [
+        "gp2*thp",
+        "gp1/gp2^2",
+        "gp2^2/gp1",
+        "gp0/gp2^3",
+        "gp2^3/gp0",
+        "gp1^3/gp0^2",
+        "gp0*gp2/gp1^2",
+        "gp0/gp1",
+        "gp1/gp2",
+        "Fd/gp1",
+        "gp1/Fd",
+        "Pr/gp1",
+        "gp1/Pr",
+        "Fd/gp2^2",
+        "Pr/gp2^2",
+        "Fd/Pr",
+        "Pr/Fd"
+      ],
+      "geom_points": 1,
+      "h": [
+        773663,
+        1
+      ],
+      "key": "[773663, 1]|binf|binf|mu7|d63",
+      "kind": "binf",
+      "kp": 128,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 2,
+      "n_hensel": 552,
+      "new_units": 15,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P3"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0"
+        ],
+        "gp0/gR0": [
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1/Fd": [
+          "0"
+        ],
+        "gp1/gR0": [
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        76883,
+        1
+      ],
+      "config": "R^2 inf^2 reg^1",
+      "cp": 296,
+      "delta_per_point": 8,
+      "elapsed_sec": 1.53,
+      "gain_per_point": 8,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        893470,
+        1
+      ],
+      "key": "[893470, 1]|fin|[76883, 1]|mu4|d8",
+      "kind": "fin",
+      "kp": 18,
+      "max_H": 9,
+      "mu": 4,
+      "n_branches": 1,
+      "n_hensel": 112,
+      "new_units": 5,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 13,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "2",
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gR0": [
+          "4",
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp1*thp": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/gR0": [
+          "1",
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^2 reg^1",
+      "cp": 396,
+      "delta_per_point": 18,
+      "elapsed_sec": 1.14,
+      "gain_per_point": 18,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        904389,
+        1
+      ],
+      "key": "[904389, 1]|binf|binf|mu4|d18",
+      "kind": "binf",
+      "kp": 38,
+      "max_H": 19,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 192,
+      "new_units": 5,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        76883,
+        1
+      ],
+      "config": "R^1 inf^2 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 0.4,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 1,
+      "h": [
+        922843,
+        1
+      ],
+      "key": "[922843, 1]|fin|[76883, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 3,
+      "open_units": 1,
+      "pole_mode": "inf",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0"
+        ],
+        "gR0/Fd": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gp0*thp": [
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "thR_scaled": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^2 inf^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 5.89,
+      "gain_per_point": 6,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 2,
+      "h": [
+        63689,
+        7847,
+        1
+      ],
+      "key": "[63689, 7847, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 4,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 6,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 16,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^1 reg^3",
+      "cp": 420,
+      "delta_per_point": 20,
+      "elapsed_sec": 12.84,
+      "gain_per_point": 20,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 2,
+      "h": [
+        68287,
+        0,
+        1
+      ],
+      "key": "[68287, 0, 1]|binf|binf|mu5|d20",
+      "kind": "binf",
+      "kp": 42,
+      "max_H": 17,
+      "mu": 5,
+      "n_branches": 3,
+      "n_hensel": 208,
+      "new_units": 8,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R3"
+    },
+    {
+      "base_gain_per_point": 37,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "I/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "J*g1^2/Pr^3": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "J^2/Pr^3": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g0/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^2*S/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^2*g2/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^2*tb/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^4/Pr^3": [
+          "2",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2*S/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 reg^4",
+      "cp": 776,
+      "delta_per_point": 54,
+      "elapsed_sec": 203.05,
+      "gain_per_point": 54,
+      "generators": [
+        "Fd/Pr",
+        "S^2/Pr",
+        "tb^2/Pr",
+        "S*tb/Pr",
+        "I/Pr",
+        "g0/Pr",
+        "g2^2/Pr",
+        "g2*S/Pr",
+        "g2*tb/Pr",
+        "g1^2*S/Pr^2",
+        "g1^2*tb/Pr^2",
+        "g1^2*g2/Pr^2",
+        "g1^4/Pr^3",
+        "J^2/Pr^3",
+        "J*g1^2/Pr^3"
+      ],
+      "geom_points": 2,
+      "h": [
+        432449,
+        686158,
+        1
+      ],
+      "key": "[432449, 686158, 1]|fin|fin|mu9|d54",
+      "kind": "fin",
+      "kp": 110,
+      "max_H": 24,
+      "mu": 9,
+      "n_branches": 6,
+      "n_hensel": 480,
+      "new_units": 34,
+      "open_units": 0,
+      "pole_mode": null,
+      "rule": "C1"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0"
+        ],
+        "gR0/Fd": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gp0*thp": [
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "thR_scaled": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^2 inf^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 6.45,
+      "gain_per_point": 6,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 2,
+      "h": [
+        454537,
+        275373,
+        1
+      ],
+      "key": "[454537, 275373, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 4,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 6,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 1.86,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 2,
+      "h": [
+        595306,
+        304760,
+        1
+      ],
+      "key": "[595306, 304760, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 2,
+      "open_units": 2,
+      "pole_mode": "25",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 16,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^1 reg^3",
+      "cp": 420,
+      "delta_per_point": 20,
+      "elapsed_sec": 12.71,
+      "gain_per_point": 20,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 2,
+      "h": [
+        614643,
+        0,
+        1
+      ],
+      "key": "[614643, 0, 1]|binf|binf|mu5|d20",
+      "kind": "binf",
+      "kp": 42,
+      "max_H": 17,
+      "mu": 5,
+      "n_branches": 3,
+      "n_hensel": 208,
+      "new_units": 8,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P1R3"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "2",
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gR0": [
+          "4",
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp1*thp": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/gR0": [
+          "1",
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^2 inf^2 reg^1",
+      "cp": 296,
+      "delta_per_point": 8,
+      "elapsed_sec": 6.46,
+      "gain_per_point": 8,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 2,
+      "h": [
+        662422,
+        254575,
+        1
+      ],
+      "key": "[662422, 254575, 1]|fin|fin|mu4|d8",
+      "kind": "fin",
+      "kp": 18,
+      "max_H": 9,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 112,
+      "new_units": 10,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 10,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 R^1 reg^3",
+      "cp": 360,
+      "delta_per_point": 14,
+      "elapsed_sec": 15.67,
+      "gain_per_point": 14,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 2,
+      "h": [
+        738540,
+        81584,
+        1
+      ],
+      "key": "[738540, 81584, 1]|fin|fin|mu5|d14",
+      "kind": "fin",
+      "kp": 30,
+      "max_H": 12,
+      "mu": 5,
+      "n_branches": 3,
+      "n_hensel": 160,
+      "new_units": 8,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P1R3"
+    },
+    {
+      "base_gain_per_point": 27,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp1": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd/gp2^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp1": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/gp2^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*gp2/gp1^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gp1": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "gp0/gp2^3": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/gp2": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "gp1/gp2^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1^3/gp0^2": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2*thp": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^2/gp1": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp2^3/gp0": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 inf^3 reg^1",
+      "cp": 648,
+      "delta_per_point": 42,
+      "elapsed_sec": 172.37,
+      "gain_per_point": 42,
+      "generators": [
+        "gp2*thp",
+        "gp1/gp2^2",
+        "gp2^2/gp1",
+        "gp0/gp2^3",
+        "gp2^3/gp0",
+        "gp1^3/gp0^2",
+        "gp0*gp2/gp1^2",
+        "gp0/gp1",
+        "gp1/gp2",
+        "Fd/gp1",
+        "gp1/Fd",
+        "Pr/gp1",
+        "gp1/Pr",
+        "Fd/gp2^2",
+        "Pr/gp2^2",
+        "Fd/Pr",
+        "Pr/Fd"
+      ],
+      "geom_points": 2,
+      "h": [
+        745354,
+        316692,
+        1
+      ],
+      "key": "[745354, 316692, 1]|fin|fin|mu7|d42",
+      "kind": "fin",
+      "kp": 86,
+      "max_H": 12,
+      "mu": 7,
+      "n_branches": 5,
+      "n_hensel": 384,
+      "new_units": 30,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P3"
+    },
+    {
+      "base_gain_per_point": 13,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "2",
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp0/gR0": [
+          "4",
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0",
+          "0"
+        ],
+        "gp1*thp": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0"
+        ],
+        "gp1/gR0": [
+          "1",
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0",
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^2 reg^1",
+      "cp": 396,
+      "delta_per_point": 18,
+      "elapsed_sec": 7.26,
+      "gain_per_point": 18,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 2,
+      "h": [
+        923199,
+        755155,
+        1
+      ],
+      "key": "[923199, 755155, 1]|binf|binf|mu4|d18",
+      "kind": "binf",
+      "kp": 38,
+      "max_H": 19,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 192,
+      "new_units": 10,
+      "open_units": 0,
+      "pole_mode": "25",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 inf^2 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 6.55,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 2,
+      "h": [
+        951589,
+        166120,
+        1
+      ],
+      "key": "[951589, 166120, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 6,
+      "open_units": 2,
+      "pole_mode": "inf",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gp1": [
+          "0"
+        ],
+        "gR0/gR1": [
+          "2"
+        ],
+        "gR0^3/gp0": [
+          "0"
+        ],
+        "gR0^3/gp1^2": [
+          "0"
+        ],
+        "gp0/gR0": [
+          "4"
+        ],
+        "gp0/gR0^3": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1/Fd": [
+          "0"
+        ],
+        "gp1/gR0": [
+          "1"
+        ],
+        "gp1^2/gR0^3": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^2 R^2 reg^1",
+      "cp": 296,
+      "delta_per_point": 8,
+      "elapsed_sec": 9.52,
+      "gain_per_point": 8,
+      "generators": [
+        "gR0/gR1",
+        "gp0/gR0",
+        "gp1/gR0",
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1^2/gR0^3",
+        "gR0^3/gp1^2",
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gp1",
+        "gp1/Fd",
+        "gp1*thp"
+      ],
+      "geom_points": 3,
+      "h": [
+        131289,
+        10849,
+        62755,
+        1
+      ],
+      "key": "[131289, 10849, 62755, 1]|fin|fin|mu4|d8",
+      "kind": "fin",
+      "kp": 18,
+      "max_H": 9,
+      "mu": 4,
+      "n_branches": 1,
+      "n_hensel": 112,
+      "new_units": 15,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P2R2"
+    },
+    {
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^2 R^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 7.96,
+      "gain_per_point": 5,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5"
+      ],
+      "geom_points": 3,
+      "h": [
+        167575,
+        772450,
+        311106,
+        1
+      ],
+      "key": "[167575, 772450, 311106, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "new_units": 9,
+      "open_units": 3,
+      "pole_mode": "0",
+      "rule": "P2reg2"
+    },
+    {
+      "base_gain_per_point": 10,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 R^1 reg^3",
+      "cp": 360,
+      "delta_per_point": 14,
+      "elapsed_sec": 18.34,
+      "gain_per_point": 14,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 3,
+      "h": [
+        170840,
+        614667,
+        243405,
+        1
+      ],
+      "key": "[170840, 614667, 243405, 1]|fin|fin|mu5|d14",
+      "kind": "fin",
+      "kp": 30,
+      "max_H": 12,
+      "mu": 5,
+      "n_branches": 2,
+      "n_hensel": 160,
+      "new_units": 12,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P1R3"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 R^2 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 7.91,
+      "gain_per_point": 6,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 4,
+      "h": [
+        68209,
+        882706,
+        972104,
+        44692,
+        1
+      ],
+      "key": "[68209, 882706, 972104, 44692, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 4,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 96,
+      "new_units": 12,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^2 inf^1 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 8.9,
+      "gain_per_point": 6,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 4,
+      "h": [
+        583674,
+        583049,
+        376648,
+        296679,
+        1
+      ],
+      "key": "[583674, 583049, 376648, 296679, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 4,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 96,
+      "new_units": 12,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 3,
+      "branch_orders": {
+        "Fd/gR0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0/gR1": [
+          "1",
+          "1",
+          "1"
+        ],
+        "gR0^3/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/gR0^3": [
+          "0",
+          "0",
+          "0"
+        ],
+        "thR_scaled": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 R^2 reg^2",
+      "cp": 272,
+      "delta_per_point": 6,
+      "elapsed_sec": 8.7,
+      "gain_per_point": 6,
+      "generators": [
+        "gp0/gR0^3",
+        "gR0^3/gp0",
+        "Fd/gR0",
+        "gR0/Fd",
+        "gp0/Fd^3",
+        "gp0*thp",
+        "thR_scaled",
+        "gR0/gR1"
+      ],
+      "geom_points": 4,
+      "h": [
+        943293,
+        797709,
+        973907,
+        88092,
+        1
+      ],
+      "key": "[943293, 797709, 973907, 88092, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 4,
+      "mu": 3,
+      "n_branches": 3,
+      "n_hensel": 96,
+      "new_units": 12,
+      "open_units": 0,
+      "pole_mode": "0",
+      "rule": "P1R2"
+    },
+    {
+      "base_gain_per_point": 37,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "I/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "J*g1^2/Pr^3": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "J^2/Pr^3": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "S^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g0/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g1^2*S/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^2*g2/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^2*tb/Pr^2": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "g1^4/Pr^3": [
+          "2",
+          "2",
+          "2",
+          "0",
+          "0"
+        ],
+        "g2*S/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2*tb/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g2^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 reg^4",
+      "cp": 776,
+      "delta_per_point": 54,
+      "elapsed_sec": 321.77,
+      "gain_per_point": 54,
+      "generators": [
+        "Fd/Pr",
+        "S^2/Pr",
+        "tb^2/Pr",
+        "S*tb/Pr",
+        "I/Pr",
+        "g0/Pr",
+        "g2^2/Pr",
+        "g2*S/Pr",
+        "g2*tb/Pr",
+        "g1^2*S/Pr^2",
+        "g1^2*tb/Pr^2",
+        "g1^2*g2/Pr^2",
+        "g1^4/Pr^3",
+        "J^2/Pr^3",
+        "J*g1^2/Pr^3"
+      ],
+      "geom_points": 5,
+      "h": [
+        404404,
+        519852,
+        587308,
+        703549,
+        696370,
+        1
+      ],
+      "key": "[404404, 519852, 587308, 703549, 696370, 1]|fin|fin|mu9|d54",
+      "kind": "fin",
+      "kp": 110,
+      "max_H": 24,
+      "mu": 9,
+      "n_branches": 5,
+      "n_hensel": 480,
+      "new_units": 85,
+      "open_units": 0,
+      "pole_mode": null,
+      "rule": "C1"
+    },
+    {
+      "base_gain_per_point": 10,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^2/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Pr^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "1",
+          "0",
+          "0"
+        ],
+        "tb^4/gp0": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 inf^1 reg^3",
+      "cp": 360,
+      "delta_per_point": 14,
+      "elapsed_sec": 28.42,
+      "gain_per_point": 14,
+      "generators": [
+        "gp0/Fd^2",
+        "Fd^2/gp0",
+        "Pr/Fd",
+        "Fd/Pr",
+        "gp0/Pr^2",
+        "Pr^2/gp0",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "tb^4/gp0",
+        "gp0*thp"
+      ],
+      "geom_points": 6,
+      "h": [
+        523887,
+        571766,
+        832721,
+        18,
+        795766,
+        287043,
+        1
+      ],
+      "key": "[523887, 571766, 832721, 18, 795766, 287043, 1]|fin|fin|mu5|d14",
+      "kind": "fin",
+      "kp": 30,
+      "max_H": 12,
+      "mu": 5,
+      "n_branches": 3,
+      "n_hensel": 160,
+      "new_units": 24,
+      "open_units": 0,
+      "pole_mode": "inf",
+      "rule": "P1R3"
+    }
+  ],
+  "centres_total": 39,
+  "elapsed_sec": 1404.82,
+  "open_after": 12,
+  "open_before": 450,
+  "prime": 1000003,
+  "proved_new": 438,
+  "script_sha256": "504510468994a3abaed18fbf19134fd334763f362f4e56108845d94a0cc44682",
+  "task": "Paper 4 genus push: six new all-valuation cluster lemmas on other_122"
+}

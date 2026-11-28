@@ -1,0 +1,2677 @@
+{
+ "centres": {
+  "P=0|binf|b=inf|mu26|d326": {
+   "branch_check_s_prec": 664,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4",
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "cp": 2120,
+   "d_res": 1,
+   "delta_per_point": 326,
+   "gain_per_point": 245,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "binf",
+   "kp": 654,
+   "mu": 26,
+   "place": "P=0",
+   "pole_t": 24,
+   "pole_tau": 24
+  },
+  "P=0|fin|x + (121252*z + 719129)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (134290*z + 402874)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (290959*z + 913080)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (420038*z + 833642)|mu21|d63": {
+   "branch_check_s_prec": 145,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     7
+    ]
+   ],
+   "cp": 522,
+   "d_res": 1,
+   "delta_per_point": 63,
+   "gain_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 128,
+   "mu": 21,
+   "place": "P=0",
+   "pole_t": 5,
+   "pole_tau": 5
+  },
+  "P=0|fin|x + (451500*z + 850075)|mu9|d36": {
+   "branch_check_s_prec": 103,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 312,
+   "d_res": 1,
+   "delta_per_point": 36,
+   "gain_per_point": 19,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 74,
+   "mu": 9,
+   "place": "P=0",
+   "pole_t": 6,
+   "pole_tau": 7
+  },
+  "P=0|fin|x + (452383*z + 100800)|mu9|d36": {
+   "branch_check_s_prec": 103,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 312,
+   "d_res": 1,
+   "delta_per_point": 36,
+   "gain_per_point": 19,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 74,
+   "mu": 9,
+   "place": "P=0",
+   "pole_t": 6,
+   "pole_tau": 7
+  },
+  "P=0|fin|x + (458491*z + 20024)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (459136*z + 194712)|mu4|d1": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 4,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (50481*z + 911060)|mu4|d1": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 4,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (540867*z + 439905)|mu6|d2": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 6,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (541512*z + 269087)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (547620*z + 386511)|mu6|d6": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "6"
+   ],
+   "branches": [
+    [
+     6,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 6,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 14,
+   "mu": 6,
+   "place": "P=0",
+   "pole_t": 1,
+   "pole_tau": 1
+  },
+  "P=0|fin|x + (548503*z + 141081)|mu6|d6": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "6"
+   ],
+   "branches": [
+    [
+     6,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 6,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 14,
+   "mu": 6,
+   "place": "P=0",
+   "pole_t": 1,
+   "pole_tau": 1
+  },
+  "P=0|fin|x + (579965*z + 313420)|mu12|d66": {
+   "branch_check_s_prec": 148,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "cp": 504,
+   "d_res": 1,
+   "delta_per_point": 66,
+   "gain_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 134,
+   "mu": 12,
+   "place": "P=0",
+   "pole_t": 8,
+   "pole_tau": 9
+  },
+  "P=0|fin|x + (68960*z + 684713)|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "P=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "P=0|fin|x + (709044*z + 167329)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (865713*z + 597137)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (878751*z + 991620)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + (931043*z + 270953)|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "P=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "P=0|fin|x + (949522*z + 608174)|mu6|d2": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 6,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + 166663|mu4|d2": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 4,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + 166667|mu4|d2": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 4,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x + 2|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "0",
+    "0"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 1
+  },
+  "P=0|fin|x + 62500|mu28|d180": {
+   "branch_check_s_prec": 488,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "cp": 1252,
+   "d_res": 1,
+   "delta_per_point": 180,
+   "gain_per_point": 109,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 362,
+   "mu": 28,
+   "place": "P=0",
+   "pole_t": 15,
+   "pole_tau": 16
+  },
+  "P=0|fin|x + 898472|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "0",
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "P=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "P=0|fin|x^6 + (344204*z + 793898)*x^5 + (945142*z + 826245)*x^4 + (621017*z + 641654)*x^3 + (842676*z + 118604)*x^2 + (232530*z + 565247)*x + (614089*z + 507772)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 6,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 12,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x^6 + (655799*z + 728680)*x^5 + (54861*z + 155408)*x^4 + (378986*z + 915564)*x^3 + (157327*z + 62563)*x^2 + (767473*z + 170070)*x + (385914*z + 823250)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 6,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 12,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "P=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "P=0|fin|x|mu28|d404": {
+   "branch_check_s_prec": 964,
+   "branch_orders_t": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "1",
+    "3",
+    "3",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 2596,
+   "d_res": 1,
+   "delta_per_point": 404,
+   "gain_per_point": 316,
+   "geom_points": 2,
+   "h": [
+    25,
+    6,
+    1
+   ],
+   "kind": "fin",
+   "kp": 810,
+   "mu": 28,
+   "place": "P=0",
+   "pole_t": 31,
+   "pole_tau": 33
+  },
+  "Q=0|binf|b=inf|mu26|d326": {
+   "branch_check_s_prec": 664,
+   "branch_orders_t": [
+    "2",
+    "4",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 2120,
+   "d_res": 1,
+   "delta_per_point": 326,
+   "gain_per_point": 245,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "binf",
+   "kp": 654,
+   "mu": 26,
+   "place": "Q=0",
+   "pole_t": 24,
+   "pole_tau": 24
+  },
+  "Q=0|fin|x + (102647*z + 692063)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "3"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (292872*z + 620000)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (315295*z + 852944)|mu21|d63": {
+   "branch_check_s_prec": 145,
+   "branch_orders_t": [
+    "3"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     7
+    ]
+   ],
+   "cp": 522,
+   "d_res": 1,
+   "delta_per_point": 63,
+   "gain_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 128,
+   "mu": 21,
+   "place": "Q=0",
+   "pole_t": 5,
+   "pole_tau": 5
+  },
+  "Q=0|fin|x + (357414*z + 744090)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "3"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (463190*z + 7811)|mu6|d6": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "6"
+   ],
+   "branch_orders_tau": [
+    "6"
+   ],
+   "branches": [
+    [
+     6,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 6,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 14,
+   "mu": 6,
+   "place": "Q=0",
+   "pole_t": 1,
+   "pole_tau": 1
+  },
+  "Q=0|fin|x + (484617*z + 538462)|mu6|d2": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "2",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 6,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (515386*z + 446155)|mu4|d1": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "2",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 4,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (536813*z + 786945)|mu9|d36": {
+   "branch_check_s_prec": 103,
+   "branch_orders_t": [
+    "6",
+    "6",
+    "6"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 312,
+   "d_res": 1,
+   "delta_per_point": 36,
+   "gain_per_point": 19,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 74,
+   "mu": 9,
+   "place": "Q=0",
+   "pole_t": 6,
+   "pole_tau": 7
+  },
+  "Q=0|fin|x + (64140*z + 166209)|mu9|d36": {
+   "branch_check_s_prec": 103,
+   "branch_orders_t": [
+    "6",
+    "6",
+    "6"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 312,
+   "d_res": 1,
+   "delta_per_point": 36,
+   "gain_per_point": 19,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 74,
+   "mu": 9,
+   "place": "Q=0",
+   "pole_t": 6,
+   "pole_tau": 7
+  },
+  "Q=0|fin|x + (642589*z + 888568)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "3"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (684708*z + 744708)|mu12|d66": {
+   "branch_check_s_prec": 148,
+   "branch_orders_t": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "cp": 504,
+   "d_res": 1,
+   "delta_per_point": 66,
+   "gain_per_point": 30,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 134,
+   "mu": 12,
+   "place": "Q=0",
+   "pole_t": 8,
+   "pole_tau": 9
+  },
+  "Q=0|fin|x + (69231*z + 276924)|mu4|d1": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "2",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 4,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (707131*z + 377226)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "1",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (897356*z + 307942)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "3"
+   ],
+   "branch_orders_tau": [
+    "3"
+   ],
+   "branches": [
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (900652*z + 806914)|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "Q=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "Q=0|fin|x + (930772*z + 692310)|mu6|d2": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "2",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 6,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + (935863*z + 551049)|mu6|d6": {
+   "branch_check_s_prec": 46,
+   "branch_orders_t": [
+    "6"
+   ],
+   "branch_orders_tau": [
+    "6"
+   ],
+   "branches": [
+    [
+     6,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 6,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 14,
+   "mu": 6,
+   "place": "Q=0",
+   "pole_t": 1,
+   "pole_tau": 1
+  },
+  "Q=0|fin|x + (99351*z + 210808)|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "Q=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "Q=0|fin|x + 103377|mu10|d20": {
+   "branch_check_s_prec": 70,
+   "branch_orders_t": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "2",
+    "4",
+    "4"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cp": 220,
+   "d_res": 1,
+   "delta_per_point": 20,
+   "gain_per_point": 9,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 42,
+   "mu": 10,
+   "place": "Q=0",
+   "pole_t": 3,
+   "pole_tau": 3
+  },
+  "Q=0|fin|x + 2|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "0",
+    "0"
+   ],
+   "branch_orders_tau": [
+    "0",
+    "0"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 1,
+   "gain_per_point": 1,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 1
+  },
+  "Q=0|fin|x + 833336|mu4|d2": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 4,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + 833340|mu4|d2": {
+   "branch_check_s_prec": 44,
+   "branch_orders_t": [
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 1,
+   "delta_per_point": 2,
+   "gain_per_point": 0,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 6,
+   "mu": 4,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x + 900003|mu28|d180": {
+   "branch_check_s_prec": 488,
+   "branch_orders_t": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "4",
+    "2",
+    "4",
+    "2",
+    "2",
+    "2",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "3"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cp": 1252,
+   "d_res": 1,
+   "delta_per_point": 180,
+   "gain_per_point": 109,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 362,
+   "mu": 28,
+   "place": "Q=0",
+   "pole_t": 15,
+   "pole_tau": 16
+  },
+  "Q=0|fin|x^2 + (102009*z + 151214)*x + (144858*z + 273166)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "1",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 2,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 4,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x^2 + (897994*z + 763268)*x + (855145*z + 142311)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 2,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 4,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x^5 + (173674*z + 757012)*x^4 + (10046*z + 87902)*x^3 + (943727*z + 607852)*x^2 + (693461*z + 907797)*x + (49644*z + 125347)|mu3|d1": {
+   "branch_check_s_prec": 43,
+   "branch_orders_t": [
+    "1",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 5,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 10,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 3,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x^5 + (826329*z + 799053)*x^4 + (989957*z + 148178)*x^3 + (56276*z + 270196)*x^2 + (306542*z + 68548)*x + (950359*z + 423211)|mu2|d1": {
+   "branch_check_s_prec": 42,
+   "branch_orders_t": [
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cp": 200,
+   "d_res": 5,
+   "delta_per_point": 1,
+   "gain_per_point": 0,
+   "geom_points": 10,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 4,
+   "mu": 2,
+   "place": "Q=0",
+   "pole_t": 0,
+   "pole_tau": 0
+  },
+  "Q=0|fin|x|mu28|d404": {
+   "branch_check_s_prec": 964,
+   "branch_orders_t": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "2",
+    "2",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2"
+   ],
+   "branch_orders_tau": [
+    "1",
+    "1",
+    "2",
+    "1",
+    "1",
+    "2",
+    "1",
+    "1",
+    "3",
+    "3",
+    "2",
+    "1",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2",
+    "2",
+    "2"
+   ],
+   "branches": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cp": 2596,
+   "d_res": 1,
+   "delta_per_point": 404,
+   "gain_per_point": 316,
+   "geom_points": 2,
+   "h": [
+    25,
+    999997,
+    1
+   ],
+   "kind": "fin",
+   "kp": 810,
+   "mu": 28,
+   "place": "Q=0",
+   "pole_t": 31,
+   "pole_tau": 33
+  }
+ },
+ "delta_total": 4856,
+ "lemma": "PQ-base (t5_T3_pq_lemma.py)",
+ "script_sha256": "481d911a82067d768fcb3120baabe4edfb11648c55f5c016484587f6feba5614",
+ "task": "T5/Target3 base gain",
+ "units_proved": 3192
+}

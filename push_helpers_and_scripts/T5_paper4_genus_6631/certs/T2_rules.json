@@ -1,0 +1,319 @@
+{
+ "centres": {
+  "[206020, 493889, 120926, 167834, 599421, 1]|fin|fin|mu11|d110": {
+   "applied": true,
+   "base_gain_per_point": 75,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "1",
+     "1",
+     "1"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "cp": 1344,
+   "delta_per_point": 110,
+   "gain_per_point": 110,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R"
+   ],
+   "geom_points": 5,
+   "h": [
+    206020,
+    493889,
+    120926,
+    167834,
+    599421,
+    1
+   ],
+   "kind": "fin",
+   "kp": 222,
+   "mu": 11,
+   "rule": "C4"
+  },
+  "[22500, 1]|fin|[374465, 1]|mu6|d32": {
+   "applied": true,
+   "base_gain_per_point": 18,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "1"
+    ],
+    "Z=Y^3 g1/g0": [
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "3",
+     "3"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0"
+    ]
+   },
+   "cp": 544,
+   "delta_per_point": 32,
+   "gain_per_point": 32,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0"
+   ],
+   "geom_points": 1,
+   "h": [
+    22500,
+    1
+   ],
+   "kind": "fin",
+   "kp": 66,
+   "mu": 6,
+   "rule": "C3"
+  },
+  "[784023, 808995, 1]|fin|fin|mu11|d110": {
+   "applied": true,
+   "base_gain_per_point": 75,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "cp": 1344,
+   "delta_per_point": 110,
+   "gain_per_point": 110,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R"
+   ],
+   "geom_points": 2,
+   "h": [
+    784023,
+    808995,
+    1
+   ],
+   "kind": "fin",
+   "kp": 222,
+   "mu": 11,
+   "rule": "C4"
+  },
+  "[856608, 453969, 192220, 1]|fin|fin|mu6|d32": {
+   "applied": true,
+   "base_gain_per_point": 18,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "1"
+    ],
+    "Z=Y^3 g1/g0": [
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "3",
+     "3"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0"
+    ]
+   },
+   "cp": 544,
+   "delta_per_point": 32,
+   "gain_per_point": 32,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0"
+   ],
+   "geom_points": 3,
+   "h": [
+    856608,
+    453969,
+    192220,
+    1
+   ],
+   "kind": "fin",
+   "kp": 66,
+   "mu": 6,
+   "rule": "C3"
+  },
+  "[858355, 1]|fin|[240097, 1]|mu11|d110": {
+   "applied": true,
+   "base_gain_per_point": 75,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "1",
+     "1",
+     "1"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "cp": 1344,
+   "delta_per_point": 110,
+   "gain_per_point": 110,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R"
+   ],
+   "geom_points": 1,
+   "h": [
+    858355,
+    1
+   ],
+   "kind": "fin",
+   "kp": 222,
+   "mu": 11,
+   "rule": "C4"
+  },
+  "[896431, 1]|fin|[177524, 1]|mu6|d32": {
+   "applied": true,
+   "base_gain_per_point": 18,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "1"
+    ],
+    "Z=Y^3 g1/g0": [
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "3",
+     "3"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0"
+    ]
+   },
+   "cp": 544,
+   "delta_per_point": 32,
+   "gain_per_point": 32,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0"
+   ],
+   "geom_points": 1,
+   "h": [
+    896431,
+    1
+   ],
+   "kind": "fin",
+   "kp": 66,
+   "mu": 6,
+   "rule": "C3"
+  },
+  "[924459, 685914, 37535, 186650, 279891, 46454, 258699, 1]|fin|fin|mu6|d32": {
+   "applied": true,
+   "base_gain_per_point": 18,
+   "branch_orders": {
+    "(g0/g1)*vartheta_R": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "1"
+    ],
+    "Z=Y^3 g1/g0": [
+     "0",
+     "0"
+    ],
+    "g0/g1@R": [
+     "3",
+     "3"
+    ],
+    "g1^2/(g0 g2)@R": [
+     "0",
+     "0"
+    ]
+   },
+   "cp": 544,
+   "delta_per_point": 32,
+   "gain_per_point": 32,
+   "generators": [
+    "g1^2/(g0 g2)@R",
+    "g0/g1@R",
+    "(g0/g1)*vartheta_R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0"
+   ],
+   "geom_points": 7,
+   "h": [
+    924459,
+    685914,
+    37535,
+    186650,
+    279891,
+    46454,
+    258699,
+    1
+   ],
+   "kind": "fin",
+   "kp": 66,
+   "mu": 6,
+   "rule": "C3"
+  }
+ },
+ "new_units": 448,
+ "script_sha256": "5268664791a383bf57f2efe2aba8ea30a70660f1d237171533916de9147603bf"
+}

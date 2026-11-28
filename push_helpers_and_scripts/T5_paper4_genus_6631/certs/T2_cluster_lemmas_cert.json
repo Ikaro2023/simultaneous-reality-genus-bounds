@@ -1,0 +1,38 @@
+{
+ "identity_m3": {
+  "Theta_min_degree": 3,
+  "m": 3,
+  "max_exponent": 2,
+  "q_m": "-2*(10*x1**2 + 11*x1*x2 + 10*x2**2)"
+ },
+ "identity_m4": {
+  "Theta_min_degree": 5,
+  "m": 4,
+  "max_exponent": 2,
+  "q_m": "-2*(10*x1**2*x2**2 + 11*x1**2*x2*x3 + 10*x1**2*x3**2 + 11*x1*x2**2*x3 + 11*x1*x2*x3**2 + 10*x2**2*x3**2)"
+ },
+ "lemma_C3": {
+  "RA_resultant": 317520,
+  "equal_depth_condition": "2*(s - 2)*(s - 1)*(2*s - 1)*(5*s**2 + 2*s + 5)",
+  "quartic_at_sigma=-1": 72,
+  "tight_case_orders": "h(xi_i) = -+5/(6 B a (a-b)^3)(1+o(1)): orders -e'-3C, opposite signs",
+  "unequal_depth": "orders -4A vs -A-3D differ: excluded"
+ },
+ "lemma_C4": {
+  "b2_resultants": {
+   "3*s - 1": 187,
+   "3*s - 2": 346,
+   "s - 1": 63
+  },
+  "b4_admissible_nonempty": true,
+  "b4_groebner": {
+   "e1(a)": "1 in (q4^(1), Delta_23, T*dist - 1, e1(a))  over GF(p)",
+   "e2(a)": "1 in (q4^(1), Delta_23, T*dist - 1, e2(a))  over GF(p)"
+  },
+  "b4_lex_basis_last_degree": 22,
+  "q4(A,B,B)": "B^2 (-62 A^2 - 44 A B - 20 B^2)",
+  "q4(X,X,X)": "-126 X^4"
+ },
+ "prime": 1000003,
+ "script_sha256": "07868f356d695f4dfe85985af60417f39e6eb7b182bf592705b085e5261885d6"
+}

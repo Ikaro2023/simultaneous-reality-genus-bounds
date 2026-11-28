@@ -1,0 +1,2680 @@
+{
+  "all_dual_weierstrass_dvr_matched": true,
+  "all_nakayama_passed": true,
+  "by_rule": {
+    "Mix25R3": {
+      "centres": 2,
+      "new_over_push1": 10,
+      "open_after": 0,
+      "open_before": 10
+    },
+    "P1PQ12R1": {
+      "centres": 6,
+      "new_over_push1": 24,
+      "open_after": 0,
+      "open_before": 24
+    },
+    "P2reg2_close": {
+      "centres": 8,
+      "new_over_push1": 12,
+      "open_after": 0,
+      "open_before": 12
+    },
+    "PQ11P2": {
+      "centres": 6,
+      "new_over_push1": 18,
+      "open_after": 0,
+      "open_before": 18
+    },
+    "PQ12R2": {
+      "centres": 4,
+      "new_over_push1": 72,
+      "open_after": 0,
+      "open_before": 72
+    },
+    "PQ22R1": {
+      "centres": 2,
+      "new_over_push1": 22,
+      "open_after": 10,
+      "open_before": 32
+    }
+  },
+  "centres": [
+    {
+      "ambient_dim": 110,
+      "base_gain_per_point": 50,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "2",
+          "1"
+        ],
+        "Fd/Pr": [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "Fd/gR1": [
+          "0",
+          "0",
+          "2",
+          "1"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "Fd^4/g25_0": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "g25_0*th25": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g25_0/Fd^2": [
+          "2",
+          "2",
+          "0",
+          "0"
+        ],
+        "g25_0/Pr^2": [
+          "4",
+          "4",
+          "0",
+          "0"
+        ],
+        "g25_0/gR0^2": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "gR1*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^1 reg^3 | 25^1 R^3 reg^1",
+      "cp": 790,
+      "delta_per_point": 55,
+      "dual_rank_match": true,
+      "elapsed_sec": 5.58,
+      "gain_per_point_dvr": 55,
+      "gain_per_point_weierstrass": 55,
+      "generators": [
+        "g25_0/Fd^2",
+        "Fd^4/g25_0",
+        "g25_0*th25",
+        "Fd/Pr",
+        "g25_0/Pr^2",
+        "tb^2/Pr",
+        "Fd*thR",
+        "gR1*thR",
+        "Fd^2/gR0",
+        "Fd/gR1",
+        "g25_0/gR0^2"
+      ],
+      "geom_points": 1,
+      "h": [
+        5,
+        1
+      ],
+      "key": "[5, 1]|binf|binf|mu10|d55",
+      "kind": "binf",
+      "kp": 112,
+      "max_H": 34,
+      "mu": 10,
+      "n_branches": 4,
+      "n_hensel": 488,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 5,
+      "open_units_after": 0,
+      "plane_dim": 55,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 50,
+      "rule": "Mix25R3"
+    },
+    {
+      "L3_eps_c0": "600057",
+      "L3_eps_c1": "600009",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "374461",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "centre": [
+        166667,
+        1
+      ],
+      "config": "0^2 PQ^1(d2) R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.43,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        5,
+        1
+      ],
+      "key": "[5, 1]|fin|[166667, 1]|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 3,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "P"
+    },
+    {
+      "L3_eps_c0": "345256",
+      "L3_eps_c1": "786495",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "468057",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "1"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 PQ^1 PQ^1 R^1 | 25^2 PQ^1(d2) R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.39,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        7,
+        1
+      ],
+      "key": "[7, 1]|binf|binf|mu4|d9",
+      "kind": "binf",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "Q"
+    },
+    {
+      "L3_eps_c0": "116904",
+      "L3_eps_c1": "935737",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "372842",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "centre": [
+        833340,
+        1
+      ],
+      "config": "PQ^1(d2) R^1 inf^2",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.43,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        58834,
+        1
+      ],
+      "key": "[58834, 1]|fin|[833340, 1]|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 3,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 12,
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp0": [
+          "1"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        713108,
+        1
+      ],
+      "config": "0^2 R^1 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.26,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "Fd/gp0"
+      ],
+      "geom_points": 1,
+      "h": [
+        435375,
+        1
+      ],
+      "key": "[435375, 1]|fin|[713108, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 1,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1/2: subleading pinch C=4E/3, d=E => v(Fd)=7E/3 > 2E=v(gp0)",
+      "plane_dim": 6,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "L3_eps_c0": "959140",
+      "L3_eps_c1": "438718",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "370758",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "centre": [
+        166663,
+        1
+      ],
+      "config": "PQ^1(d2) R^1 inf^2",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.44,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        439019,
+        1
+      ],
+      "key": "[439019, 1]|fin|[166663, 1]|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 3,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 12,
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ],
+        "greg0/gp1": [
+          "1"
+        ],
+        "greg1/gp1": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.19,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "greg0/gp1",
+        "greg1/gp1"
+      ],
+      "geom_points": 1,
+      "h": [
+        452414,
+        1
+      ],
+      "key": "[452414, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 1,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1: v(greg0) >= 4E/3 > E = v(gp1)",
+      "plane_dim": 6,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "ambient_dim": 12,
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ],
+        "greg0/gp1": [
+          "1"
+        ],
+        "greg1/gp1": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.18,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "greg0/gp1",
+        "greg1/gp1"
+      ],
+      "geom_points": 1,
+      "h": [
+        496351,
+        1
+      ],
+      "key": "[496351, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 1,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1: v(greg0) >= 4E/3 > E = v(gp1)",
+      "plane_dim": 6,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "ambient_dim": 12,
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp0": [
+          "1"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        870235,
+        1
+      ],
+      "config": "R^1 inf^2 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.25,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "Fd/gp0"
+      ],
+      "geom_points": 1,
+      "h": [
+        700991,
+        1
+      ],
+      "key": "[700991, 1]|fin|[870235, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 1,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1/2: subleading pinch C=4E/3, d=E => v(Fd)=7E/3 > 2E=v(gp0)",
+      "plane_dim": 6,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "ambient_dim": 122,
+      "base_gain_per_point": 45,
+      "branch_orders": {
+        "Dc/V": [
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2"
+        ],
+        "Ft^2/V": [
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0"
+        ],
+        "Pr": [
+          "2",
+          "4",
+          "0",
+          "0",
+          "0",
+          "4"
+        ],
+        "a0*tp*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a0^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a0^2*tp^2/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a0^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a1*a0*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1*tp*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1^2*tp^2/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a1^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "b0/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "b1/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tp^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "tp^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ]
+      },
+      "centre": [
+        62500,
+        1
+      ],
+      "config": "PQ^2 PQ^2 R^1 | PQ^2(d2) R^1",
+      "cp": 854,
+      "delta_per_point": 61,
+      "dual_rank_match": true,
+      "elapsed_sec": 40.46,
+      "gain_per_point_dvr": 56,
+      "gain_per_point_weierstrass": 56,
+      "generators": [
+        "Dc/V",
+        "b1/V",
+        "b0/V",
+        "Pr",
+        "Ft^2/V",
+        "a1^4/V",
+        "a0^4/V",
+        "tp^4/V",
+        "a1^2*Ft/V",
+        "a0^2*Ft/V",
+        "tp^2*Ft/V",
+        "a1*a0*Ft/V",
+        "a1*tp*Ft/V",
+        "a0*tp*Ft/V",
+        "a1^2*tp^2/V",
+        "a0^2*tp^2/V"
+      ],
+      "geom_points": 1,
+      "h": [
+        818182,
+        1
+      ],
+      "key": "[818182, 1]|fin|[62500, 1]|mu11|d61",
+      "kind": "fin",
+      "kp": 124,
+      "max_H": 12,
+      "mu": 11,
+      "n_branches": 6,
+      "n_hensel": 536,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 11,
+      "open_units_after": 5,
+      "plane_dim": 61,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 45,
+      "rule": "PQ22R1",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 122,
+      "base_gain_per_point": 45,
+      "branch_orders": {
+        "Dc/V": [
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2"
+        ],
+        "Ft^2/V": [
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0"
+        ],
+        "Pr": [
+          "2",
+          "4",
+          "0",
+          "0",
+          "0",
+          "4"
+        ],
+        "a0*tp*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a0^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a0^2*tp^2/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a0^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a1*a0*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1*tp*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "a1^2*tp^2/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "a1^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ],
+        "b0/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "b1/V": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tp^2*Ft/V": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "tp^4/V": [
+          "3",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2"
+        ]
+      },
+      "centre": [
+        900003,
+        1
+      ],
+      "config": "PQ^2 PQ^2 R^1 | PQ^2(d2) R^1",
+      "cp": 854,
+      "delta_per_point": 61,
+      "dual_rank_match": true,
+      "elapsed_sec": 40.46,
+      "gain_per_point_dvr": 56,
+      "gain_per_point_weierstrass": 56,
+      "generators": [
+        "Dc/V",
+        "b1/V",
+        "b0/V",
+        "Pr",
+        "Ft^2/V",
+        "a1^4/V",
+        "a0^4/V",
+        "tp^4/V",
+        "a1^2*Ft/V",
+        "a0^2*Ft/V",
+        "tp^2*Ft/V",
+        "a1*a0*Ft/V",
+        "a1*tp*Ft/V",
+        "a0*tp*Ft/V",
+        "a1^2*tp^2/V",
+        "a0^2*tp^2/V"
+      ],
+      "geom_points": 1,
+      "h": [
+        857149,
+        1
+      ],
+      "key": "[857149, 1]|fin|[900003, 1]|mu11|d61",
+      "kind": "fin",
+      "kp": 124,
+      "max_H": 12,
+      "mu": 11,
+      "n_branches": 6,
+      "n_hensel": 536,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 11,
+      "open_units_after": 5,
+      "plane_dim": 61,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 45,
+      "rule": "PQ22R1",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 12,
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp0": [
+          "1"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": [
+        76883,
+        1
+      ],
+      "config": "R^1 inf^2 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.25,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "Fd/gp0"
+      ],
+      "geom_points": 1,
+      "h": [
+        922843,
+        1
+      ],
+      "key": "[922843, 1]|fin|[76883, 1]|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 1,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1/2: subleading pinch C=4E/3, d=E => v(Fd)=7E/3 > 2E=v(gp0)",
+      "plane_dim": 6,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "L3_eps_c0": "563848",
+      "L3_eps_c1": "5351",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "456357",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "0",
+          "1"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 PQ^1 PQ^1 R^1 | 25^2 PQ^1(d2) R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.4,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        999992,
+        1
+      ],
+      "key": "[999992, 1]|binf|binf|mu4|d9",
+      "kind": "binf",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 2,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 110,
+      "base_gain_per_point": 50,
+      "branch_orders": {
+        "Fd*thR": [
+          "0",
+          "0",
+          "2",
+          "1"
+        ],
+        "Fd/Pr": [
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "Fd/gR1": [
+          "0",
+          "0",
+          "2",
+          "1"
+        ],
+        "Fd^2/gR0": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "Fd^4/g25_0": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "g25_0*th25": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "g25_0/Fd^2": [
+          "2",
+          "2",
+          "0",
+          "0"
+        ],
+        "g25_0/Pr^2": [
+          "4",
+          "4",
+          "0",
+          "0"
+        ],
+        "g25_0/gR0^2": [
+          "0",
+          "0",
+          "4",
+          "2"
+        ],
+        "gR1*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 R^1 reg^3 | 25^1 R^3 reg^1",
+      "cp": 790,
+      "delta_per_point": 55,
+      "dual_rank_match": true,
+      "elapsed_sec": 5.52,
+      "gain_per_point_dvr": 55,
+      "gain_per_point_weierstrass": 55,
+      "generators": [
+        "g25_0/Fd^2",
+        "Fd^4/g25_0",
+        "g25_0*th25",
+        "Fd/Pr",
+        "g25_0/Pr^2",
+        "tb^2/Pr",
+        "Fd*thR",
+        "gR1*thR",
+        "Fd^2/gR0",
+        "Fd/gR1",
+        "g25_0/gR0^2"
+      ],
+      "geom_points": 1,
+      "h": [
+        999998,
+        1
+      ],
+      "key": "[999998, 1]|binf|binf|mu10|d55",
+      "kind": "binf",
+      "kp": 112,
+      "max_H": 34,
+      "mu": 10,
+      "n_branches": 4,
+      "n_hensel": 488,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 5,
+      "open_units_after": 0,
+      "plane_dim": 55,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 50,
+      "rule": "Mix25R3"
+    },
+    {
+      "L3_eps_c0": "249991",
+      "L3_eps_c1": "570000",
+      "L3_eps_diff_nonzero": true,
+      "L3_psi_norm": "596545",
+      "L3_stationarity_at_R": true,
+      "ambient_dim": 18,
+      "base_gain_per_point": 6,
+      "branch_orders": {
+        "Fd*thp": [
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^2/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/Fd^2": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0"
+        ],
+        "gp1/Fd": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "centre": [
+        833336,
+        1
+      ],
+      "config": "0^2 PQ^1(d2) R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 0.44,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "V/Fd^2",
+        "Fd^2/V",
+        "gp0/Fd^2",
+        "gp1/Fd",
+        "Fd*thp"
+      ],
+      "geom_points": 1,
+      "h": [
+        1000002,
+        1
+      ],
+      "key": "[1000002, 1]|fin|[833336, 1]|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 7,
+      "mu": 4,
+      "n_branches": 3,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "plane_dim": 9,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 6,
+      "rule": "PQ11P2",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 PQ^1 PQ^2 R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 3.04,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        25,
+        76933,
+        1
+      ],
+      "key": "[25, 76933, 1]|binf|binf|mu4|d9",
+      "kind": "binf",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^1 PQ^1 PQ^2 R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 3.04,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        25,
+        923070,
+        1
+      ],
+      "key": "[25, 923070, 1]|binf|binf|mu4|d9",
+      "kind": "binf",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 120,
+      "base_gain_per_point": 21,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd*thrb": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*thrb": [
+          "3",
+          "6",
+          "3",
+          "3"
+        ],
+        "V*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2*thrb": [
+          "2",
+          "4",
+          "1",
+          "1"
+        ],
+        "gR0^3*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "gR0^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1*thrb": [
+          "3",
+          "3",
+          "0",
+          "0"
+        ],
+        "grb1/gR0": [
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "grb1^2/V": [
+          "3",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^2",
+      "cp": 528,
+      "delta_per_point": 30,
+      "dual_rank_match": true,
+      "elapsed_sec": 16.9,
+      "gain_per_point_dvr": 30,
+      "gain_per_point_weierstrass": 30,
+      "generators": [
+        "V/gR0^3",
+        "gR0^3/V",
+        "gR0*thR",
+        "Dc/V",
+        "V/Dc",
+        "grb0/V",
+        "grb1^2/V",
+        "grb1/gR0",
+        "V*thrb",
+        "gR0^2*thrb",
+        "grb1*thrb",
+        "Fd*thrb",
+        "V*thrb^2",
+        "gR0^3*thrb^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        313639,
+        44727,
+        1
+      ],
+      "key": "[313639, 44727, 1]|fin|fin|mu7|d30",
+      "kind": "fin",
+      "kp": 62,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 4,
+      "n_hensel": 288,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 18,
+      "open_units_after": 0,
+      "plane_dim": 60,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 21,
+      "rule": "PQ12R2",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 PQ^1 PQ^2 R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 6.82,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        358494,
+        433963,
+        1
+      ],
+      "key": "[358494, 433963, 1]|fin|fin|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 120,
+      "base_gain_per_point": 21,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd*thrb": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*thrb": [
+          "3",
+          "6",
+          "3",
+          "3"
+        ],
+        "V*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2*thrb": [
+          "2",
+          "4",
+          "1",
+          "1"
+        ],
+        "gR0^3*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "gR0^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1*thrb": [
+          "3",
+          "3",
+          "0",
+          "0"
+        ],
+        "grb1/gR0": [
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "grb1^2/V": [
+          "3",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^2",
+      "cp": 528,
+      "delta_per_point": 30,
+      "dual_rank_match": true,
+      "elapsed_sec": 17.21,
+      "gain_per_point_dvr": 30,
+      "gain_per_point_weierstrass": 30,
+      "generators": [
+        "V/gR0^3",
+        "gR0^3/V",
+        "gR0*thR",
+        "Dc/V",
+        "V/Dc",
+        "grb0/V",
+        "grb1^2/V",
+        "grb1/gR0",
+        "V*thrb",
+        "gR0^2*thrb",
+        "grb1*thrb",
+        "Fd*thrb",
+        "V*thrb^2",
+        "gR0^3*thrb^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        487295,
+        483051,
+        1
+      ],
+      "key": "[487295, 483051, 1]|fin|fin|mu7|d30",
+      "kind": "fin",
+      "kp": 62,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 4,
+      "n_hensel": 288,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 18,
+      "open_units_after": 0,
+      "plane_dim": 60,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 21,
+      "rule": "PQ12R2",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 24,
+      "base_gain_per_point": 4,
+      "branch_orders": {
+        "Fd*thp": [
+          "2"
+        ],
+        "Fd/gp1": [
+          "2"
+        ],
+        "Fd^3/gp0^2": [
+          "3"
+        ],
+        "Fd^6/gp0^5": [
+          "0"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ],
+        "greg0/gp1": [
+          "1"
+        ],
+        "greg1/gp1": [
+          "0"
+        ]
+      },
+      "centre": "binf",
+      "config": "25^2 R^1 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 1.8,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "greg0/gp1",
+        "greg1/gp1"
+      ],
+      "geom_points": 2,
+      "h": [
+        595306,
+        304760,
+        1
+      ],
+      "key": "[595306, 304760, 1]|binf|binf|mu3|d6",
+      "kind": "binf",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 2,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1: v(greg0) >= 4E/3 > E = v(gp1)",
+      "plane_dim": 12,
+      "pole_mode": "25",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^1 inf^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 6.81,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        685395,
+        263889,
+        1
+      ],
+      "key": "[685395, 263889, 1]|fin|fin|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "P"
+    },
+    {
+      "ambient_dim": 120,
+      "base_gain_per_point": 21,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd*thrb": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*thrb": [
+          "3",
+          "6",
+          "3",
+          "3"
+        ],
+        "V*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2*thrb": [
+          "2",
+          "4",
+          "1",
+          "1"
+        ],
+        "gR0^3*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "gR0^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1*thrb": [
+          "3",
+          "3",
+          "0",
+          "0"
+        ],
+        "grb1/gR0": [
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "grb1^2/V": [
+          "3",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^2",
+      "cp": 528,
+      "delta_per_point": 30,
+      "dual_rank_match": true,
+      "elapsed_sec": 17.05,
+      "gain_per_point_dvr": 30,
+      "gain_per_point_weierstrass": 30,
+      "generators": [
+        "V/gR0^3",
+        "gR0^3/V",
+        "gR0*thR",
+        "Dc/V",
+        "V/Dc",
+        "grb0/V",
+        "grb1^2/V",
+        "grb1/gR0",
+        "V*thrb",
+        "gR0^2*thrb",
+        "grb1*thrb",
+        "Fd*thrb",
+        "V*thrb^2",
+        "gR0^3*thrb^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        697038,
+        814157,
+        1
+      ],
+      "key": "[697038, 814157, 1]|fin|fin|mu7|d30",
+      "kind": "fin",
+      "kp": 62,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 4,
+      "n_hensel": 288,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 18,
+      "open_units_after": 0,
+      "plane_dim": 60,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 21,
+      "rule": "PQ12R2",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^1 inf^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 6.99,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        768437,
+        696602,
+        1
+      ],
+      "key": "[768437, 696602, 1]|fin|fin|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 120,
+      "base_gain_per_point": 21,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd*thrb": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*thrb": [
+          "3",
+          "6",
+          "3",
+          "3"
+        ],
+        "V*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gR0^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0*thR": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gR0^2*thrb": [
+          "2",
+          "4",
+          "1",
+          "1"
+        ],
+        "gR0^3*thrb^2": [
+          "3",
+          "6",
+          "0",
+          "0"
+        ],
+        "gR0^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1*thrb": [
+          "3",
+          "3",
+          "0",
+          "0"
+        ],
+        "grb1/gR0": [
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "grb1^2/V": [
+          "3",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^2 R^2",
+      "cp": 528,
+      "delta_per_point": 30,
+      "dual_rank_match": true,
+      "elapsed_sec": 17.22,
+      "gain_per_point_dvr": 30,
+      "gain_per_point_weierstrass": 30,
+      "generators": [
+        "V/gR0^3",
+        "gR0^3/V",
+        "gR0*thR",
+        "Dc/V",
+        "V/Dc",
+        "grb0/V",
+        "grb1^2/V",
+        "grb1/gR0",
+        "V*thrb",
+        "gR0^2*thrb",
+        "grb1*thrb",
+        "Fd*thrb",
+        "V*thrb^2",
+        "gR0^3*thrb^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        802177,
+        579047,
+        1
+      ],
+      "key": "[802177, 579047, 1]|fin|fin|mu7|d30",
+      "kind": "fin",
+      "kp": 62,
+      "max_H": 18,
+      "mu": 7,
+      "n_branches": 4,
+      "n_hensel": 288,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 18,
+      "open_units_after": 0,
+      "plane_dim": 60,
+      "pole_mode": null,
+      "prev_push1_gain_per_point": 21,
+      "rule": "PQ12R2",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 7,
+      "branch_orders": {
+        "Dc/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Dc": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/gp0": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0*thp": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gp0/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^1 PQ^1 PQ^2 R^1",
+      "cp": 320,
+      "delta_per_point": 9,
+      "dual_rank_match": true,
+      "elapsed_sec": 6.94,
+      "gain_per_point_dvr": 9,
+      "gain_per_point_weierstrass": 9,
+      "generators": [
+        "V/gp0",
+        "gp0/V",
+        "gp0*thp",
+        "Dc/V",
+        "V/Dc"
+      ],
+      "geom_points": 2,
+      "h": [
+        827593,
+        379315,
+        1
+      ],
+      "key": "[827593, 379315, 1]|fin|fin|mu4|d9",
+      "kind": "fin",
+      "kp": 20,
+      "max_H": 5,
+      "mu": 4,
+      "n_branches": 4,
+      "n_hensel": 120,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 4,
+      "open_units_after": 0,
+      "plane_dim": 18,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 7,
+      "rule": "P1PQ12R1",
+      "vanishing_factor": "Q"
+    },
+    {
+      "ambient_dim": 24,
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp0": [
+          "1"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "R^1 inf^2 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 5.68,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "Fd/gp0"
+      ],
+      "geom_points": 2,
+      "h": [
+        951589,
+        166120,
+        1
+      ],
+      "key": "[951589, 166120, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 2,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1/2: subleading pinch C=4E/3, d=E => v(Fd)=7E/3 > 2E=v(gp0)",
+      "plane_dim": 12,
+      "pole_mode": "inf",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    },
+    {
+      "ambient_dim": 36,
+      "base_gain_per_point": 2,
+      "branch_orders": {
+        "Fd*thp": [
+          "4"
+        ],
+        "Fd/gp0": [
+          "1"
+        ],
+        "Fd/gp1": [
+          "4"
+        ],
+        "Fd^3/gp0^2": [
+          "9"
+        ],
+        "Fd^6/gp0^5": [
+          "12"
+        ],
+        "gp0/gp1^2": [
+          "0"
+        ],
+        "gp1*thp": [
+          "0"
+        ],
+        "gp1^2/gp0": [
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "0^2 R^1 reg^2",
+      "cp": 320,
+      "delta_per_point": 6,
+      "dual_rank_match": true,
+      "elapsed_sec": 6.71,
+      "gain_per_point_dvr": 6,
+      "gain_per_point_weierstrass": 6,
+      "generators": [
+        "gp1^2/gp0",
+        "gp0/gp1^2",
+        "gp1*thp",
+        "Fd*thp",
+        "Fd/gp1",
+        "Fd^3/gp0^2",
+        "Fd^6/gp0^5",
+        "Fd/gp0"
+      ],
+      "geom_points": 3,
+      "h": [
+        167575,
+        772450,
+        311106,
+        1
+      ],
+      "key": "[167575, 772450, 311106, 1]|fin|fin|mu3|d6",
+      "kind": "fin",
+      "kp": 14,
+      "max_H": 14,
+      "mu": 3,
+      "n_branches": 1,
+      "n_hensel": 96,
+      "nakayama_layer_passed": true,
+      "new_units_over_push1": 3,
+      "open_units_after": 0,
+      "p2reg2_closure_mechanism": "gamma=-1/2: subleading pinch C=4E/3, d=E => v(Fd)=7E/3 > 2E=v(gp0)",
+      "plane_dim": 18,
+      "pole_mode": "0",
+      "prev_push1_gain_per_point": 5,
+      "rule": "P2reg2_close"
+    }
+  ],
+  "centres_total": 28,
+  "elapsed_sec": 412.74,
+  "f22_negative_selftest_passed": true,
+  "new_units_over_push1": 158,
+  "open_after_push2": 10,
+  "open_before_push2": 168,
+  "prime": 1000003,
+  "script_sha256": "0576a92c82522991db4d37436b3fec78658f27174d9601442e693647328bd73d",
+  "task": "Paper 4 Exact Genus Push-2 \u2014 remaining 28 other_122 centres (20 new + 8 P2reg2 incremental)"
+}

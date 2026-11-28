@@ -1,0 +1,192 @@
+{
+  "after_push2": {
+    "genus_bounds": "6631 <= g(C) <= 6677",
+    "genus_lower": 6631,
+    "genus_upper": 6677,
+    "open_breakdown": {
+      "PQ0_remaining": 36,
+      "other122_remaining": 10
+    },
+    "open_total": 46,
+    "proved_fraction": 0.999848,
+    "proved_total": 302863,
+    "total_delta": 302909
+  },
+  "new_disjoint_over_push1": {
+    "PQ0_by_rule": {
+      "PQ-1": {
+        "centres": 2,
+        "new_over_push1": 112,
+        "open_after": 0,
+        "open_before": 112
+      },
+      "PQ-10": {
+        "centres": 4,
+        "new_over_push1": 8,
+        "open_after": 0,
+        "open_before": 8
+      },
+      "PQ-11": {
+        "centres": 2,
+        "new_over_push1": 144,
+        "open_after": 12,
+        "open_before": 156
+      },
+      "PQ-2": {
+        "centres": 4,
+        "new_over_push1": 96,
+        "open_after": 0,
+        "open_before": 96
+      },
+      "PQ-3": {
+        "centres": 2,
+        "new_over_push1": 60,
+        "open_after": 0,
+        "open_before": 60
+      },
+      "PQ-4": {
+        "centres": 6,
+        "new_over_push1": 48,
+        "open_after": 0,
+        "open_before": 48
+      },
+      "PQ-5": {
+        "centres": 4,
+        "new_over_push1": 16,
+        "open_after": 0,
+        "open_before": 16
+      },
+      "PQ-6": {
+        "centres": 6,
+        "new_over_push1": 32,
+        "open_after": 0,
+        "open_before": 32
+      },
+      "PQ-7": {
+        "centres": 6,
+        "new_over_push1": 32,
+        "open_after": 0,
+        "open_before": 32
+      },
+      "PQ-8": {
+        "centres": 4,
+        "new_over_push1": 8,
+        "open_after": 0,
+        "open_before": 8
+      },
+      "PQ-9": {
+        "centres": 4,
+        "new_over_push1": 8,
+        "open_after": 0,
+        "open_before": 8
+      },
+      "PQ-b0": {
+        "centres": 2,
+        "new_over_push1": 16,
+        "open_after": 20,
+        "open_before": 36
+      },
+      "PQ-inf": {
+        "centres": 2,
+        "new_over_push1": 8,
+        "open_after": 4,
+        "open_before": 12
+      },
+      "PQ1_already_closed": {
+        "centres": 8,
+        "new_over_push1": 0,
+        "open_after": 0,
+        "open_before": 0
+      },
+      "R0_closed": {
+        "centres": 2,
+        "new_over_push1": 0,
+        "open_after": 0,
+        "open_before": 0
+      }
+    },
+    "PQ0_push2_total": 588,
+    "other122_by_rule": {
+      "Mix25R3": {
+        "centres": 2,
+        "new_over_push1": 10,
+        "open_after": 0,
+        "open_before": 10
+      },
+      "P1PQ12R1": {
+        "centres": 6,
+        "new_over_push1": 24,
+        "open_after": 0,
+        "open_before": 24
+      },
+      "P2reg2_close": {
+        "centres": 8,
+        "new_over_push1": 12,
+        "open_after": 0,
+        "open_before": 12
+      },
+      "PQ11P2": {
+        "centres": 6,
+        "new_over_push1": 18,
+        "open_after": 0,
+        "open_before": 18
+      },
+      "PQ12R2": {
+        "centres": 4,
+        "new_over_push1": 72,
+        "open_after": 0,
+        "open_before": 72
+      },
+      "PQ22R1": {
+        "centres": 2,
+        "new_over_push1": 22,
+        "open_after": 10,
+        "open_before": 32
+      }
+    },
+    "other122_push2_total": 158,
+    "total_new_over_push1": 746
+  },
+  "prime": 1000003,
+  "sha256": {
+    "scripts": {
+      "build_p4_push2_master.py": "c38c8f70697cab372bb9bb093bbc71b1ad33b279d4c2be374fc0dbba7d5e3dc6",
+      "p4_push2_common.py": "e0d4531c3d73c830120e8b69981b06a8b09ed824a0384dc01653ba202757053e",
+      "p4_push2_other122_cert.py": "0576a92c82522991db4d37436b3fec78658f27174d9601442e693647328bd73d",
+      "p4_push2_pq_cert.py": "2fab96f5969d8d8927fdc32b92c315621d2a51acf5e0977645224935b715385c",
+      "p4_push2_symbolic_certs.py": "1595cc7f583eb6e644c3c74a3153ee648184dd9c7792ed29ae12b6f4c0dfe77b",
+      "verify_p4_push2.py": "74fc36688dc18e11cef3a5001be591391e74b8b715525221f7a4e760026be121"
+    },
+    "subcertificates": {
+      "certs/push2_other122_cert.json": "2322ef4fb26d335a28c91e9f7254406f7091c9df4af3df073321efbe26f5da77",
+      "certs/push2_pq_dvr_cert.json": "1cc018e2d89231474a2e6f1a304160901b01a9e22fa69e8b5f8ac04269a67a84",
+      "certs/push2_symbolic_certs.json": "f72cdaf649c06c54a23856f76be9e359b5fbc60284df865103aa121373dbb157"
+    }
+  },
+  "task": "Paper 4 Exact Genus Push-2 (13 new PQ=0 lemmas + 6 remaining other_122 lemmas)",
+  "upstream_baselines": {
+    "Push1": {
+      "genus_bounds": "6631 <= g(C) <= 7423",
+      "open": 792,
+      "proved": 302117,
+      "push1_master_sha256": "efe18859b6c14c916fa360f7f2d8bc93250661b3520b2a19ab832f9260dd0864"
+    },
+    "T5": {
+      "genus_bounds": "6631 <= g(C) <= 9037",
+      "open": 2406,
+      "proved": 300503,
+      "t5_master_sha256": "507d0e5d301fed7ee6185a3f5aab26731ec621f932ef6d33ef18a5b0d6349ac0"
+    }
+  },
+  "verification_coverage": {
+    "all_nakayama_layers_passed": true,
+    "f22_negative_selftest_passed": true,
+    "other122_centres_certified": 28,
+    "other122_dual_weierstrass_dvr_matched": 28,
+    "other122_new_untouched": 20,
+    "other122_p2reg2_incremental": 8,
+    "pq0_centres_certified": 58,
+    "pq0_weierstrass_crosschecks": 20,
+    "symbolic_closed_points_certified": 23
+  }
+}

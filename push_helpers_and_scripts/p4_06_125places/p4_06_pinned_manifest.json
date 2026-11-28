@@ -1,0 +1,55 @@
+{
+  "artifact_sha256": {
+    "base_sweep.json": "357b45d6f6b91e4cd1761109e38aa84680b85c418a4567ea481eed1886824ed1",
+    "rinf_r0_cert.json": "66914a6c41fdace274bcbbc5e60f38f0cfc45a528a2b166eca62252240781424",
+    "stage2.json": "4b8b2fa270e541364b2829f7b2e882baafef1b3d1cb71e30844a3f2801ac68de"
+  },
+  "description": "Independent semantic verification manifest for Paper 4 P4-06 (125 remaining special base places). Pins all stable semantic outputs, proved delta totals (296,631 / 302,909), genus enclosure (6,631 <= g(C) <= 12,909), frozen input digests, and stage JSON digests, explicitly excluding script_sha256 so hardening patches to Python scripts never invalidate semantic verification.",
+  "excluded_volatile_keys": [
+    "script_sha256"
+  ],
+  "inputs_sha256": {
+    "Ds_red.npy": "fe409d79f2322890a2edb621bc401b02f1e5a3f0fddabe9e65b5e9e26e3df895",
+    "Dt_red.npy": "fe409d79f2322890a2edb621bc401b02f1e5a3f0fddabe9e65b5e9e26e3df895",
+    "Ns_red.npy": "34da81675cb5766ea4a094e1acb4f5d36d24c689038e5766f26986faaa9d50b7",
+    "Nt_red.npy": "7bb0e51bd22fa992b0c1617275e675f208ac7eff4083110bfdfb7da2a2497fc5",
+    "cm_curve_E_mod_1000003.json.gz": "57ca947c1bc34d1b9af49116587a519fd7df2b7038fa516afc5a17062a6c2779",
+    "places.json": "1efe0a133c66ff912915a3dfe97667d1ea140abc29f8a963632d483e58ee7435",
+    "special_places.json": "cd79cd82add3c2020139dcceb50df89b3395695f99494970ccfbe82b8ee7ea62"
+  },
+  "lemmas_sha256": "4d7478f3ecffdb3f96e4dc813fe37971bbbe6d6183efe22866c114e84f6539b7",
+  "open_centres_count": 78,
+  "open_centres_sha256": "49273cbd70382a8a8d1a39360beb84722d2d3582d6ab088d86e2c09eef764f24",
+  "places_count": 122,
+  "places_sha256": "16a76ffa99e00d85d283db30c7a5605ff78193deecd06d451a3f2044b07e7080",
+  "prime": 1000003,
+  "schema": "p4_06_semantic_manifest_v1",
+  "semantic_payload_sha256": "283236e1124613b41af7e94eb0b393d1bc96e3ec2bf3eed165d70ab46b037f2e",
+  "summary": {
+    "genus_lower_bound": 6631,
+    "genus_upper_bound_new": 12909,
+    "genus_upper_bound_old": 16570,
+    "newly_proved_units": 3661,
+    "previously_proved_units": 292970,
+    "remaining_open_units": 6278,
+    "total_proved_units": 296631,
+    "total_special_fiber_delta": 302909
+  },
+  "task": "P4-06",
+  "totals": {
+    "PQ_delta": 4856,
+    "PQ_proved": 0,
+    "Rinf_base_gain": 26,
+    "Rinf_delta": 69,
+    "Rinf_proved": 69,
+    "genus_upper_bound_new": 12909,
+    "genus_upper_bound_old": 16570,
+    "newly_proved_units": 3661,
+    "other122_delta": 5014,
+    "other122_open_D14_delta": 4,
+    "other122_proved_base": 3176,
+    "other122_proved_final": 3592,
+    "previously_open_units": 9939,
+    "remaining_open_units": 6278
+  }
+}

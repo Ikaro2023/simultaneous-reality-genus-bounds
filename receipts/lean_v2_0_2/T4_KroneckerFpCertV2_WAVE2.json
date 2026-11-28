@@ -1,0 +1,184 @@
+{
+  "slug": "T4_KroneckerFpCertV2",
+  "track": "T4",
+  "toolchain": "4.33.1",
+  "module": "KroneckerFpCertV2",
+  "source_path": "../KroneckerFpCertV2.lean",
+  "source_sha256": "0e960c41eb40b7aed683980597bff19d7338dc35151f92832e0b45347745a42d",
+  "exported_targets": [
+    "KroneckerFpCertV2.natPoly_eq_of_eval_eq",
+    "KroneckerFpCertV2.kronecker_mul_nat_sound",
+    "KroneckerFpCertV2.kronecker_mul_zmod_sound",
+    "KroneckerFpCertV2.toPoly_derivList",
+    "KroneckerFpCertV2.eval_toPoly_eq_evalListMod",
+    "KroneckerFpCertV2.coeff_decodeNatPoly_lt_of_land",
+    "KroneckerFpCertV2.KroneckerCfg.checkMulMod_sound",
+    "KroneckerFpCertV2.KroneckerCfg.checkFactorChain_sound",
+    "KroneckerFpCertV2.KroneckerCfg.checkBezoutSubX_sound",
+    "KroneckerFpCertV2.KroneckerCfg.checkBezoutOne_sound",
+    "KroneckerFpCertV2.KroneckerCfg.checkExactPow_sound",
+    "KroneckerFpCertV2.rabin_irreducible_general",
+    "KroneckerFpCertV2.rabin_irreducible_prime_pow",
+    "KroneckerFpCertV2.irreducible_of_generalRabinCert",
+    "KroneckerFpCertV2.irreducible_of_rabinCert",
+    "KroneckerFpCertV2.example_deg6_irreducible",
+    "KroneckerFpCertV2.example_deg12_irreducible"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "utc_start": "2026-11-27T21:09:03.143073+00:00",
+  "static_audit": {
+    "source_lines": 2822,
+    "source_bytes": 181209,
+    "source_sha256": "0e960c41eb40b7aed683980597bff19d7338dc35151f92832e0b45347745a42d",
+    "forbidden_hits": {},
+    "clean": true
+  },
+  "lean": {
+    "exit": 0,
+    "sec": 22.858,
+    "warning_or_error_lines": [],
+    "axiom_audit": {
+      "axioms_by_decl": {
+        "KroneckerFpCertV2.natPoly_eq_of_eval_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.kronecker_mul_nat_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.kronecker_mul_zmod_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.toPoly_derivList": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.eval_toPoly_eq_evalListMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.coeff_decodeNatPoly_lt_of_land": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.KroneckerCfg.checkMulMod_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.KroneckerCfg.checkFactorChain_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.KroneckerCfg.checkBezoutSubX_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.KroneckerCfg.checkBezoutOne_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.KroneckerCfg.checkExactPow_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.rabin_irreducible_general": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.rabin_irreducible_prime_pow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.irreducible_of_generalRabinCert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.irreducible_of_rabinCert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.example_deg6_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KroneckerFpCertV2.example_deg12_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "parsed_count": 17,
+      "expected_count": 17,
+      "missing_targets": [],
+      "extra_targets": [],
+      "wrapped_decls": [],
+      "duplicate_decls": [],
+      "all_targets_accounted": true,
+      "unpermitted_axioms": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "clean": true
+    },
+    "olean_sha256": "5c3914331125b36516d7998d8b15d1c4d2338eaeabd4cdd3386e31cc00a88cb4",
+    "olean_bytes": 7350016,
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 21.856,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 7.479,
+    "bytes": 108425837,
+    "sha256": "e95f93295b0f08daa8658fa999d3b01ee1851b1f04b96316b4167fd6ff016bbb",
+    "stderr": ""
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 2.806,
+    "stdout": "con-leche: accepted 20098 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 4.541,
+    "stdout": "con-ron: accepted 20098 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 6.777,
+    "stdout": "Checked 21282 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "all_five_passed": true,
+  "utc_end": "2026-11-27T21:10:09.718998+00:00"
+}

@@ -1,0 +1,259 @@
+{
+  "centres": [
+    {
+      "base_gain_per_point": 37,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^3/V^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^3/V^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*tb/Fd^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*tb/Pr^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "V/Pr": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "V^2/Fd^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V^2/Pr^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^3 R^1",
+      "delta_per_point": 56,
+      "gain_per_point": 56,
+      "generators": [
+        "V^2/Fd^3",
+        "Fd^3/V^2",
+        "Fd/Pr",
+        "Pr/Fd",
+        "V^2/Pr^3",
+        "Pr^3/V^2",
+        "tb^3/V",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "V/Fd",
+        "V/Pr",
+        "V*tb/Fd^2",
+        "V*tb/Pr^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        35165,
+        130060,
+        1
+      ],
+      "key": "[35165, 130060, 1]|fin|fin|mu8|d56",
+      "kind": "fin",
+      "max_H": 14,
+      "mu": 8,
+      "n_branches": 4,
+      "n_hensel": 496,
+      "new_units": 38,
+      "open_units": 0,
+      "rule": "PQ13R1",
+      "vanishing_factor": "Q"
+    },
+    {
+      "base_gain_per_point": 37,
+      "branch_orders": {
+        "Fd/Pr": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Fd^3/V^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr/Fd": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Pr^3/V^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*tb/Fd^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V*tb/Pr^2": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V/Fd": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "V/Pr": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "V^2/Fd^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "V^2/Pr^3": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Fd": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^2/Pr": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "tb^3/V": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "centre": "fin",
+      "config": "PQ^1 PQ^3 R^1",
+      "delta_per_point": 56,
+      "gain_per_point": 56,
+      "generators": [
+        "V^2/Fd^3",
+        "Fd^3/V^2",
+        "Fd/Pr",
+        "Pr/Fd",
+        "V^2/Pr^3",
+        "Pr^3/V^2",
+        "tb^3/V",
+        "tb^2/Fd",
+        "tb^2/Pr",
+        "V/Fd",
+        "V/Pr",
+        "V*tb/Fd^2",
+        "V*tb/Pr^2"
+      ],
+      "geom_points": 2,
+      "h": [
+        379003,
+        212203,
+        1
+      ],
+      "key": "[379003, 212203, 1]|fin|fin|mu8|d56",
+      "kind": "fin",
+      "max_H": 14,
+      "mu": 8,
+      "n_branches": 4,
+      "n_hensel": 496,
+      "new_units": 38,
+      "open_units": 0,
+      "rule": "PQ13R1",
+      "vanishing_factor": "P"
+    }
+  ],
+  "centres_total": 2,
+  "elapsed_sec": 461.22,
+  "lemma": "Lemma PQ13R1 (gamma=0 triple pole {x,y,z} paired with simple conjugate PQ^1 root z_rho)",
+  "open_after": 0,
+  "open_before": 76,
+  "prime": 1000003,
+  "proved_new": 76,
+  "script_sha256": "6a6810ece6421b2bde92cd4819aa1b209b722d53ecac862c0eeb5cc1088fcfdb",
+  "symbolic": {
+    "Q0_at_x0": "-80*y^4",
+    "Q0_at_z0": "-80*y^4",
+    "case5_hx_minus_hzrho_coeff": "-1/100",
+    "equal_depth_groebner": {
+      "e1=1+p2+p3": "1 in ideal over GF(p)",
+      "e2=p2+p3+p2*p3": "1 in ideal over GF(p)"
+    },
+    "tight_xy_Hx": "-80*p3*(p3 - 1)^2",
+    "tight_yz_Q0": "-80*s^2*(s - 1)^2"
+  }
+}

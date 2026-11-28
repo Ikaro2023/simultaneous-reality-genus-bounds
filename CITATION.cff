@@ -8,10 +8,10 @@ authors:
     affiliation: "Masaryk University, Brno, Czech Republic"
     email: "kadlecr@mail.muni.cz"
     orcid: "https://orcid.org/0009-0003-9245-8130"
-version: "1.0.0"
+version: "2.0.2"
 doi: "10.5281/zenodo.24559397"
 url: "https://doi.org/10.5281/zenodo.24559397"
-date-released: "2026-11-26"
+date-released: "2026-11-28"
 license:
   - "Apache-2.0"
   - "CC-BY-4.0"

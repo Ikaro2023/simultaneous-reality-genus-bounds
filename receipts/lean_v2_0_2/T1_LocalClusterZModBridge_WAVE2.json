@@ -1,0 +1,176 @@
+{
+  "slug": "T1_LocalClusterZModBridge",
+  "track": "T1",
+  "toolchain": "4.33.1",
+  "module": "LocalClusterZModBridge",
+  "source_path": "../LocalClusterZModBridge.lean",
+  "source_sha256": "390a753c17769a680987f37e8a89963a529432f0ae100db19e66aaba98a4c3e5",
+  "exported_targets": [
+    "LocalClusterZModBridge.valuation_eq_one_of_bezout_lt_one",
+    "LocalClusterZModBridge.valuation_eq_one_of_bezout_nat_lt_one",
+    "LocalClusterZModBridge.valuation_eq_one_of_isUnit_zmod",
+    "LocalClusterZModBridge.val_primes_eq_one_at_pMod",
+    "LocalClusterZModBridge.val_leading_coeffs_eq_one_at_pMod",
+    "LocalClusterZModBridge.val_all_seven_paper4_constants_eq_one_at_pMod",
+    "LocalClusterZModBridge.lemma_3_2_L1_integral_at_pMod",
+    "LocalClusterZModBridge.lemma_3_2_L2_congruences_and_separation_at_pMod",
+    "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_one_at_pMod",
+    "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_half_at_pMod",
+    "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_m1_at_pMod",
+    "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_mh_at_pMod",
+    "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_m1_at_pMod",
+    "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_mh_at_pMod"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "utc_start": "2026-11-27T21:03:12.568512+00:00",
+  "static_audit": {
+    "source_lines": 384,
+    "source_bytes": 21942,
+    "source_sha256": "390a753c17769a680987f37e8a89963a529432f0ae100db19e66aaba98a4c3e5",
+    "forbidden_hits": {},
+    "clean": true
+  },
+  "lean": {
+    "exit": 0,
+    "sec": 13.763,
+    "warning_or_error_lines": [],
+    "axiom_audit": {
+      "axioms_by_decl": {
+        "LocalClusterZModBridge.valuation_eq_one_of_bezout_lt_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.valuation_eq_one_of_bezout_nat_lt_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.valuation_eq_one_of_isUnit_zmod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.val_primes_eq_one_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.val_leading_coeffs_eq_one_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.val_all_seven_paper4_constants_eq_one_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_2_L1_integral_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_2_L2_congruences_and_separation_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_one_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_half_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_m1_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_mh_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_m1_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_mh_at_pMod": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "parsed_count": 14,
+      "expected_count": 14,
+      "missing_targets": [],
+      "extra_targets": [],
+      "wrapped_decls": [
+        "LocalClusterZModBridge.valuation_eq_one_of_bezout_nat_lt_one",
+        "LocalClusterZModBridge.val_all_seven_paper4_constants_eq_one_at_pMod",
+        "LocalClusterZModBridge.lemma_3_2_L2_congruences_and_separation_at_pMod",
+        "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_one_at_pMod",
+        "LocalClusterZModBridge.lemma_3_2_L4_not_both_integral_neg_half_at_pMod",
+        "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_m1_at_pMod",
+        "LocalClusterZModBridge.lemma_3_3_a_double_pole_equal_depth_mh_at_pMod",
+        "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_m1_at_pMod",
+        "LocalClusterZModBridge.lemma_3_3_b_triple_pole_depth_mh_at_pMod"
+      ],
+      "duplicate_decls": [],
+      "all_targets_accounted": true,
+      "unpermitted_axioms": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "clean": true
+    },
+    "olean_sha256": "9923fb4a0c34f6b313bc292cbf33bfd2d570b4f61ef4dd96efeb4750125440d4",
+    "olean_bytes": 761152,
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 25.009,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 5.807,
+    "bytes": 71270039,
+    "sha256": "121575eb77700d9dc52dd1493d3fb0f678b794342f58d318b2c0bf657a74cfec",
+    "stderr": ""
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 1.824,
+    "stdout": "con-leche: accepted 9533 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 2.664,
+    "stdout": "con-ron: accepted 9533 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 2.514,
+    "stdout": "Checked 10370 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "all_five_passed": true,
+  "utc_end": "2026-11-27T21:04:04.282338+00:00"
+}

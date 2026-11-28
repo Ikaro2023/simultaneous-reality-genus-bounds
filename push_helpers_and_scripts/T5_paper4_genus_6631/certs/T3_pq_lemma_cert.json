@@ -1,0 +1,193 @@
+{
+ "L3_coeff": {
+  "gamma=-1": 1,
+  "gamma=0": 1
+ },
+ "decomposition": "F = c0 + (b-t) c_s + t c_t  (exact in Z[z,R,b,t])",
+ "places": {
+  "P=0": {
+   "Phi'_residues": {
+    "-3 + 4*I": "b - t",
+    "-3 - 4*I": "b - t",
+    "25": "-1",
+    "3 + 4*I": "t",
+    "3 - 4*I": "t"
+   },
+   "dominant": "reduced F/s (P=0) resp. F/t (Q=0) = kappa W(z)",
+   "root": "-3 - 4*I",
+   "units": {
+    "-3 + 4*I - 3 + 4*I": {
+     "norm": "36",
+     "unit": true
+    },
+    "-3 + 4*I - 3 - 4*I": {
+     "norm": "100",
+     "unit": true
+    },
+    "-3 - 4*I - -3 + 4*I": {
+     "norm": "64",
+     "unit": true
+    },
+    "-3 - 4*I - 3 + 4*I": {
+     "norm": "100",
+     "unit": true
+    },
+    "-3 - 4*I - 3 - 4*I": {
+     "norm": "36",
+     "unit": true
+    },
+    "25 - -3 + 4*I": {
+     "norm": "800",
+     "unit": true
+    },
+    "25 - -3 - 4*I": {
+     "norm": "800",
+     "unit": true
+    },
+    "25 - 3 + 4*I": {
+     "norm": "500",
+     "unit": true
+    },
+    "25 - 3 - 4*I": {
+     "norm": "500",
+     "unit": true
+    },
+    "3 - 4*I - 3 + 4*I": {
+     "norm": "64",
+     "unit": true
+    },
+    "kappa": {
+     "norm": "4608000000",
+     "unit": true
+    },
+    "pole -3 + 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole -3 - 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole 25 nonzero": {
+     "norm": "625",
+     "unit": true
+    },
+    "pole 3 + 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole 3 - 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    }
+   }
+  },
+  "Q=0": {
+   "Phi'_residues": {
+    "-3 + 4*I": "b - t",
+    "-3 - 4*I": "b - t",
+    "25": "-1",
+    "3 + 4*I": "t",
+    "3 - 4*I": "t"
+   },
+   "dominant": "reduced F/s (P=0) resp. F/t (Q=0) = kappa W(z)",
+   "root": "3 - 4*I",
+   "units": {
+    "-3 + 4*I - 3 + 4*I": {
+     "norm": "36",
+     "unit": true
+    },
+    "-3 + 4*I - 3 - 4*I": {
+     "norm": "100",
+     "unit": true
+    },
+    "-3 - 4*I - -3 + 4*I": {
+     "norm": "64",
+     "unit": true
+    },
+    "-3 - 4*I - 3 + 4*I": {
+     "norm": "100",
+     "unit": true
+    },
+    "-3 - 4*I - 3 - 4*I": {
+     "norm": "36",
+     "unit": true
+    },
+    "25 - -3 + 4*I": {
+     "norm": "800",
+     "unit": true
+    },
+    "25 - -3 - 4*I": {
+     "norm": "800",
+     "unit": true
+    },
+    "25 - 3 + 4*I": {
+     "norm": "500",
+     "unit": true
+    },
+    "25 - 3 - 4*I": {
+     "norm": "500",
+     "unit": true
+    },
+    "3 - 4*I - 3 + 4*I": {
+     "norm": "64",
+     "unit": true
+    },
+    "kappa": {
+     "norm": "2880000000",
+     "unit": true
+    },
+    "pole -3 + 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole -3 - 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole 25 nonzero": {
+     "norm": "625",
+     "unit": true
+    },
+    "pole 3 + 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    },
+    "pole 3 - 4*I nonzero": {
+     "norm": "25",
+     "unit": true
+    }
+   }
+  }
+ },
+ "regime_table_finite_b": [
+  {
+   "regime": "v(t) < min(0, v(b))",
+   "status": "EXCLUDED (Lemma PQ-base)"
+  },
+  {
+   "dominant": "s W",
+   "jets": "rhobar: -e; sigma, sigmabar: -(e + v(t) - v(s)); 25: -(e - v(s))",
+   "regime": "finite b, 0 < v(s) < e",
+   "status": "EXCLUDED: the 25-jet order differs from rhobar's; cross partitions force v(t) = v(s) = 0"
+  },
+  {
+   "dominant": "s W (all four F_* roots pole-adjacent)",
+   "note": "leading L3 coefficients 1/k_R, s/(k_R t), s/(k_R t), -s/k_R must match pairwise",
+   "regime": "finite b, v(s) = 0 (bbar != tbar)",
+   "status": "ALLOWED only if  s = -1 mod m (partition {rhobar,25}{sigma,sigmabar})  or  t = s = -1 mod m"
+  },
+  {
+   "config": "R + one F_* root near rho (gamma = 0 double cluster, L4 with q_0), rhobar-adjacent L3 root, two regular roots",
+   "dominant": "pi (A0 + t A2)",
+   "regime": "finite b, v(s) > e",
+   "status": "ALLOWED; forces {rhobar-root, near-rho root} | {r1, r2} with equal L1 jets"
+  },
+  {
+   "dominant": "pi (A0 + t A2 - kappa (s/pi) W)",
+   "regime": "finite b, v(s) = e",
+   "status": "one-parameter family in lambda = s/pi; analysed per centre"
+  }
+ ],
+ "script_sha256": "c0fd09d4b6a3fc62590a4f24974bf5c15639348d6811971ab3fe1320efd32c25"
+}

@@ -1,0 +1,61 @@
+{
+  "module": "SeparatorS25Cert",
+  "targets": [
+    "SeparatorS25Cert.prime_1000003",
+    "SeparatorS25Cert.toPoly_derivList",
+    "SeparatorS25Cert.checkBezoutOne_sound",
+    "SeparatorS25Cert.checkExactPow_sound",
+    "SeparatorS25Cert.S25_monic_and_deg",
+    "SeparatorS25Cert.S25_isCoprime_derivative",
+    "SeparatorS25Cert.S25_separable",
+    "SeparatorS25Cert.S25_squarefree",
+    "SeparatorS25Cert.S25_nodup_roots_over_field",
+    "SeparatorS25Cert.Xi2_split_mod_p",
+    "SeparatorS25Cert.Xi4_split_mod_p",
+    "SeparatorS25Cert.ell_mod_p_factorization",
+    "SeparatorS25Cert.ell_mod_p_natDegree_and_lc",
+    "SeparatorS25Cert.paper4_prop35_and_ell_cert"
+  ],
+  "lean": {
+    "exit": 0,
+    "sec": 21.309,
+    "stdout": "'SeparatorS25Cert.prime_1000003' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.toPoly_derivList' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.checkBezoutOne_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.checkExactPow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.S25_monic_and_deg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.S25_isCoprime_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.S25_separable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.S25_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.S25_nodup_roots_over_field' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.Xi2_split_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.Xi4_split_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.ell_mod_p_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.ell_mod_p_natDegree_and_lc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SeparatorS25Cert.paper4_prop35_and_ell_cert' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 29.308,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 6.801,
+    "stdout": "<written to SeparatorS25Cert.export>",
+    "stderr": "",
+    "bytes": 50002318,
+    "sha256": "89268dadd32b807d995cff27ddc7c064df4995be1f7e795606a1b635163aeed4"
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 1.977,
+    "stdout": "con-leche: accepted 10858 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 3.008,
+    "stdout": "con-ron: accepted 10858 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 2.831,
+    "stdout": "Checked 11735 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "source_lines": 763,
+  "source_sha256": "6b766f24b3237957b254fd856f8c5eb2be1a95223819d8a531e46296b3e7bdae",
+  "olean_sha256": "7cec42d9f8d27165f3f5072bcf798896c0a4dc9fa8c3bd3faa8273cb9d0c8654",
+  "all_five_passed": true
+}

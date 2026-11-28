@@ -1,0 +1,105 @@
+{
+  "after_push3": {
+    "genus_bounds": "g(C) = 6631 (6631 <= g(C) <= 6631; assuming Paper 4 Global Inputs G1-G3)",
+    "genus_exact": 6631,
+    "genus_lower": 6631,
+    "genus_upper": 6631,
+    "open_breakdown": {
+      "PQ0_remaining": 0,
+      "other122_remaining": 0
+    },
+    "open_total": 0,
+    "proved_fraction": 1.0,
+    "proved_total": 302909,
+    "total_delta": 302909
+  },
+  "new_disjoint_over_push2": {
+    "PQ0_push3_total": 36,
+    "by_rule": {
+      "PQ-11_close": {
+        "centres": 2,
+        "new_over_push2": 12,
+        "open_after": 0,
+        "open_before": 12,
+        "stratum": "PQ=0"
+      },
+      "PQ-b0_close": {
+        "centres": 2,
+        "new_over_push2": 20,
+        "open_after": 0,
+        "open_before": 20,
+        "stratum": "PQ=0"
+      },
+      "PQ-inf_close": {
+        "centres": 2,
+        "new_over_push2": 4,
+        "open_after": 0,
+        "open_before": 4,
+        "stratum": "PQ=0"
+      },
+      "PQ22R1_close": {
+        "centres": 2,
+        "new_over_push2": 10,
+        "open_after": 0,
+        "open_before": 10,
+        "stratum": "other_122"
+      }
+    },
+    "other122_push3_total": 10,
+    "stream1_total": 22,
+    "stream2_total": 24,
+    "total_new_over_push2": 46
+  },
+  "prime": 1000003,
+  "sha256": {
+    "scripts": {
+      "build_p4_push3_master.py": "0093d2380db83233d6387bb5b8096808f1c56b29075fa2b13e165b3d54616987",
+      "p4_push3_common.py": "932bc04e3c1b85d005ce77ec1e59d6da0927bfabb1468332c4714371ece70755",
+      "p4_push3_stream1_cert.py": "e53dee79ddf9e882058ae7e4aa29d1fc224b1353afb875dd59e966855fc51f33",
+      "p4_push3_stream1_sym.py": "2ad1cdc96cdfb6c7f8938fdc566bb1e8c2c9beb8b07f8f98a53b6d8f5f1e3d31",
+      "p4_push3_stream2_cert.py": "7e6fdd93298d43158a387a9c8fadb840087cacfd2fd5b7868ce7ff90ef5a0a2b",
+      "p4_push3_stream2_sym.py": "798d00b01173cc33cbcaf2c3fd03e083c6926b834ca1fe465013757315c705b4",
+      "verify_p4_push3.py": "e56674f01148c87e79b566fad62c6d66601767e67d2a503389b3fa8ec5763aac"
+    },
+    "subcertificates": {
+      "certs/push3_stream1_cert.json": "b5806c23fd9c52fe652a0526979c6e3c086cd9efde78cb12ee09d5447d9cf162",
+      "certs/push3_stream1_sym.json": "a6c565583e042f1964fe7ecdc79ef2081f0e98cd4fd754f4b3c444e6e6b406e5",
+      "certs/push3_stream2_cert.json": "354fc19550b6c21b02c9bc1563ed7e1be8aedd9e79cb1266d94dfdfd7a7a35e1",
+      "certs/push3_stream2_sym.json": "d4c59bffcabcd758edba5601a78d4e42bcf5a925fff1e967ed07042d9111fdaa"
+    }
+  },
+  "task": "Paper 4 Exact Genus Push-3 \u2014 Complete 100% Closure of Final 46 Open Units (g(C) = 6,631)",
+  "upstream_baselines": {
+    "Push1": {
+      "genus_bounds": "6631 <= g(C) <= 7423",
+      "open": 792,
+      "proved": 302117,
+      "push1_master_sha256": "efe18859b6c14c916fa360f7f2d8bc93250661b3520b2a19ab832f9260dd0864"
+    },
+    "Push2": {
+      "genus_bounds": "6631 <= g(C) <= 6677",
+      "open": 46,
+      "proved": 302863,
+      "push2_master_sha256": "eeea3d2d7ea8f69e2ee2bac301f3538fba51043cdcb714240f7314d525e0104d",
+      "push2_other122_sha256": "2322ef4fb26d335a28c91e9f7254406f7091c9df4af3df073321efbe26f5da77",
+      "push2_pq_dvr_sha256": "1cc018e2d89231474a2e6f1a304160901b01a9e22fa69e8b5f8ac04269a67a84"
+    },
+    "T5": {
+      "genus_bounds": "6631 <= g(C) <= 9037",
+      "open": 2406,
+      "proved": 300503,
+      "t5_master_sha256": "507d0e5d301fed7ee6185a3f5aab26731ec621f932ef6d33ef18a5b0d6349ac0"
+    }
+  },
+  "verification_coverage": {
+    "all_nakayama_layers_passed": true,
+    "centres_closed_in_push3": 8,
+    "f22_negative_selftest_passed": true,
+    "pq11_dual_closure_matched": 2,
+    "pq22_tight_tight_closed_points_certified": 2,
+    "pq22r1_dual_weierstrass_dvr_matched": 2,
+    "stream2_Qi_places_certified": 4,
+    "stream2_ferrari_cubic_branches_verified": 62,
+    "total_push3_branches_certified": 107
+  }
+}

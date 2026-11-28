@@ -1,0 +1,277 @@
+{
+ "centres": {
+  "[124976, 177606, 975775, 594680, 914363, 794501, 907554, 1]|fin|fin|mu10|d67": {
+   "applied": true,
+   "base_gain_per_point": 48,
+   "branch_orders": {
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)": [
+     "0",
+     "0"
+    ],
+    "A2=tb zeta g0/Ffer'": [
+     "2",
+     "1"
+    ],
+    "A3=tb^2/g0": [
+     "4",
+     "2"
+    ],
+    "A4=tb^3/g0^2": [
+     "5",
+     "1"
+    ],
+    "A5=Pr/g0": [
+     "1",
+     "2"
+    ],
+    "A6=Pr/Ffer'": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "2"
+    ],
+    "Z=Y^3 g1/g0": [
+     "1",
+     "2"
+    ],
+    "g0/g1@R": [
+     "2",
+     "4"
+    ]
+   },
+   "cp": 910,
+   "delta_per_point": 67,
+   "gain_per_point": 67,
+   "generators": [
+    "g0/g1@R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0",
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)",
+    "A2=tb zeta g0/Ffer'",
+    "A3=tb^2/g0",
+    "A4=tb^3/g0^2",
+    "A5=Pr/g0",
+    "A6=Pr/Ffer'"
+   ],
+   "geom_points": 7,
+   "h": [
+    124976,
+    177606,
+    975775,
+    594680,
+    914363,
+    794501,
+    907554,
+    1
+   ],
+   "kind": "fin",
+   "kp": 136,
+   "mu": 10,
+   "rule": "C2"
+  },
+  "[618079, 1]|fin|[177524, 1]|mu10|d67": {
+   "applied": true,
+   "base_gain_per_point": 48,
+   "branch_orders": {
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)": [
+     "0",
+     "0"
+    ],
+    "A2=tb zeta g0/Ffer'": [
+     "2",
+     "1"
+    ],
+    "A3=tb^2/g0": [
+     "4",
+     "2"
+    ],
+    "A4=tb^3/g0^2": [
+     "5",
+     "1"
+    ],
+    "A5=Pr/g0": [
+     "1",
+     "2"
+    ],
+    "A6=Pr/Ffer'": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "2"
+    ],
+    "Z=Y^3 g1/g0": [
+     "1",
+     "2"
+    ],
+    "g0/g1@R": [
+     "2",
+     "4"
+    ]
+   },
+   "cp": 910,
+   "delta_per_point": 67,
+   "gain_per_point": 67,
+   "generators": [
+    "g0/g1@R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0",
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)",
+    "A2=tb zeta g0/Ffer'",
+    "A3=tb^2/g0",
+    "A4=tb^3/g0^2",
+    "A5=Pr/g0",
+    "A6=Pr/Ffer'"
+   ],
+   "geom_points": 1,
+   "h": [
+    618079,
+    1
+   ],
+   "kind": "fin",
+   "kp": 136,
+   "mu": 10,
+   "rule": "C2"
+  },
+  "[651478, 1]|fin|[374465, 1]|mu10|d67": {
+   "applied": true,
+   "base_gain_per_point": 48,
+   "branch_orders": {
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)": [
+     "0",
+     "0"
+    ],
+    "A2=tb zeta g0/Ffer'": [
+     "2",
+     "1"
+    ],
+    "A3=tb^2/g0": [
+     "4",
+     "2"
+    ],
+    "A4=tb^3/g0^2": [
+     "5",
+     "1"
+    ],
+    "A5=Pr/g0": [
+     "1",
+     "2"
+    ],
+    "A6=Pr/Ffer'": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "2"
+    ],
+    "Z=Y^3 g1/g0": [
+     "1",
+     "2"
+    ],
+    "g0/g1@R": [
+     "2",
+     "4"
+    ]
+   },
+   "cp": 910,
+   "delta_per_point": 67,
+   "gain_per_point": 67,
+   "generators": [
+    "g0/g1@R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0",
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)",
+    "A2=tb zeta g0/Ffer'",
+    "A3=tb^2/g0",
+    "A4=tb^3/g0^2",
+    "A5=Pr/g0",
+    "A6=Pr/Ffer'"
+   ],
+   "geom_points": 1,
+   "h": [
+    651478,
+    1
+   ],
+   "kind": "fin",
+   "kp": 136,
+   "mu": 10,
+   "rule": "C2"
+  },
+  "[67506, 339471, 396981, 1]|fin|fin|mu10|d67": {
+   "applied": true,
+   "base_gain_per_point": 48,
+   "branch_orders": {
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)": [
+     "0",
+     "0"
+    ],
+    "A2=tb zeta g0/Ffer'": [
+     "2",
+     "1"
+    ],
+    "A3=tb^2/g0": [
+     "4",
+     "2"
+    ],
+    "A4=tb^3/g0^2": [
+     "5",
+     "1"
+    ],
+    "A5=Pr/g0": [
+     "1",
+     "2"
+    ],
+    "A6=Pr/Ffer'": [
+     "0",
+     "0"
+    ],
+    "Y=Ffer'/(zeta g0)": [
+     "1",
+     "2"
+    ],
+    "Z=Y^3 g1/g0": [
+     "1",
+     "2"
+    ],
+    "g0/g1@R": [
+     "2",
+     "4"
+    ]
+   },
+   "cp": 910,
+   "delta_per_point": 67,
+   "gain_per_point": 67,
+   "generators": [
+    "g0/g1@R",
+    "Y=Ffer'/(zeta g0)",
+    "Z=Y^3 g1/g0",
+    "A1=Ffer'^2 g1/(zeta^2 g0^3)",
+    "A2=tb zeta g0/Ffer'",
+    "A3=tb^2/g0",
+    "A4=tb^3/g0^2",
+    "A5=Pr/g0",
+    "A6=Pr/Ffer'"
+   ],
+   "geom_points": 3,
+   "h": [
+    67506,
+    339471,
+    396981,
+    1
+   ],
+   "kind": "fin",
+   "kp": 136,
+   "mu": 10,
+   "rule": "C2"
+  }
+ },
+ "lemma_cert": "certs/T2_lemma_C2_cert.json",
+ "new_units": 228,
+ "routine_sha256": "5268664791a383bf57f2efe2aba8ea30a70660f1d237171533916de9147603bf",
+ "run_routine": "t5_T2_apply.run",
+ "script_sha256": "985f5d9e94501d06cbcd101e19395ba5bb7dc057aebcab2a9f88cd3480857eaf"
+}

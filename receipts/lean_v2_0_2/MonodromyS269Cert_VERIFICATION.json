@@ -1,0 +1,59 @@
+{
+  "module": "MonodromyS269Cert",
+  "targets": [
+    "MonodromyS269Cert.prime_1000003",
+    "MonodromyS269Cert.prim_cycle_and_transposition_generate_top",
+    "MonodromyS269Cert.odd_power_cycle_type_2_9_61_197",
+    "MonodromyS269Cert.monodromy_S269_eq_top",
+    "MonodromyS269Cert.E_p_18_factorization",
+    "MonodromyS269Cert.f2_irreducible",
+    "MonodromyS269Cert.f9_irreducible",
+    "MonodromyS269Cert.f61_irreducible",
+    "MonodromyS269Cert.f197_irreducible",
+    "MonodromyS269Cert.f269_irreducible",
+    "MonodromyS269Cert.E_p_37_irreducible",
+    "MonodromyS269Cert.paper4_theorem_4_2_a_cert"
+  ],
+  "lean": {
+    "exit": 0,
+    "sec": 43.205,
+    "stdout": "'MonodromyS269Cert.prime_1000003' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.prim_cycle_and_transposition_generate_top' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.odd_power_cycle_type_2_9_61_197' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.monodromy_S269_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.E_p_18_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.f2_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.f9_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.f61_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.f197_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.f269_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.E_p_37_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MonodromyS269Cert.paper4_theorem_4_2_a_cert' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 29.1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 34.384,
+    "stdout": "<written to MonodromyS269Cert.export>",
+    "stderr": "",
+    "bytes": 122338324,
+    "sha256": "20400c249b4d7a4a99ac466fc72196636986e7a884af7f9b6a81715869d9752d"
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 11.751,
+    "stdout": "con-leche: accepted 20367 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 12.742,
+    "stdout": "con-ron: accepted 20367 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 8.409,
+    "stdout": "Checked 21538 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "source_lines": 2080,
+  "source_sha256": "e5409b2aaa809859e8f19dfe34be295cfb0171682319bb91e1d7c1ce57e021b4",
+  "olean_sha256": "0cfeeafd44c1dca5b850d51af51f1b79515784b19d3a4773590a689229f080b8",
+  "all_five_passed": true
+}

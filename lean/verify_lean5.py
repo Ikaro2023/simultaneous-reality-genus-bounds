@@ -17,20 +17,26 @@ import sys
 import time
 from pathlib import Path
 
-SIMP = Path(r"C:\Users\OFFICE3\.gemini\antigravity\scratch\alpoge_simplified_lean_20261122")
-PRULOMY = Path(r"C:\Users\OFFICE3\.gemini\antigravity\scratch\prulomy_20261124\breakthrough_alpoge_rh_synergy")
+HERE = Path(__file__).resolve().parent
+LEAN_SYSROOT = Path(os.environ.get("LEAN_SYSROOT", str(HERE)))
+V4331_BIN = Path(os.environ.get("LEAN_BIN_DIR", str(LEAN_SYSROOT / "bin")))
+CHECKERS_BIN = Path(os.environ.get("LEAN_CHECKERS_BIN", str(V4331_BIN)))
+LEAN4EXPORT = Path(os.environ.get("LEAN4EXPORT_BIN", str(CHECKERS_BIN / "lean4export")))
 
-V4331_BIN = SIMP / ".elan" / "toolchains" / "leanprover--lean4---v4.33.1" / "bin"
-V4360_BIN = SIMP / ".elan" / "toolchains" / "leanprover--lean4---v4.36.0" / "bin"
-LEAN4EXPORT = SIMP / "lean4export" / ".lake" / "build" / "bin" / "lean4export.exe"
-
-PKGS_DIR = SIMP / "lean_project" / ".lake" / "packages"
-PKG_LIBS = [
-    d / ".lake" / "build" / "lib" / "lean"
-    for d in sorted(PKGS_DIR.iterdir())
-    if d.is_dir() and (d / ".lake" / "build" / "lib" / "lean").exists()
+PKGS_DIR = Path(os.environ.get("LEAN_PACKAGES_DIR", str(HERE / ".lake" / "packages")))
+PKG_LIBS = (
+    [
+        d / ".lake" / "build" / "lib" / "lean"
+        for d in sorted(PKGS_DIR.iterdir())
+        if d.is_dir() and (d / ".lake" / "build" / "lib" / "lean").exists()
+    ]
+    if PKGS_DIR.is_dir()
+    else []
+)
+EXTRA_LEAN_LIBS = [
+    Path(p) for p in os.environ.get("LEAN_EXTRA_LIBS", "").split(os.pathsep) if p
 ]
-SIMP_LIB = SIMP / "lean_project" / ".lake" / "build" / "lib" / "lean"
+EXE = ".exe" if os.name == "nt" else ""
 
 
 def sha256_file(p: Path) -> str:
@@ -80,9 +86,9 @@ def main():
         targets = targets[:idx] + targets[idx + 2 :]
 
     env = dict(os.environ)
-    env["LEAN_SYSROOT"] = str(V4331_BIN.parent)
+    env["LEAN_SYSROOT"] = str(LEAN_SYSROOT)
     env["LEAN_PATH"] = os.pathsep.join(
-        str(p) for p in [work_dir] + extra_roots + [PRULOMY, SIMP_LIB] + PKG_LIBS
+        str(p) for p in [work_dir] + extra_roots + EXTRA_LEAN_LIBS + PKG_LIBS
     )
     env["PATH"] = str(V4331_BIN) + os.pathsep + env.get("PATH", "")
 
@@ -90,7 +96,7 @@ def main():
     out = work_dir / f"{mod}.olean"
     receipt = {"module": mod, "targets": targets}
 
-    r1 = run_step([V4331_BIN / "lean.exe", f"--root={work_dir}", "-o", out, src], work_dir, env)
+    r1 = run_step([V4331_BIN / f"lean{EXE}", f"--root={work_dir}", "-o", out, src], work_dir, env)
     print(f"[{mod}] lean: exit={r1['exit']} ({r1['sec']}s)", flush=True)
     if r1["stdout"].strip():
         print(r1["stdout"].strip()[:2000], flush=True)
@@ -101,7 +107,7 @@ def main():
         (work_dir / f"{mod}_VERIFICATION.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
         sys.exit(1)
 
-    r2 = run_step([V4331_BIN / "leanchecker.exe", mod], work_dir, env)
+    r2 = run_step([V4331_BIN / f"leanchecker{EXE}", mod], work_dir, env)
     print(f"[{mod}] leanchecker: exit={r2['exit']} ({r2['sec']}s)", flush=True)
     receipt["leanchecker"] = r2
     if r2["exit"] != 0:
@@ -116,14 +122,14 @@ def main():
         (work_dir / f"{mod}_VERIFICATION.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
         sys.exit(1)
 
-    env4360 = dict(os.environ)
-    env4360["PATH"] = str(V4360_BIN) + os.pathsep + env4360.get("PATH", "")
+    env_chk = dict(os.environ)
+    env_chk["PATH"] = str(CHECKERS_BIN) + os.pathsep + env_chk.get("PATH", "")
 
     nanoda_cfg = work_dir / f"nanoda_{mod}.json"
     nanoda_cfg.write_text(
         json.dumps(
             {
-                "export_file_path": str(exp_file),
+                "export_file_path": exp_file.name,
                 "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
                 "unpermitted_axiom_hard_error": True,
                 "nat_extension": True,
@@ -138,11 +144,11 @@ def main():
 
     all_ok = True
     for name, cmd in [
-        ("con_leche_verified", [V4360_BIN / "con-leche.exe", "--verified", exp_file]),
-        ("con_ron_verified", [V4360_BIN / "con-ron.exe", "--verified", exp_file]),
-        ("nanoda_bin", [V4360_BIN / "nanoda_bin.exe", nanoda_cfg]),
+        ("con_leche_verified", [CHECKERS_BIN / f"con-leche{EXE}", "--verified", exp_file]),
+        ("con_ron_verified", [CHECKERS_BIN / f"con-ron{EXE}", "--verified", exp_file]),
+        ("nanoda_bin", [CHECKERS_BIN / f"nanoda_bin{EXE}", nanoda_cfg]),
     ]:
-        rk = run_step(cmd, work_dir, env4360)
+        rk = run_step(cmd, work_dir, env_chk)
         print(
             f"[{mod}] {name}: exit={rk['exit']} ({rk['sec']}s) out={rk['stdout'].strip()[:140]} err={rk['stderr'].strip()[:140]}",
             flush=True,

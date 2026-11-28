@@ -1,0 +1,94 @@
+{
+  "identity_m3": {
+    "Theta_min_degree": 3,
+    "m": 3,
+    "max_exponent": 2,
+    "q_m": "-2*(10*x1**2 + 11*x1*x2 + 10*x2**2)"
+  },
+  "identity_m4": {
+    "Theta_min_degree": 5,
+    "m": 4,
+    "max_exponent": 2,
+    "q_m": "-2*(10*x1**2*x2**2 + 11*x1**2*x2*x3 + 10*x1**2*x3**2 + 11*x1*x2**2*x3 + 11*x1*x2*x3**2 + 10*x2**2*x3**2)"
+  },
+  "lemma_C1": {
+    "Res_q3_a_quartic": "119246400",
+    "Res_q3_b_c": "317520",
+    "conclusion": "v(Pr) = 4*D exactly on every surviving tree (1+1+1+1 or cross-paired 2+2)",
+    "q3_at_s_minus_1": "9",
+    "q4_31_deep_pair_coeff": "-62",
+    "q4_31_subcluster_X2_coeff": "-2*(10*Y^2 + 11*Y*Z + 10*Z^2)",
+    "q4_XXX_coeff": "-126",
+    "q4_tight_pair_coeff": "-20"
+  },
+  "lemma_P3": {
+    "-1": {
+      "Res(qB(1,s), qB(s,1))": "79298560",
+      "[x^2 y^2]Qx": "-96",
+      "[x^4]Qx": "-272",
+      "[y^2 z^2]Qx": "-8",
+      "equal_depth_groebner": {
+        "e1=1+p2+p3": "1 in ideal over GF(p)",
+        "e2=p2+p3+p2*p3": "1 in ideal over GF(p)"
+      },
+      "tight_xy_coeff": "-80",
+      "tight_yz_coeff": "-80"
+    },
+    "-1/2": {
+      "Res(qB(1,s), qB(s,1))": "-2048000",
+      "[x^2 y^2]Qx": "-36",
+      "[x^4]Qx": "-164",
+      "[y^2 z^2]Qx": "4",
+      "equal_depth_groebner": {
+        "e1=1+p2+p3": "1 in ideal over GF(p)",
+        "e2=p2+p3+p2*p3": "1 in ideal over GF(p)"
+      },
+      "tight_xy_coeff": "-80",
+      "tight_yz_coeff": "-80"
+    },
+    "Theta_min_degree": 5,
+    "Theta_monom_bounds_i_k_le_2_j_ge_1": true,
+    "Theta_triple_collapse_ideal_verified": "(t^2*a^2*b^2, t^2*a^2*b, t^2*a*b^2, t*a^2*b^2) => strict gap > 2E+2C",
+    "c0_collapse_leading_c0sq": "-8*(10*(d2-d1)^2 + 11*(d2-d1)*(d2-d3) + 10*(d2-d3)^2)  (gamma-independent -> excluded by Lemma C2 resultant)"
+  },
+  "lemma_PQ13R1_case1_replacement": {
+    "L3_rescaled_S_hx": "S/(12*V) - 1 + O(m_v)  ==>  S*(h_x - 1/(12*V)) == -1 != 0 == S*(h_rho - 1/(12*V))",
+    "contradicts_hx_eq_hrho": true,
+    "rescaled_coordinate": "u = w/y, S = B(0)*y^2*z, lam = V/S (v(lam) = X - Y > 0)",
+    "rescaled_regular_part": "psi(u) == 1 - u (mod m_v), psi(0) = 1, psi'(0) = -1, a_reg_u == 0 (mod m_v)"
+  },
+  "pole_lemmas": {
+    "L3_coeffs": {
+      "-1": "1",
+      "-1/2": "-1/2"
+    },
+    "L4_checks": {
+      "-1": {
+        "P2reg2_opp_eq_factor": "(s - 1)*(s**2 - 14*s + 1)",
+        "P2reg2_quo_at_m1": "16",
+        "Res(P2reg2_quo, q(1,s))": "1936",
+        "Res(P2reg2_quo, q(s,1))": "1936",
+        "Res(q(s,1), q(1,s))": "19360",
+        "q(-1,1)": "-16",
+        "q(0,1)": "-1",
+        "q(1,0)": "-12",
+        "q(1,1)": "-10",
+        "q_gamma": "-12*X**2 + 3*X*Y - Y**2"
+      },
+      "-1/2": {
+        "P2reg2_opp_eq_factor": "(s - 1)*(-(s - 1)**2/2)",
+        "P2reg2_quo_at_m1": "-2",
+        "Res(P2reg2_quo, q(1,s))": "25",
+        "Res(P2reg2_quo, q(s,1))": "25",
+        "Res(q(s,1), q(1,s))": "-500",
+        "q(-1,1)": "2",
+        "q(0,1)": "1/2",
+        "q(1,0)": "-9/2",
+        "q(1,1)": "-10",
+        "q_gamma": "-9*X**2/2 - 6*X*Y + Y**2/2"
+      }
+    }
+  },
+  "prime": 1000003,
+  "script_sha256": "82dd41e79f57e646b0bc8521a167aeb2244c8fb5d529e7224625dada60530b19"
+}

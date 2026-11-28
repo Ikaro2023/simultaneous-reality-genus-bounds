@@ -1,0 +1,2220 @@
+[
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^2 R^1 reg^1(d2)"
+  ],
+  "delta_per_point": 1,
+  "gain": 1,
+  "geom_points": 1,
+  "h": [
+   312872,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RB:vartheta_25"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^2 R^1 reg^1(d2)"
+  ],
+  "delta_per_point": 1,
+  "gain": 1,
+  "geom_points": 2,
+  "h": [
+   724326,
+   818983,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RB:vartheta_25"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^2 R^1 reg^1 reg^1"
+  ],
+  "delta_per_point": 1,
+  "gain": 1,
+  "geom_points": 8,
+  "h": [
+   115063,
+   701499,
+   900905,
+   757396,
+   406885,
+   104222,
+   980827,
+   232182,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RB:vartheta_25"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^2 R^1 reg^1(d2)"
+  ],
+  "delta_per_point": 1,
+  "gain": 1,
+  "geom_points": 18,
+  "h": [
+   587576,
+   667508,
+   898382,
+   274985,
+   846627,
+   309045,
+   686842,
+   331365,
+   865728,
+   997997,
+   447454,
+   309131,
+   636296,
+   374618,
+   151610,
+   341532,
+   319356,
+   998290,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RB:vartheta_25"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_inf": [
+    0
+   ],
+   "g0/g1@inf": [
+    1
+   ],
+   "g1^2/(g0 g2)@inf": [
+    0
+   ]
+  },
+  "configs": [
+   "25^1 R^1 inf^2 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   19636,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@inf,g0/g1@inf,(g0/g1)*vartheta_inf"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_25": [
+    0,
+    0
+   ],
+   "g0/g1@25": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^1 25^2 R^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   119324,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@25,g0/g1@25,(g0/g1)*vartheta_25"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_R": [
+    0,
+    0
+   ],
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^1 R^3 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   137774,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R,(g0/g1)*vartheta_R"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_25": [
+    0,
+    0
+   ],
+   "g0/g1@25": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^1 25^2 R^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   214009,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@25,g0/g1@25,(g0/g1)*vartheta_25"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "g0/g1@inf": [
+    1
+   ],
+   "g1^2/(g0 g2)@inf": [
+    0
+   ]
+  },
+  "configs": [
+   "0^1 R^1 inf^2 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   277841,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@inf,g0/g1@inf"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_0": [
+    0
+   ],
+   "g0/g1@0": [
+    1
+   ],
+   "g1^2/(g0 g2)@0": [
+    0
+   ]
+  },
+  "configs": [
+   "0^2 25^1 R^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   354503,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@0,g0/g1@0,(g0/g1)*vartheta_0"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_0": [
+    0
+   ],
+   "g0/g1@0": [
+    1
+   ],
+   "g1^2/(g0 g2)@0": [
+    0
+   ]
+  },
+  "configs": [
+   "0^2 25^1 R^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   645500,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@0,g0/g1@0,(g0/g1)*vartheta_0"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "g0/g1@inf": [
+    1
+   ],
+   "g1^2/(g0 g2)@inf": [
+    0
+   ]
+  },
+  "configs": [
+   "0^1 R^1 inf^2 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   709505,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@inf,g0/g1@inf"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_inf": [
+    0
+   ],
+   "g0/g1@inf": [
+    1
+   ],
+   "g1^2/(g0 g2)@inf": [
+    0
+   ]
+  },
+  "configs": [
+   "25^1 R^1 inf^2 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   980367,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@inf,g0/g1@inf,(g0/g1)*vartheta_inf"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "g0/g1@25": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@25": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^2 R^1 inf^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 2,
+  "h": [
+   75,
+   4,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@25,g0/g1@25"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "g0/g1@0": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@0": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^2 R^1 inf^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 2,
+  "h": [
+   666677,
+   666670,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RE:g1^2/(g0 g2)@0,g0/g1@0"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_R": [
+    0,
+    0
+   ],
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^1 R^3 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 2,
+  "h": [
+   124279,
+   821534,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R,(g0/g1)*vartheta_R"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "(g0/g1)*vartheta_R": [
+    0,
+    0
+   ],
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "0^1 R^3 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 3,
+  "h": [
+   78093,
+   916068,
+   2724,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R,(g0/g1)*vartheta_R"
+ },
+ {
+  "base_gain": 1,
+  "base_gain_check": 1,
+  "branch_orders": {
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 inf^1 reg^1"
+  ],
+  "delta_per_point": 2,
+  "gain": 2,
+  "geom_points": 6,
+  "h": [
+   74414,
+   795721,
+   390680,
+   228116,
+   434301,
+   950076,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 reg^1 reg^1"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 1,
+  "h": [
+   32451,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": "RA:vartheta_R"
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "branch_orders": {
+   "(g0/g1)*vartheta_R": [
+    0,
+    0
+   ],
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^1 R^3 reg^1"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 2,
+  "h": [
+   223666,
+   0,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R,(g0/g1)*vartheta_R"
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "branch_orders": {
+   "(g0/g1)*vartheta_R": [
+    0,
+    0
+   ],
+   "g0/g1@R": [
+    1,
+    1
+   ],
+   "g1^2/(g0 g2)@R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "25^1 R^3 reg^1"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 2,
+  "h": [
+   348400,
+   0,
+   1
+  ],
+  "kind": "binf",
+  "mu": 2,
+  "rule": "RD:g1^2/(g0 g2)@R,g0/g1@R,(g0/g1)*vartheta_R"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_R": [
+    0,
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 reg^1(d2)"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 4,
+  "h": [
+   614305,
+   885415,
+   745219,
+   380963,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": "RA:vartheta_R"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 reg^1 reg^1"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 9,
+  "h": [
+   839176,
+   887088,
+   986753,
+   201590,
+   978579,
+   417298,
+   133272,
+   658011,
+   601601,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": "RA:vartheta_R"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_R": [
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 reg^1 reg^1"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 29,
+  "h": [
+   496927,
+   230444,
+   68486,
+   542101,
+   169504,
+   781422,
+   624702,
+   916407,
+   375663,
+   834534,
+   958765,
+   47477,
+   36884,
+   226927,
+   25690,
+   848829,
+   646365,
+   468780,
+   415221,
+   362843,
+   930425,
+   983446,
+   505884,
+   520769,
+   263494,
+   974552,
+   44155,
+   711478,
+   521991,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": "RA:vartheta_R"
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "branch_orders": {
+   "vartheta_R": [
+    0,
+    0,
+    0
+   ]
+  },
+  "configs": [
+   "R^3 reg^1(d2)"
+  ],
+  "delta_per_point": 4,
+  "gain": 4,
+  "geom_points": 36,
+  "h": [
+   450185,
+   34216,
+   942793,
+   983097,
+   987367,
+   524159,
+   93429,
+   974638,
+   945196,
+   439227,
+   498146,
+   107554,
+   394251,
+   150105,
+   765445,
+   188325,
+   638994,
+   642634,
+   53316,
+   955456,
+   674846,
+   322574,
+   152213,
+   72286,
+   223292,
+   980252,
+   266462,
+   504448,
+   420410,
+   78196,
+   12527,
+   898784,
+   787886,
+   362042,
+   430548,
+   599584,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": "RA:vartheta_R"
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 3,
+  "geom_points": 2,
+  "h": [
+   63689,
+   7847,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 3,
+  "geom_points": 2,
+  "h": [
+   454537,
+   275373,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "0^1 R^2 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 3,
+  "geom_points": 4,
+  "h": [
+   68209,
+   882706,
+   972104,
+   44692,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "0^1 R^2 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 3,
+  "geom_points": 4,
+  "h": [
+   943293,
+   797709,
+   973907,
+   88092,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 3,
+  "geom_points": 4,
+  "h": [
+   583674,
+   583049,
+   376648,
+   296679,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 2,
+  "base_gain_check": 2,
+  "configs": [
+   "0^2 R^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   435375,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 4,
+  "base_gain_check": 4,
+  "configs": [
+   "25^2 R^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 4,
+  "geom_points": 1,
+  "h": [
+   452414,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 4,
+  "base_gain_check": 4,
+  "configs": [
+   "25^2 R^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 4,
+  "geom_points": 1,
+  "h": [
+   496351,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 2,
+  "base_gain_check": 2,
+  "configs": [
+   "R^1 inf^2 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   700991,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 2,
+  "base_gain_check": 2,
+  "configs": [
+   "R^1 inf^2 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 2,
+  "geom_points": 1,
+  "h": [
+   922843,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 2,
+  "base_gain_check": 2,
+  "configs": [
+   "R^1 inf^2 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 2,
+  "geom_points": 2,
+  "h": [
+   951589,
+   166120,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 4,
+  "base_gain_check": 4,
+  "configs": [
+   "25^2 R^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 4,
+  "geom_points": 2,
+  "h": [
+   595306,
+   304760,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 2,
+  "base_gain_check": 2,
+  "configs": [
+   "0^2 R^1 reg^2"
+  ],
+  "delta_per_point": 6,
+  "gain": 2,
+  "geom_points": 3,
+  "h": [
+   167575,
+   772450,
+   311106,
+   1
+  ],
+  "kind": "fin",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "0^2 R^2 reg^1"
+  ],
+  "delta_per_point": 8,
+  "gain": 3,
+  "geom_points": 1,
+  "h": [
+   270582,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^2 reg^1"
+  ],
+  "delta_per_point": 8,
+  "gain": 3,
+  "geom_points": 1,
+  "h": [
+   485342,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^2 reg^1"
+  ],
+  "delta_per_point": 8,
+  "gain": 3,
+  "geom_points": 1,
+  "h": [
+   893470,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "25^1 PQ^1 PQ^2 R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   25,
+   76933,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "R^2 inf^2 reg^1"
+  ],
+  "delta_per_point": 8,
+  "gain": 3,
+  "geom_points": 2,
+  "h": [
+   662422,
+   254575,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "PQ^1 PQ^2 R^1 inf^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   685395,
+   263889,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "0^1 PQ^1 PQ^2 R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   827593,
+   379315,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "0^1 PQ^1 PQ^2 R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   358494,
+   433963,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "PQ^1 PQ^2 R^1 inf^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   768437,
+   696602,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 7,
+  "base_gain_check": 7,
+  "configs": [
+   "25^1 PQ^1 PQ^2 R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 7,
+  "geom_points": 2,
+  "h": [
+   25,
+   923070,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 3,
+  "base_gain_check": 3,
+  "configs": [
+   "0^2 R^2 reg^1"
+  ],
+  "delta_per_point": 8,
+  "gain": 3,
+  "geom_points": 3,
+  "h": [
+   131289,
+   10849,
+   62755,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "25^2 PQ^1 PQ^1 R^1",
+   "25^2 PQ^1(d2) R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   7,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "PQ^1(d2) R^1 inf^2"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   58834,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "PQ^1(d2) R^1 inf^2"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   439019,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "25^2 PQ^1 PQ^1 R^1",
+   "25^2 PQ^1(d2) R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   999992,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "0^2 PQ^1(d2) R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   1000002,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 9,
+  "base_gain_check": 9,
+  "configs": [
+   "25^1 R^2 reg^2"
+  ],
+  "delta_per_point": 12,
+  "gain": 9,
+  "geom_points": 1,
+  "h": [
+   227491,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 9,
+  "base_gain_check": 9,
+  "configs": [
+   "25^1 R^2 reg^2"
+  ],
+  "delta_per_point": 12,
+  "gain": 9,
+  "geom_points": 1,
+  "h": [
+   396074,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 9,
+  "base_gain_check": 9,
+  "configs": [
+   "25^1 R^2 reg^2"
+  ],
+  "delta_per_point": 12,
+  "gain": 9,
+  "geom_points": 1,
+  "h": [
+   603929,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 9,
+  "base_gain_check": 9,
+  "configs": [
+   "25^1 R^2 reg^2"
+  ],
+  "delta_per_point": 12,
+  "gain": 9,
+  "geom_points": 1,
+  "h": [
+   772512,
+   1
+  ],
+  "kind": "binf",
+  "mu": 3,
+  "rule": null
+ },
+ {
+  "base_gain": 10,
+  "base_gain_check": 10,
+  "configs": [
+   "0^1 R^1 reg^3"
+  ],
+  "delta_per_point": 14,
+  "gain": 10,
+  "geom_points": 1,
+  "h": [
+   375028,
+   1
+  ],
+  "kind": "fin",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 10,
+  "base_gain_check": 10,
+  "configs": [
+   "0^1 R^1 reg^3"
+  ],
+  "delta_per_point": 14,
+  "gain": 10,
+  "geom_points": 2,
+  "h": [
+   738540,
+   81584,
+   1
+  ],
+  "kind": "fin",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 10,
+  "base_gain_check": 10,
+  "configs": [
+   "0^1 R^1 reg^3"
+  ],
+  "delta_per_point": 14,
+  "gain": 10,
+  "geom_points": 3,
+  "h": [
+   170840,
+   614667,
+   243405,
+   1
+  ],
+  "kind": "fin",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 10,
+  "base_gain_check": 10,
+  "configs": [
+   "R^1 inf^1 reg^3"
+  ],
+  "delta_per_point": 14,
+  "gain": 10,
+  "geom_points": 6,
+  "h": [
+   523887,
+   571766,
+   832721,
+   18,
+   795766,
+   287043,
+   1
+  ],
+  "kind": "fin",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 13,
+  "base_gain_check": 13,
+  "configs": [
+   "25^2 R^2 reg^1"
+  ],
+  "delta_per_point": 18,
+  "gain": 13,
+  "geom_points": 1,
+  "h": [
+   340470,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 13,
+  "base_gain_check": 13,
+  "configs": [
+   "25^2 R^2 reg^1"
+  ],
+  "delta_per_point": 18,
+  "gain": 13,
+  "geom_points": 1,
+  "h": [
+   904389,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 13,
+  "base_gain_check": 13,
+  "configs": [
+   "25^2 R^2 reg^1"
+  ],
+  "delta_per_point": 18,
+  "gain": 13,
+  "geom_points": 2,
+  "h": [
+   923199,
+   755155,
+   1
+  ],
+  "kind": "binf",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 16,
+  "base_gain_check": 16,
+  "configs": [
+   "25^1 R^1 reg^3"
+  ],
+  "delta_per_point": 20,
+  "gain": 16,
+  "geom_points": 2,
+  "h": [
+   68287,
+   0,
+   1
+  ],
+  "kind": "binf",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 16,
+  "base_gain_check": 16,
+  "configs": [
+   "25^1 R^1 reg^3"
+  ],
+  "delta_per_point": 20,
+  "gain": 16,
+  "geom_points": 2,
+  "h": [
+   614643,
+   0,
+   1
+  ],
+  "kind": "binf",
+  "mu": 5,
+  "rule": null
+ },
+ {
+  "base_gain": 20,
+  "base_gain_check": 20,
+  "configs": [
+   "PQ^1 PQ^1 R^3",
+   "PQ^1(d2) R^3"
+  ],
+  "delta_per_point": 30,
+  "gain": 20,
+  "geom_points": 1,
+  "h": [
+   525740,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 20,
+  "base_gain_check": 20,
+  "configs": [
+   "PQ^1 PQ^1 R^3",
+   "PQ^1(d2) R^3"
+  ],
+  "delta_per_point": 30,
+  "gain": 20,
+  "geom_points": 1,
+  "h": [
+   975376,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 20,
+  "base_gain_check": 20,
+  "configs": [
+   "PQ^1 PQ^1 R^3"
+  ],
+  "delta_per_point": 30,
+  "gain": 20,
+  "geom_points": 2,
+  "h": [
+   650352,
+   341681,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 20,
+  "base_gain_check": 20,
+  "configs": [
+   "PQ^1 PQ^1 R^3"
+  ],
+  "delta_per_point": 30,
+  "gain": 20,
+  "geom_points": 2,
+  "h": [
+   894233,
+   650765,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 21,
+  "base_gain_check": 21,
+  "configs": [
+   "PQ^1 PQ^2 R^2"
+  ],
+  "delta_per_point": 30,
+  "gain": 21,
+  "geom_points": 2,
+  "h": [
+   313639,
+   44727,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 21,
+  "base_gain_check": 21,
+  "configs": [
+   "PQ^1 PQ^2 R^2"
+  ],
+  "delta_per_point": 30,
+  "gain": 21,
+  "geom_points": 2,
+  "h": [
+   487295,
+   483051,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 21,
+  "base_gain_check": 21,
+  "configs": [
+   "PQ^1 PQ^2 R^2"
+  ],
+  "delta_per_point": 30,
+  "gain": 21,
+  "geom_points": 2,
+  "h": [
+   802177,
+   579047,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 21,
+  "base_gain_check": 21,
+  "configs": [
+   "PQ^1 PQ^2 R^2"
+  ],
+  "delta_per_point": 30,
+  "gain": 21,
+  "geom_points": 2,
+  "h": [
+   697038,
+   814157,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 18,
+  "base_gain_check": 18,
+  "configs": [
+   "R^3 reg^2"
+  ],
+  "delta_per_point": 32,
+  "gain": 18,
+  "geom_points": 1,
+  "h": [
+   22500,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 18,
+  "base_gain_check": 18,
+  "configs": [
+   "R^3 reg^2"
+  ],
+  "delta_per_point": 32,
+  "gain": 18,
+  "geom_points": 1,
+  "h": [
+   896431,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 18,
+  "base_gain_check": 18,
+  "configs": [
+   "R^3 reg^2"
+  ],
+  "delta_per_point": 32,
+  "gain": 18,
+  "geom_points": 3,
+  "h": [
+   856608,
+   453969,
+   192220,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 18,
+  "base_gain_check": 18,
+  "configs": [
+   "R^3 reg^2"
+  ],
+  "delta_per_point": 32,
+  "gain": 18,
+  "geom_points": 7,
+  "h": [
+   924459,
+   685914,
+   37535,
+   186650,
+   279891,
+   46454,
+   258699,
+   1
+  ],
+  "kind": "fin",
+  "mu": 6,
+  "rule": null
+ },
+ {
+  "base_gain": 27,
+  "base_gain_check": 27,
+  "configs": [
+   "0^3 R^1 reg^1"
+  ],
+  "delta_per_point": 42,
+  "gain": 27,
+  "geom_points": 1,
+  "h": [
+   403959,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 27,
+  "base_gain_check": 27,
+  "configs": [
+   "0^3 R^1 reg^1"
+  ],
+  "delta_per_point": 42,
+  "gain": 27,
+  "geom_points": 1,
+  "h": [
+   596040,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 27,
+  "base_gain_check": 27,
+  "configs": [
+   "R^1 inf^3 reg^1"
+  ],
+  "delta_per_point": 42,
+  "gain": 27,
+  "geom_points": 2,
+  "h": [
+   745354,
+   316692,
+   1
+  ],
+  "kind": "fin",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 37,
+  "base_gain_check": 37,
+  "configs": [
+   "R^1 reg^4"
+  ],
+  "delta_per_point": 54,
+  "gain": 37,
+  "geom_points": 1,
+  "h": [
+   614699,
+   1
+  ],
+  "kind": "fin",
+  "mu": 9,
+  "rule": null
+ },
+ {
+  "base_gain": 37,
+  "base_gain_check": 37,
+  "configs": [
+   "R^1 reg^4"
+  ],
+  "delta_per_point": 54,
+  "gain": 37,
+  "geom_points": 2,
+  "h": [
+   432449,
+   686158,
+   1
+  ],
+  "kind": "fin",
+  "mu": 9,
+  "rule": null
+ },
+ {
+  "base_gain": 37,
+  "base_gain_check": 37,
+  "configs": [
+   "R^1 reg^4"
+  ],
+  "delta_per_point": 54,
+  "gain": 37,
+  "geom_points": 5,
+  "h": [
+   404404,
+   519852,
+   587308,
+   703549,
+   696370,
+   1
+  ],
+  "kind": "fin",
+  "mu": 9,
+  "rule": null
+ },
+ {
+  "base_gain": 37,
+  "base_gain_check": 37,
+  "configs": [
+   "PQ^1 PQ^3 R^1"
+  ],
+  "delta_per_point": 56,
+  "gain": 37,
+  "geom_points": 2,
+  "h": [
+   35165,
+   130060,
+   1
+  ],
+  "kind": "fin",
+  "mu": 8,
+  "rule": null
+ },
+ {
+  "base_gain": 37,
+  "base_gain_check": 37,
+  "configs": [
+   "PQ^1 PQ^3 R^1"
+  ],
+  "delta_per_point": 56,
+  "gain": 37,
+  "geom_points": 2,
+  "h": [
+   379003,
+   212203,
+   1
+  ],
+  "kind": "fin",
+  "mu": 8,
+  "rule": null
+ },
+ {
+  "base_gain": 50,
+  "base_gain_check": 50,
+  "configs": [
+   "25^1 R^1 reg^3",
+   "25^1 R^3 reg^1"
+  ],
+  "delta_per_point": 55,
+  "gain": 50,
+  "geom_points": 1,
+  "h": [
+   999998,
+   1
+  ],
+  "kind": "binf",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "25^3 R^1 reg^1"
+  ],
+  "delta_per_point": 63,
+  "gain": 48,
+  "geom_points": 1,
+  "h": [
+   226346,
+   1
+  ],
+  "kind": "binf",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "25^3 R^1 reg^1"
+  ],
+  "delta_per_point": 63,
+  "gain": 48,
+  "geom_points": 1,
+  "h": [
+   773663,
+   1
+  ],
+  "kind": "binf",
+  "mu": 7,
+  "rule": null
+ },
+ {
+  "base_gain": 45,
+  "base_gain_check": 45,
+  "configs": [
+   "PQ^2 PQ^2 R^1",
+   "PQ^2(d2) R^1"
+  ],
+  "delta_per_point": 61,
+  "gain": 45,
+  "geom_points": 1,
+  "h": [
+   818182,
+   1
+  ],
+  "kind": "fin",
+  "mu": 11,
+  "rule": null
+ },
+ {
+  "base_gain": 45,
+  "base_gain_check": 45,
+  "configs": [
+   "PQ^2 PQ^2 R^1",
+   "PQ^2(d2) R^1"
+  ],
+  "delta_per_point": 61,
+  "gain": 45,
+  "geom_points": 1,
+  "h": [
+   857149,
+   1
+  ],
+  "kind": "fin",
+  "mu": 11,
+  "rule": null
+ },
+ {
+  "base_gain": 6,
+  "base_gain_check": 6,
+  "configs": [
+   "0^2 PQ^1(d2) R^1"
+  ],
+  "delta_per_point": 9,
+  "gain": 6,
+  "geom_points": 1,
+  "h": [
+   5,
+   1
+  ],
+  "kind": "fin",
+  "mu": 4,
+  "rule": null
+ },
+ {
+  "base_gain": 50,
+  "base_gain_check": 50,
+  "configs": [
+   "25^1 R^1 reg^3",
+   "25^1 R^3 reg^1"
+  ],
+  "delta_per_point": 55,
+  "gain": 50,
+  "geom_points": 1,
+  "h": [
+   5,
+   1
+  ],
+  "kind": "binf",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "configs": [
+   "0^2 reg^1 reg^1 reg^1"
+  ],
+  "delta_per_point": 1,
+  "gain": 0,
+  "geom_points": 1,
+  "h": [
+   0,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": null
+ },
+ {
+  "base_gain": 26,
+  "base_gain_check": 26,
+  "configs": [
+   "0^3 reg^1 reg^1"
+  ],
+  "delta_per_point": 40,
+  "gain": 26,
+  "geom_points": 1,
+  "h": [
+   0,
+   1
+  ],
+  "kind": "fin",
+  "mu": 8,
+  "rule": null
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "configs": [
+   "0^2 reg^1 reg^1 reg^1"
+  ],
+  "delta_per_point": 1,
+  "gain": 0,
+  "geom_points": 2,
+  "h": [
+   0,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": null
+ },
+ {
+  "base_gain": 0,
+  "base_gain_check": 0,
+  "configs": [
+   "0^2 reg^1 reg^1(d2)"
+  ],
+  "delta_per_point": 1,
+  "gain": 0,
+  "geom_points": 26,
+  "h": [
+   0,
+   1
+  ],
+  "kind": "fin",
+  "mu": 2,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "R^2 reg^3"
+  ],
+  "delta_per_point": 67,
+  "gain": 48,
+  "geom_points": 1,
+  "h": [
+   618079,
+   1
+  ],
+  "kind": "fin",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "R^2 reg^3"
+  ],
+  "delta_per_point": 67,
+  "gain": 48,
+  "geom_points": 1,
+  "h": [
+   651478,
+   1
+  ],
+  "kind": "fin",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "R^2 reg^3"
+  ],
+  "delta_per_point": 67,
+  "gain": 48,
+  "geom_points": 3,
+  "h": [
+   67506,
+   339471,
+   396981,
+   1
+  ],
+  "kind": "fin",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 48,
+  "base_gain_check": 48,
+  "configs": [
+   "R^2 reg^3"
+  ],
+  "delta_per_point": 67,
+  "gain": 48,
+  "geom_points": 7,
+  "h": [
+   124976,
+   177606,
+   975775,
+   594680,
+   914363,
+   794501,
+   907554,
+   1
+  ],
+  "kind": "fin",
+  "mu": 10,
+  "rule": null
+ },
+ {
+  "base_gain": 75,
+  "base_gain_check": 75,
+  "configs": [
+   "R^4 reg^1"
+  ],
+  "delta_per_point": 110,
+  "gain": 75,
+  "geom_points": 1,
+  "h": [
+   858355,
+   1
+  ],
+  "kind": "fin",
+  "mu": 11,
+  "rule": null
+ },
+ {
+  "base_gain": 75,
+  "base_gain_check": 75,
+  "configs": [
+   "R^4 reg^1"
+  ],
+  "delta_per_point": 110,
+  "gain": 75,
+  "geom_points": 2,
+  "h": [
+   784023,
+   808995,
+   1
+  ],
+  "kind": "fin",
+  "mu": 11,
+  "rule": null
+ },
+ {
+  "base_gain": 75,
+  "base_gain_check": 75,
+  "configs": [
+   "R^4 reg^1"
+  ],
+  "delta_per_point": 110,
+  "gain": 75,
+  "geom_points": 5,
+  "h": [
+   206020,
+   493889,
+   120926,
+   167834,
+   599421,
+   1
+  ],
+  "kind": "fin",
+  "mu": 11,
+  "rule": null
+ }
+]

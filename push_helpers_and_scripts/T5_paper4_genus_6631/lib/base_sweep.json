@@ -1,0 +1,5171 @@
+[
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 1,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 1,
+  "delta": 1,
+  "h": [
+   312872,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 3,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   999978,
+   8,
+   1
+  ],
+  "in_D14": true,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   724326,
+   818983,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 3,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   999978,
+   999995,
+   1
+  ],
+  "in_D14": true,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 8,
+    "geom_points": 8,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 8,
+  "delta": 8,
+  "h": [
+   115063,
+   701499,
+   900905,
+   757396,
+   406885,
+   104222,
+   980827,
+   232182,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 18,
+    "geom_points": 18,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 18,
+  "delta": 18,
+  "h": [
+   587576,
+   667508,
+   898382,
+   274985,
+   846627,
+   309045,
+   686842,
+   331365,
+   865728,
+   997997,
+   447454,
+   309131,
+   636296,
+   374618,
+   151610,
+   341532,
+   319356,
+   998290,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 2
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   80890,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 3
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   146063,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 3
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   425395,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 3
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 2,
+  "h": [
+   839105,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 3
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   3,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   19636,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   119324,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     451784,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   137774,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   214009,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   277841,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   333326,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   354503,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   645500,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   666677,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   709505,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 1,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 1,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   980367,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   1000000,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 4,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 4,
+  "h": [
+   75,
+   4,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 4,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 4,
+  "h": [
+   666677,
+   666670,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 4,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 2,
+  "delta": 4,
+  "h": [
+   124279,
+   821534,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 3,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 3,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 6,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 3,
+  "delta": 6,
+  "h": [
+   78093,
+   916068,
+   2724,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 1,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 12,
+    "geom_points": 6,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 1
+   }
+  ],
+  "deg_P": 6,
+  "delta": 12,
+  "h": [
+   74414,
+   795721,
+   390680,
+   228116,
+   434301,
+   950076,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 4
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 1,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   68347,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 5
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 1,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 2,
+  "h": [
+   344104,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 5
+ },
+ {
+  "base_gain": 4,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 4,
+    "branches": [
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 4,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 1,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 2,
+  "delta": 4,
+  "h": [
+   65548,
+   653944,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 5
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     855452,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 4,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 1,
+  "delta": 4,
+  "h": [
+   32451,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 8,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 2,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 8,
+  "h": [
+   223666,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 8,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 2,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 8,
+  "h": [
+   348400,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 16,
+    "geom_points": 4,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 4,
+  "delta": 16,
+  "h": [
+   614305,
+   885415,
+   745219,
+   380963,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 36,
+    "geom_points": 9,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 9,
+  "delta": 36,
+  "h": [
+   839176,
+   887088,
+   986753,
+   201590,
+   978579,
+   417298,
+   133272,
+   658011,
+   601601,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 116,
+    "geom_points": 29,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 29,
+  "delta": 116,
+  "h": [
+   496927,
+   230444,
+   68486,
+   542101,
+   169504,
+   781422,
+   624702,
+   916407,
+   375663,
+   834534,
+   958765,
+   47477,
+   36884,
+   226927,
+   25690,
+   848829,
+   646365,
+   468780,
+   415221,
+   362843,
+   930425,
+   983446,
+   505884,
+   520769,
+   263494,
+   974552,
+   44155,
+   711478,
+   521991,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 0,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 4,
+    "delta_total": 144,
+    "geom_points": 36,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 36,
+  "delta": 144,
+  "h": [
+   450185,
+   34216,
+   942793,
+   983097,
+   987367,
+   524159,
+   93429,
+   974638,
+   945196,
+   439227,
+   498146,
+   107554,
+   394251,
+   150105,
+   765445,
+   188325,
+   638994,
+   642634,
+   53316,
+   955456,
+   674846,
+   322574,
+   152213,
+   72286,
+   223292,
+   980252,
+   266462,
+   504448,
+   420410,
+   78196,
+   12527,
+   898784,
+   787886,
+   362042,
+   430548,
+   599584,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 8
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   15,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   333336,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   666667,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   999988,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      3
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   63689,
+   7847,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   352979,
+   117668,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      1,
+      3
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   454537,
+   275373,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   90898,
+   636361,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   142854,
+   714295,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 6
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   365870,
+   878038,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 24,
+    "geom_points": 4,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 4,
+  "delta": 24,
+  "h": [
+   68209,
+   882706,
+   972104,
+   44692,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 24,
+    "geom_points": 4,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 4,
+  "delta": 24,
+  "h": [
+   943293,
+   797709,
+   973907,
+   88092,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 12,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 12,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 24,
+    "geom_points": 4,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 4,
+  "delta": 24,
+  "h": [
+   583674,
+   583049,
+   376648,
+   296679,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 12
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": [
+     713108,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 2,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   435375,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 4,
+  "centres": [
+   {
+    "base_gain_per_point": 4,
+    "base_gain_total": 4,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 3,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   452414,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 4,
+  "centres": [
+   {
+    "base_gain_per_point": 4,
+    "base_gain_total": 4,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 3,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   496351,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": [
+     870235,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 2,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   700991,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 2,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": [
+     76883,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 6,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 2,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 1,
+  "delta": 6,
+  "h": [
+   922843,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 4,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 4,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 2,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   951589,
+   166120,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 8,
+  "centres": [
+   {
+    "base_gain_per_point": 4,
+    "base_gain_total": 8,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 12,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 3,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 12,
+  "h": [
+   595306,
+   304760,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 6,
+    "delta_total": 18,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 3,
+    "pole_t": 2,
+    "pole_tau": 2
+   }
+  ],
+  "deg_P": 3,
+  "delta": 18,
+  "h": [
+   167575,
+   772450,
+   311106,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 14
+ },
+ {
+  "base_gain": 3,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 3,
+    "branches": [
+     [
+      2,
+      2
+     ]
+    ],
+    "centre": [
+     713108,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 8,
+    "delta_total": 8,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 1,
+  "delta": 8,
+  "h": [
+   270582,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 3,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 3,
+    "branches": [
+     [
+      2,
+      2
+     ]
+    ],
+    "centre": [
+     870235,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 8,
+    "delta_total": 8,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 1,
+  "delta": 8,
+  "h": [
+   485342,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 3,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 3,
+    "branches": [
+     [
+      2,
+      2
+     ]
+    ],
+    "centre": [
+     76883,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 8,
+    "delta_total": 8,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 1,
+  "delta": 8,
+  "h": [
+   893470,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   25,
+   76933,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 8,
+    "delta_total": 16,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 2,
+  "delta": 16,
+  "h": [
+   662422,
+   254575,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   685395,
+   263889,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   827593,
+   379315,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   358494,
+   433963,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   768437,
+   696602,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 14,
+  "centres": [
+   {
+    "base_gain_per_point": 7,
+    "base_gain_total": 14,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 18,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 3,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 18,
+  "h": [
+   25,
+   923070,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 9,
+  "centres": [
+   {
+    "base_gain_per_point": 3,
+    "base_gain_total": 9,
+    "branches": [
+     [
+      2,
+      2
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 8,
+    "delta_total": 24,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 0,
+    "pole_tau": 3
+   }
+  ],
+  "deg_P": 3,
+  "delta": 24,
+  "h": [
+   131289,
+   10849,
+   62755,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 18
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 2,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 9,
+  "h": [
+   7,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 19
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     833340,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 1,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 9,
+  "h": [
+   58834,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 19
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     166663,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 1,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 9,
+  "h": [
+   439019,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 19
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 2,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 9,
+  "h": [
+   999992,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 19
+ },
+ {
+  "base_gain": 6,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     833336,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 1,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 9,
+  "h": [
+   1000002,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 19
+ },
+ {
+  "base_gain": 9,
+  "centres": [
+   {
+    "base_gain_per_point": 9,
+    "base_gain_total": 9,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 12,
+    "delta_total": 12,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 6,
+    "pole_tau": 7
+   }
+  ],
+  "deg_P": 1,
+  "delta": 12,
+  "h": [
+   227491,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 24
+ },
+ {
+  "base_gain": 9,
+  "centres": [
+   {
+    "base_gain_per_point": 9,
+    "base_gain_total": 9,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 12,
+    "delta_total": 12,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 6,
+    "pole_tau": 7
+   }
+  ],
+  "deg_P": 1,
+  "delta": 12,
+  "h": [
+   396074,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 24
+ },
+ {
+  "base_gain": 9,
+  "centres": [
+   {
+    "base_gain_per_point": 9,
+    "base_gain_total": 9,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 12,
+    "delta_total": 12,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 6,
+    "pole_tau": 7
+   }
+  ],
+  "deg_P": 1,
+  "delta": 12,
+  "h": [
+   603929,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 24
+ },
+ {
+  "base_gain": 9,
+  "centres": [
+   {
+    "base_gain_per_point": 9,
+    "base_gain_total": 9,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 12,
+    "delta_total": 12,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 3,
+    "pole_t": 6,
+    "pole_tau": 7
+   }
+  ],
+  "deg_P": 1,
+  "delta": 12,
+  "h": [
+   772512,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 24
+ },
+ {
+  "base_gain": 10,
+  "centres": [
+   {
+    "base_gain_per_point": 10,
+    "base_gain_total": 10,
+    "branches": [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     451784,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 14,
+    "delta_total": 14,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 5,
+    "pole_t": 4,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 1,
+  "delta": 14,
+  "h": [
+   375028,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 30
+ },
+ {
+  "base_gain": 20,
+  "centres": [
+   {
+    "base_gain_per_point": 10,
+    "base_gain_total": 20,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 14,
+    "delta_total": 28,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 5,
+    "pole_t": 4,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 2,
+  "delta": 28,
+  "h": [
+   738540,
+   81584,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 30
+ },
+ {
+  "base_gain": 30,
+  "centres": [
+   {
+    "base_gain_per_point": 10,
+    "base_gain_total": 30,
+    "branches": [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 14,
+    "delta_total": 42,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 5,
+    "pole_t": 4,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 3,
+  "delta": 42,
+  "h": [
+   170840,
+   614667,
+   243405,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 30
+ },
+ {
+  "base_gain": 60,
+  "centres": [
+   {
+    "base_gain_per_point": 10,
+    "base_gain_total": 60,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 14,
+    "delta_total": 84,
+    "geom_points": 6,
+    "kind": "fin",
+    "mu": 5,
+    "pole_t": 4,
+    "pole_tau": 5
+   }
+  ],
+  "deg_P": 6,
+  "delta": 84,
+  "h": [
+   523887,
+   571766,
+   832721,
+   18,
+   795766,
+   287043,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 30
+ },
+ {
+  "base_gain": 13,
+  "centres": [
+   {
+    "base_gain_per_point": 13,
+    "base_gain_total": 13,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 18,
+    "delta_total": 18,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 8,
+    "pole_tau": 8
+   }
+  ],
+  "deg_P": 1,
+  "delta": 18,
+  "h": [
+   340470,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 38
+ },
+ {
+  "base_gain": 13,
+  "centres": [
+   {
+    "base_gain_per_point": 13,
+    "base_gain_total": 13,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 18,
+    "delta_total": 18,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 8,
+    "pole_tau": 8
+   }
+  ],
+  "deg_P": 1,
+  "delta": 18,
+  "h": [
+   904389,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 38
+ },
+ {
+  "base_gain": 26,
+  "centres": [
+   {
+    "base_gain_per_point": 13,
+    "base_gain_total": 26,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 18,
+    "delta_total": 36,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 4,
+    "pole_t": 8,
+    "pole_tau": 8
+   }
+  ],
+  "deg_P": 2,
+  "delta": 36,
+  "h": [
+   923199,
+   755155,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 38
+ },
+ {
+  "base_gain": 32,
+  "centres": [
+   {
+    "base_gain_per_point": 16,
+    "base_gain_total": 32,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 20,
+    "delta_total": 40,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 5,
+    "pole_t": 7,
+    "pole_tau": 8
+   }
+  ],
+  "deg_P": 2,
+  "delta": 40,
+  "h": [
+   68287,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 42
+ },
+ {
+  "base_gain": 32,
+  "centres": [
+   {
+    "base_gain_per_point": 16,
+    "base_gain_total": 32,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 20,
+    "delta_total": 40,
+    "geom_points": 2,
+    "kind": "binf",
+    "mu": 5,
+    "pole_t": 7,
+    "pole_tau": 8
+   }
+  ],
+  "deg_P": 2,
+  "delta": 40,
+  "h": [
+   614643,
+   0,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 42
+ },
+ {
+  "base_gain": 20,
+  "centres": [
+   {
+    "base_gain_per_point": 20,
+    "base_gain_total": 20,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     103377,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 30,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 4,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 1,
+  "delta": 30,
+  "h": [
+   525740,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 61
+ },
+ {
+  "base_gain": 20,
+  "centres": [
+   {
+    "base_gain_per_point": 20,
+    "base_gain_total": 20,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     898472,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 30,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 4,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 1,
+  "delta": 30,
+  "h": [
+   975376,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 61
+ },
+ {
+  "base_gain": 40,
+  "centres": [
+   {
+    "base_gain_per_point": 20,
+    "base_gain_total": 40,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 4,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   650352,
+   341681,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 61
+ },
+ {
+  "base_gain": 40,
+  "centres": [
+   {
+    "base_gain_per_point": 20,
+    "base_gain_total": 40,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 4,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   894233,
+   650765,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 61
+ },
+ {
+  "base_gain": 42,
+  "centres": [
+   {
+    "base_gain_per_point": 21,
+    "base_gain_total": 42,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 6,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   313639,
+   44727,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 63
+ },
+ {
+  "base_gain": 42,
+  "centres": [
+   {
+    "base_gain_per_point": 21,
+    "base_gain_total": 42,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 6,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   487295,
+   483051,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 63
+ },
+ {
+  "base_gain": 42,
+  "centres": [
+   {
+    "base_gain_per_point": 21,
+    "base_gain_total": 42,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 6,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   802177,
+   579047,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 63
+ },
+ {
+  "base_gain": 42,
+  "centres": [
+   {
+    "base_gain_per_point": 21,
+    "base_gain_total": 42,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 30,
+    "delta_total": 60,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 6,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 2,
+  "delta": 60,
+  "h": [
+   697038,
+   814157,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 63
+ },
+ {
+  "base_gain": 18,
+  "centres": [
+   {
+    "base_gain_per_point": 18,
+    "base_gain_total": 18,
+    "branches": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": [
+     374465,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 32,
+    "delta_total": 32,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 8,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 1,
+  "delta": 32,
+  "h": [
+   22500,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 68
+ },
+ {
+  "base_gain": 18,
+  "centres": [
+   {
+    "base_gain_per_point": 18,
+    "base_gain_total": 18,
+    "branches": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": [
+     177524,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 32,
+    "delta_total": 32,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 8,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 1,
+  "delta": 32,
+  "h": [
+   896431,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 68
+ },
+ {
+  "base_gain": 54,
+  "centres": [
+   {
+    "base_gain_per_point": 18,
+    "base_gain_total": 54,
+    "branches": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 32,
+    "delta_total": 96,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 8,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 3,
+  "delta": 96,
+  "h": [
+   856608,
+   453969,
+   192220,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 68
+ },
+ {
+  "base_gain": 126,
+  "centres": [
+   {
+    "base_gain_per_point": 18,
+    "base_gain_total": 126,
+    "branches": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 32,
+    "delta_total": 224,
+    "geom_points": 7,
+    "kind": "fin",
+    "mu": 6,
+    "pole_t": 8,
+    "pole_tau": 9
+   }
+  ],
+  "deg_P": 7,
+  "delta": 224,
+  "h": [
+   924459,
+   685914,
+   37535,
+   186650,
+   279891,
+   46454,
+   258699,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 68
+ },
+ {
+  "base_gain": 27,
+  "centres": [
+   {
+    "base_gain_per_point": 27,
+    "base_gain_total": 27,
+    "branches": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     357144,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 42,
+    "delta_total": 42,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 9,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 1,
+  "delta": 42,
+  "h": [
+   403959,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 84
+ },
+ {
+  "base_gain": 27,
+  "centres": [
+   {
+    "base_gain_per_point": 27,
+    "base_gain_total": 27,
+    "branches": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     357144,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 42,
+    "delta_total": 42,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 9,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 1,
+  "delta": 42,
+  "h": [
+   596040,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 84
+ },
+ {
+  "base_gain": 54,
+  "centres": [
+   {
+    "base_gain_per_point": 27,
+    "base_gain_total": 54,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 42,
+    "delta_total": 84,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 7,
+    "pole_t": 9,
+    "pole_tau": 11
+   }
+  ],
+  "deg_P": 2,
+  "delta": 84,
+  "h": [
+   745354,
+   316692,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 84
+ },
+ {
+  "base_gain": 37,
+  "centres": [
+   {
+    "base_gain_per_point": 37,
+    "base_gain_total": 37,
+    "branches": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     240097,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 54,
+    "delta_total": 54,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 9,
+    "pole_t": 11,
+    "pole_tau": 12
+   }
+  ],
+  "deg_P": 1,
+  "delta": 54,
+  "h": [
+   614699,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 111
+ },
+ {
+  "base_gain": 74,
+  "centres": [
+   {
+    "base_gain_per_point": 37,
+    "base_gain_total": 74,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 54,
+    "delta_total": 108,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 9,
+    "pole_t": 11,
+    "pole_tau": 12
+   }
+  ],
+  "deg_P": 2,
+  "delta": 108,
+  "h": [
+   432449,
+   686158,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 111
+ },
+ {
+  "base_gain": 185,
+  "centres": [
+   {
+    "base_gain_per_point": 37,
+    "base_gain_total": 185,
+    "branches": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 54,
+    "delta_total": 270,
+    "geom_points": 5,
+    "kind": "fin",
+    "mu": 9,
+    "pole_t": 11,
+    "pole_tau": 12
+   }
+  ],
+  "deg_P": 5,
+  "delta": 270,
+  "h": [
+   404404,
+   519852,
+   587308,
+   703549,
+   696370,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 111
+ },
+ {
+  "base_gain": 74,
+  "centres": [
+   {
+    "base_gain_per_point": 37,
+    "base_gain_total": 74,
+    "branches": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 56,
+    "delta_total": 112,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 8,
+    "pole_t": 11,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 2,
+  "delta": 112,
+  "h": [
+   35165,
+   130060,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 112
+ },
+ {
+  "base_gain": 74,
+  "centres": [
+   {
+    "base_gain_per_point": 37,
+    "base_gain_total": 74,
+    "branches": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 56,
+    "delta_total": 112,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 8,
+    "pole_t": 11,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 2,
+  "delta": 112,
+  "h": [
+   379003,
+   212203,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 112
+ },
+ {
+  "base_gain": 50,
+  "centres": [
+   {
+    "base_gain_per_point": 50,
+    "base_gain_total": 50,
+    "branches": [
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 55,
+    "delta_total": 55,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 1,
+  "delta": 55,
+  "h": [
+   999998,
+   1
+  ],
+  "in_D14": true,
+  "m_disc": 115
+ },
+ {
+  "base_gain": 48,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 48,
+    "branches": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 63,
+    "delta_total": 63,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 7,
+    "pole_t": 16,
+    "pole_tau": 17
+   }
+  ],
+  "deg_P": 1,
+  "delta": 63,
+  "h": [
+   226346,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 126
+ },
+ {
+  "base_gain": 48,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 48,
+    "branches": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 63,
+    "delta_total": 63,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 7,
+    "pole_t": 16,
+    "pole_tau": 17
+   }
+  ],
+  "deg_P": 1,
+  "delta": 63,
+  "h": [
+   773663,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 126
+ },
+ {
+  "base_gain": 47,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   },
+   {
+    "base_gain_per_point": 45,
+    "base_gain_total": 45,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     62500,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 61,
+    "delta_total": 61,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 11,
+    "pole_t": 10,
+    "pole_tau": 12
+   }
+  ],
+  "deg_P": 1,
+  "delta": 63,
+  "h": [
+   818182,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 126
+ },
+ {
+  "base_gain": 47,
+  "centres": [
+   {
+    "base_gain_per_point": 2,
+    "base_gain_total": 2,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     500001,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 2,
+    "delta_total": 2,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 2
+   },
+   {
+    "base_gain_per_point": 45,
+    "base_gain_total": 45,
+    "branches": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     900003,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 61,
+    "delta_total": 61,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 11,
+    "pole_t": 10,
+    "pole_tau": 12
+   }
+  ],
+  "deg_P": 1,
+  "delta": 63,
+  "h": [
+   857149,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 126
+ },
+ {
+  "base_gain": 56,
+  "centres": [
+   {
+    "base_gain_per_point": 6,
+    "base_gain_total": 6,
+    "branches": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     166667,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 9,
+    "delta_total": 9,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 4,
+    "pole_t": 1,
+    "pole_tau": 5
+   },
+   {
+    "base_gain_per_point": 50,
+    "base_gain_total": 50,
+    "branches": [
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "binf",
+    "d_res": 1,
+    "delta_per_point": 55,
+    "delta_total": 55,
+    "geom_points": 1,
+    "kind": "binf",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 1,
+  "delta": 64,
+  "h": [
+   5,
+   1
+  ],
+  "in_D14": true,
+  "m_disc": 134
+ },
+ {
+  "base_gain": 26,
+  "centres": [
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     772380,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 1,
+    "delta_total": 1,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   },
+   {
+    "base_gain_per_point": 26,
+    "base_gain_total": 26,
+    "branches": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     357144,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 40,
+    "delta_total": 40,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 8,
+    "pole_t": 5,
+    "pole_tau": 9
+   },
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     8206,
+     763774,
+     1
+    ],
+    "d_res": 2,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   },
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     792916,
+     210307,
+     130145,
+     131074,
+     362977,
+     945699,
+     718630,
+     655156,
+     875791,
+     235134,
+     216188,
+     435190,
+     796417,
+     867891,
+     582137,
+     257942,
+     306327,
+     877725,
+     519885,
+     232595,
+     820987,
+     8922,
+     49918,
+     912368,
+     389110,
+     881935,
+     1
+    ],
+    "d_res": 26,
+    "delta_per_point": 1,
+    "delta_total": 26,
+    "geom_points": 26,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 1,
+  "delta": 69,
+  "h": [
+   0,
+   1
+  ],
+  "in_D14": true,
+  "m_disc": 138
+ },
+ {
+  "base_gain": 48,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 48,
+    "branches": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": [
+     177524,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 67,
+    "delta_total": 67,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 1,
+  "delta": 67,
+  "h": [
+   618079,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 141
+ },
+ {
+  "base_gain": 48,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 48,
+    "branches": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": [
+     374465,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 67,
+    "delta_total": 67,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 1,
+  "delta": 67,
+  "h": [
+   651478,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 141
+ },
+ {
+  "base_gain": 144,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 144,
+    "branches": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 67,
+    "delta_total": 201,
+    "geom_points": 3,
+    "kind": "fin",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 3,
+  "delta": 201,
+  "h": [
+   67506,
+   339471,
+   396981,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 141
+ },
+ {
+  "base_gain": 336,
+  "centres": [
+   {
+    "base_gain_per_point": 48,
+    "base_gain_total": 336,
+    "branches": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 67,
+    "delta_total": 469,
+    "geom_points": 7,
+    "kind": "fin",
+    "mu": 10,
+    "pole_t": 12,
+    "pole_tau": 13
+   }
+  ],
+  "deg_P": 7,
+  "delta": 469,
+  "h": [
+   124976,
+   177606,
+   975775,
+   594680,
+   914363,
+   794501,
+   907554,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 141
+ },
+ {
+  "base_gain": 75,
+  "centres": [
+   {
+    "base_gain_per_point": 75,
+    "base_gain_total": 75,
+    "branches": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     240097,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 110,
+    "delta_total": 110,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 11,
+    "pole_t": 17,
+    "pole_tau": 19
+   }
+  ],
+  "deg_P": 1,
+  "delta": 110,
+  "h": [
+   858355,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 220
+ },
+ {
+  "base_gain": 150,
+  "centres": [
+   {
+    "base_gain_per_point": 75,
+    "base_gain_total": 150,
+    "branches": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 110,
+    "delta_total": 220,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 11,
+    "pole_t": 17,
+    "pole_tau": 19
+   }
+  ],
+  "deg_P": 2,
+  "delta": 220,
+  "h": [
+   784023,
+   808995,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 220
+ },
+ {
+  "base_gain": 375,
+  "centres": [
+   {
+    "base_gain_per_point": 75,
+    "base_gain_total": 375,
+    "branches": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": "fin",
+    "d_res": 1,
+    "delta_per_point": 110,
+    "delta_total": 550,
+    "geom_points": 5,
+    "kind": "fin",
+    "mu": 11,
+    "pole_t": 17,
+    "pole_tau": 19
+   }
+  ],
+  "deg_P": 5,
+  "delta": 550,
+  "h": [
+   206020,
+   493889,
+   120926,
+   167834,
+   599421,
+   1
+  ],
+  "in_D14": false,
+  "m_disc": 220
+ },
+ {
+  "base_gain": 26,
+  "centres": [
+   {
+    "base_gain_per_point": 26,
+    "base_gain_total": 26,
+    "branches": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     214331,
+     1
+    ],
+    "d_res": 1,
+    "delta_per_point": 40,
+    "delta_total": 40,
+    "geom_points": 1,
+    "kind": "fin",
+    "mu": 8,
+    "pole_t": 5,
+    "pole_tau": 9
+   },
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     962822,
+     19677,
+     1
+    ],
+    "d_res": 2,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   },
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "centre": [
+     369416,
+     869259,
+     1
+    ],
+    "d_res": 2,
+    "delta_per_point": 1,
+    "delta_total": 2,
+    "geom_points": 2,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   },
+   {
+    "base_gain_per_point": 0,
+    "base_gain_total": 0,
+    "branches": [
+     [
+      1,
+      2
+     ]
+    ],
+    "centre": [
+     250604,
+     641396,
+     862528,
+     977795,
+     226557,
+     972028,
+     905888,
+     844952,
+     577283,
+     999208,
+     351627,
+     834113,
+     173081,
+     307578,
+     249509,
+     311648,
+     632958,
+     292488,
+     101391,
+     554425,
+     759695,
+     139296,
+     737684,
+     817788,
+     530915,
+     1
+    ],
+    "d_res": 25,
+    "delta_per_point": 1,
+    "delta_total": 25,
+    "geom_points": 25,
+    "kind": "fin",
+    "mu": 2,
+    "pole_t": 0,
+    "pole_tau": 0
+   }
+  ],
+  "deg_P": 1,
+  "delta": 69,
+  "h": null,
+  "in_D14": true,
+  "m_disc": 138
+ }
+]

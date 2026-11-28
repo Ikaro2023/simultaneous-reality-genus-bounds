@@ -1,0 +1,79 @@
+{
+  "L3_verification": {
+    "A_prime_over_A": "-1/(2*z) + 1/(25 - z)",
+    "L3_expansion": "1/(12*rho) + d/c^2 - a0/c + O(rho)",
+    "matches_Paper4_kR_N_over_D": true
+  },
+  "exact_pole_decomposition_verified": true,
+  "ferrari_weighted_homogeneity_verified": true,
+  "places": {
+    "P=0": [
+      {
+        "eps_diff": "-73/30000000 - 161*I/30000000",
+        "eps_diff_is_p_unit": true,
+        "eps_diff_norm": "1/28800000000",
+        "eps_p1": "41/6000000 - 19*I/3000000",
+        "eps_p2": "139/15000000 - 29*I/30000000",
+        "kappa": "61824 + 28032*I",
+        "kappa_norm": "4608000000",
+        "opp_poles": [
+          "3 - 4*I",
+          "3 + 4*I"
+        ],
+        "rho": "-3 - 4*I"
+      },
+      {
+        "eps_diff": "73/30000000 - 161*I/30000000",
+        "eps_diff_is_p_unit": true,
+        "eps_diff_norm": "1/28800000000",
+        "eps_p1": "139/15000000 + 29*I/30000000",
+        "eps_p2": "41/6000000 + 19*I/3000000",
+        "kappa": "61824 - 28032*I",
+        "kappa_norm": "4608000000",
+        "opp_poles": [
+          "3 - 4*I",
+          "3 + 4*I"
+        ],
+        "rho": "-3 + 4*I"
+      }
+    ],
+    "Q=0": [
+      {
+        "eps_diff": "29/60000000 - 139*I/30000000",
+        "eps_diff_is_p_unit": true,
+        "eps_diff_norm": "1/46080000000",
+        "eps_p1": "863/120000000 - 191*I/120000000",
+        "eps_p2": "161/24000000 + 73*I/24000000",
+        "kappa": "53376 - 5568*I",
+        "kappa_norm": "2880000000",
+        "opp_poles": [
+          "-3 - 4*I",
+          "-3 + 4*I"
+        ],
+        "rho": "3 - 4*I"
+      },
+      {
+        "eps_diff": "-29/60000000 - 139*I/30000000",
+        "eps_diff_is_p_unit": true,
+        "eps_diff_norm": "1/46080000000",
+        "eps_p1": "161/24000000 - 73*I/24000000",
+        "eps_p2": "863/120000000 + 191*I/120000000",
+        "kappa": "53376 + 5568*I",
+        "kappa_norm": "2880000000",
+        "opp_poles": [
+          "-3 - 4*I",
+          "-3 + 4*I"
+        ],
+        "rho": "3 + 4*I"
+      }
+    ]
+  },
+  "prime": 1000003,
+  "script_sha256": "3192f03091a89e12ee5232e897bfcc6e3790f399b4103eeb16d6171d6fa558ad",
+  "theorem": "Theorem PQ-All: V/pi, tau_sigma/pi integral at all finite centers with b_bar != -2; V/(b*pi), tau_sigma/(b*pi) integral at all b = inf centers",
+  "unique_finite_exception": {
+    "V_bar": -1,
+    "b_bar": -2,
+    "o_bar": -1
+  }
+}

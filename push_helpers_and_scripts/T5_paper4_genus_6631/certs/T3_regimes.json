@@ -1,0 +1,2133 @@
+{
+ "centres": [
+  {
+   "branch_sample": [
+    {
+     "R0_pairing_constraint": {
+      "sbar == -1": true,
+      "tbar == 0": false,
+      "tbar == sbar == -1": true
+     },
+     "regime": "R0: v(vs) = 0",
+     "sbar": "1000002",
+     "tbar": "1000002",
+     "vs_bar": "1000002"
+    },
+    {
+     "R0_pairing_constraint": {
+      "sbar == -1": true,
+      "tbar == 0": false,
+      "tbar == sbar == -1": true
+     },
+     "regime": "R0: v(vs) = 0",
+     "sbar": "1000002",
+     "tbar": "1000002",
+     "vs_bar": "1000002"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + 2|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 0,
+   "regimes": [
+    "R0: v(vs) = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "709044*z + 86923",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "709044*z + 86923",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (290959*z + 913080)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "458491*z + 730916",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "458491*z + 730916",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (541512*z + 269087)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "878751*z + 280874",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (121252*z + 719129)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "865713*z + 597129",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (134290*z + 402874)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "541512*z + 979979",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "541512*z + 979979",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (458491*z + 20024)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "290959*z + 832674",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "290959*z + 832674",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (709044*z + 167329)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "134290*z + 402866",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (865713*z + 597137)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "121252*z + 8383",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (878751*z + 991620)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "833340",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "833340",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + 166663|mu4|d2",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "833336",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "833336",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + 166667|mu4|d2",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "949522*z + 88943",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "949522*z + 88943",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (50481*z + 911060)|mu4|d1",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  0^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  0^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "540867*z + 805291",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  0^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "540867*z + 805291",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (459136*z + 194712)|mu4|d1",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "459136*z + 560098",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "459136*z + 560098",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (540867*z + 439905)|mu6|d2",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "452383*z + 613492",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 6,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (547620*z + 386511)|mu6|d6",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 1,
+   "open_per_point": 5,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "451500*z + 858922",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 6,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (548503*z + 141081)|mu6|d6",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 1,
+   "open_per_point": 5,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "50481*z + 391829",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "50481*z + 391829",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (949522*z + 608174)|mu6|d2",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^2"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "548503*z + 149928",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "548503*z + 149928",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "548503*z + 149928",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 19,
+   "delta_per_point": 36,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (451500*z + 850075)|mu9|d36",
+   "kind": "fin",
+   "mu": 9,
+   "num_branches": 3,
+   "open_per_point": 17,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^2"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "547620*z + 899203",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "547620*z + 899203",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "547620*z + 899203",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 19,
+   "delta_per_point": 36,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (452383*z + 100800)|mu9|d36",
+   "kind": "fin",
+   "mu": 9,
+   "num_branches": 3,
+   "open_per_point": 17,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "101531",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "101531",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "101531",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + 898472|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "931043*z + 315290",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "931043*z + 315290",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "931043*z + 315290",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (68960*z + 684713)|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "68960*z + 729050",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "68960*z + 729050",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "68960*z + 729050",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (931043*z + 270953)|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  rho^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "420038*z + 686583",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "420038*z + 686583",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "420038*z + 686583",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "420038*z + 686583",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "420038*z + 686583",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "534423*z^13 + 229471*z^12 + 679367*z^11 + 991317*z^10 + 908266*z^9 + 298700*z^8 + 527993*z^7 + 128191*z^6 + 360222*z^5 + 75400*z^4 + 334405*z^3 + 61823*z^2 + 15725*z + 438927",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 30,
+   "delta_per_point": 66,
+   "distinct_tbar_count": 2,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (579965*z + 313420)|mu12|d66",
+   "kind": "fin",
+   "mu": 12,
+   "num_branches": 6,
+   "open_per_point": 36,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "465580*z^13 + 770532*z^12 + 320636*z^11 + 8686*z^10 + 91737*z^9 + 701303*z^8 + 472010*z^7 + 871812*z^6 + 639781*z^5 + 924603*z^4 + 665598*z^3 + 938180*z^2 + 984278*z + 414017",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 30,
+   "delta_per_point": 63,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + (420038*z + 833642)|mu21|d63",
+   "kind": "fin",
+   "mu": 21,
+   "num_branches": 1,
+   "open_per_point": 33,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 316,
+   "delta_per_point": 404,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x|mu28|d404",
+   "kind": "fin",
+   "mu": 28,
+   "num_branches": 19,
+   "open_per_point": 88,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "937503",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 109,
+   "delta_per_point": 180,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|fin|x + 62500|mu28|d180",
+   "kind": "fin",
+   "mu": 28,
+   "num_branches": 15,
+   "open_per_point": 71,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "933288*z^11 + 511152*z^10 + 255660*z^9 + 256707*z^8 + 465560*z^7 + 552112*z^6 + 983391*z^5 + 646189*z^4 + 143138*z^3 + 557217*z^2 + 123974*z + 228631",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "933288*z^11 + 511152*z^10 + 255660*z^9 + 256707*z^8 + 465560*z^7 + 552112*z^6 + 983391*z^5 + 646189*z^4 + 143138*z^3 + 557217*z^2 + 123974*z + 228631",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 12,
+   "key": "P=0|fin|x^6 + (344204*z + 793898)*x^5 + (945142*z + 826245)*x^4 + (621017*z + 641654)*x^3 + (842676*z + 118604)*x^2 + (232530*z + 565247)*x + (614089*z + 507772)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "196385*z^11 + 942595*z^10 + 157313*z^9 + 959490*z^8 + 533816*z^7 + 778192*z^6 + 701452*z^5 + 792044*z^4 + 257793*z^3 + 105229*z^2 + 266665*z + 469806",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "196385*z^11 + 942595*z^10 + 157313*z^9 + 959490*z^8 + 533816*z^7 + 778192*z^6 + 701452*z^5 + 792044*z^4 + 257793*z^3 + 105229*z^2 + 266665*z + 469806",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 12,
+   "key": "P=0|fin|x^6 + (655799*z + 728680)*x^5 + (54861*z + 155408)*x^4 + (378986*z + 915564)*x^3 + (157327*z + 62563)*x^2 + (767473*z + 170070)*x + (385914*z + 823250)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "branch_sample": [
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "1"
+    }
+   ],
+   "certified_gain_per_point": 245,
+   "delta_per_point": 326,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "P=0|binf|b=inf|mu26|d326",
+   "kind": "binf",
+   "mu": 26,
+   "num_branches": 10,
+   "open_per_point": 81,
+   "regimes": [
+    "b=inf, v(vs) > v(b)"
+   ]
+  },
+  {
+   "branch_sample": [
+    {
+     "R0_pairing_constraint": {
+      "sbar == -1": true,
+      "tbar == 0": false,
+      "tbar == sbar == -1": true
+     },
+     "regime": "R0: v(vs) = 0",
+     "sbar": "1000002",
+     "tbar": "1000002",
+     "vs_bar": "1000002"
+    },
+    {
+     "R0_pairing_constraint": {
+      "sbar == -1": true,
+      "tbar == 0": false,
+      "tbar == sbar == -1": true
+     },
+     "regime": "R0: v(vs) = 0",
+     "sbar": "1000002",
+     "tbar": "1000002",
+     "vs_bar": "1000002"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + 2|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 0,
+   "regimes": [
+    "R0: v(vs) = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "707131*z + 380003",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "707131*z + 380003",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (292872*z + 620000)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "897356*z + 307940",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (102647*z + 692063)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "642589*z + 255913",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (357414*z + 744090)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "357414*z + 111435",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (642589*z + 888568)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "292872*z + 622777",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "292872*z + 622777",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (707131*z + 377226)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "102647*z + 692061",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (897356*z + 307942)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 1,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "166667",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "166667",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + 833336|mu4|d2",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "166663",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "166663",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + 833340|mu4|d2",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  0^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  0^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "930772*z + 723079",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  0^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "930772*z + 723079",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (69231*z + 276924)|mu4|d1",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "484617*z + 553848",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  q2 degenerate (degree 1): a root -> z = inf",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "484617*z + 553848",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (515386*z + 446155)|mu4|d1",
+   "kind": "fin",
+   "mu": 4,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "536813*z + 992192",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 6,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (463190*z + 7811)|mu6|d6",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 1,
+   "open_per_point": 5,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "515386*z + 461541",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "515386*z + 461541",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (484617*z + 538462)|mu6|d2",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "69231*z + 307693",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "69231*z + 307693",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 2,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (930772*z + 692310)|mu6|d2",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 2,
+   "open_per_point": 2,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "64140*z + 448954",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 1,
+   "delta_per_point": 6,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (935863*z + 551049)|mu6|d6",
+   "kind": "fin",
+   "mu": 6,
+   "num_branches": 1,
+   "open_per_point": 5,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^2"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "935863*z + 833794",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "935863*z + 833794",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "935863*z + 833794",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 19,
+   "delta_per_point": 36,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (64140*z + 166209)|mu9|d36",
+   "kind": "fin",
+   "mu": 9,
+   "num_branches": 3,
+   "open_per_point": 17,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^2"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "463190*z + 213058",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "463190*z + 213058",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^2",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "463190*z + 213058",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 19,
+   "delta_per_point": 36,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (536813*z + 786945)|mu9|d36",
+   "kind": "fin",
+   "mu": 9,
+   "num_branches": 3,
+   "open_per_point": 17,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "896626",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "896626",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "896626",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + 103377|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "900652*z + 789195",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "900652*z + 789195",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "900652*z + 789195",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (99351*z + 210808)|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "99351*z + 193089",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "99351*z + 193089",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "99351*z + 193089",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 9,
+   "delta_per_point": 20,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (900652*z + 806914)|mu10|d20",
+   "kind": "fin",
+   "mu": 10,
+   "num_branches": 3,
+   "open_per_point": 11,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  rho^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "315295*z + 255295",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "315295*z + 255295",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "315295*z + 255295",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "315295*z + 255295",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "315295*z + 255295",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  rho^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "591883*z^13 + 332557*z^12 + 100826*z^11 + 302237*z^10 + 994849*z^9 + 235331*z^8 + 8342*z^7 + 991835*z^6 + 517836*z^5 + 806979*z^4 + 743928*z^3 + 801736*z^2 + 959747*z + 769294",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 30,
+   "delta_per_point": 66,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (684708*z + 744708)|mu12|d66",
+   "kind": "fin",
+   "mu": 12,
+   "num_branches": 6,
+   "open_per_point": 36,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "408120*z^13 + 667446*z^12 + 899177*z^11 + 697766*z^10 + 5154*z^9 + 764672*z^8 + 991661*z^7 + 8168*z^6 + 482167*z^5 + 193024*z^4 + 256075*z^3 + 198267*z^2 + 40256*z + 633063",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 30,
+   "delta_per_point": 63,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + (315295*z + 852944)|mu21|d63",
+   "kind": "fin",
+   "mu": 21,
+   "num_branches": 1,
+   "open_per_point": 33,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  PQroot^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "0",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 316,
+   "delta_per_point": 404,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x|mu28|d404",
+   "kind": "fin",
+   "mu": 28,
+   "num_branches": 19,
+   "open_per_point": 88,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  PQroot^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "100000",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 109,
+   "delta_per_point": 180,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|fin|x + 900003|mu28|d180",
+   "kind": "fin",
+   "mu": 28,
+   "num_branches": 18,
+   "open_per_point": 71,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "679818*z^3 + 54941*z^2 + 271559*z + 281243",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "679818*z^3 + 54941*z^2 + 271559*z + 281243",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 4,
+   "key": "Q=0|fin|x^2 + (897994*z + 763268)*x + (855145*z + 142311)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  reg^1  reg^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "290860*z^3 + 844958*z^2 + 289428*z + 489526",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  reg^1  reg^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "290860*z^3 + 844958*z^2 + 289428*z + 489526",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 4,
+   "key": "Q=0|fin|x^2 + (102009*z + 151214)*x + (144858*z + 273166)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "725245*z^9 + 348895*z^8 + 392657*z^7 + 591972*z^6 + 373941*z^5 + 992042*z^4 + 108648*z^3 + 956820*z^2 + 157713*z + 497114",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "725245*z^9 + 348895*z^8 + 392657*z^7 + 591972*z^6 + 373941*z^5 + 992042*z^4 + 108648*z^3 + 956820*z^2 + 157713*z + 497114",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 10,
+   "key": "Q=0|fin|x^5 + (826329*z + 799053)*x^4 + (989957*z + 148178)*x^3 + (56276*z + 270196)*x^2 + (306542*z + 68548)*x + (950359*z + 423211)|mu2|d1",
+   "kind": "fin",
+   "mu": 2,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "R3_reduced_roots": [
+    "rho^2 (R + xi)  rhobar^1  deg2^1"
+   ],
+   "branch_sample": [
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "603038*z^9 + 261494*z^8 + 295228*z^7 + 406268*z^6 + 653236*z^5 + 254008*z^4 + 687629*z^3 + 73527*z^2 + 502285*z + 487128",
+     "tbar": "0",
+     "vs_bar": "0"
+    },
+    {
+     "R3_reduced_roots": "rho^2 (R + xi)  rhobar^1  deg2^1",
+     "regime": "R2/R3: vs_bar = 0",
+     "sbar": "603038*z^9 + 261494*z^8 + 295228*z^7 + 406268*z^6 + 653236*z^5 + 254008*z^4 + 687629*z^3 + 73527*z^2 + 502285*z + 487128",
+     "tbar": "0",
+     "vs_bar": "0"
+    }
+   ],
+   "certified_gain_per_point": 0,
+   "delta_per_point": 1,
+   "distinct_tbar_count": 1,
+   "geom_points": 10,
+   "key": "Q=0|fin|x^5 + (173674*z + 757012)*x^4 + (10046*z + 87902)*x^3 + (943727*z + 607852)*x^2 + (693461*z + 907797)*x + (49644*z + 125347)|mu3|d1",
+   "kind": "fin",
+   "mu": 3,
+   "num_branches": 2,
+   "open_per_point": 1,
+   "regimes": [
+    "R2/R3: vs_bar = 0"
+   ]
+  },
+  {
+   "branch_sample": [
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    },
+    {
+     "(vs/b)bar": "0",
+     "regime": "b=inf, v(vs) > v(b)",
+     "tbar": "0"
+    }
+   ],
+   "certified_gain_per_point": 245,
+   "delta_per_point": 326,
+   "distinct_tbar_count": 1,
+   "geom_points": 2,
+   "key": "Q=0|binf|b=inf|mu26|d326",
+   "kind": "binf",
+   "mu": 26,
+   "num_branches": 14,
+   "open_per_point": 81,
+   "regimes": [
+    "b=inf, v(vs) > v(b)"
+   ]
+  }
+ ],
+ "script_sha256": "e57c7d2ac9b841a3c993b4a1daf2ac97c2e8bbe180c15758f9bd0bc17d5b7e1c",
+ "summary_by_regime_class": {
+  "R0": {
+   "centres": 2,
+   "certified": 4,
+   "delta": 4
+  },
+  "R2/R3": {
+   "centres": 54,
+   "certified": 2208,
+   "delta": 3548
+  },
+  "b=inf, v(vs) > v(b)": {
+   "centres": 2,
+   "certified": 980,
+   "delta": 1304
+  }
+ },
+ "symbolic": {
+  "P=0": {
+   "R3_reduction": "F/pi -> X(z) (z - rho) q2(z; o)",
+   "minpoly": "rho**2 + 6*rho + 25",
+   "q2_coeffs_z2_z1_z0 (mod minpoly(rho))": [
+    "-4*(59*o*rho - 275*o - 75*rho)",
+    "200*(38*o*rho - 150*o - 9*rho)",
+    "-2500*(17*o*rho - 25*o - 3*rho)"
+   ]
+  },
+  "Q=0": {
+   "R3_reduction": "F/pi -> X(z) (z - rho) q2(z; o)",
+   "minpoly": "rho**2 - 6*rho + 25",
+   "q2_coeffs_z2_z1_z0 (mod minpoly(rho))": [
+    "4*(16*o*rho + 350*o - 75*rho)",
+    "-200*(4*o*rho + 150*o + 9*rho)",
+    "-2500*(8*o*rho + 50*o + 3*rho)"
+   ]
+  }
+ },
+ "task": "T5/Target3 regime diagnosis over PQ = 0 (no units credited)"
+}

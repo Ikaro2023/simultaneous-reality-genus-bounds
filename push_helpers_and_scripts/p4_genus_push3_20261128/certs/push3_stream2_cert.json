@@ -1,0 +1,417 @@
+{
+  "by_rule": {
+    "PQ-b0": {
+      "centres": 2,
+      "new_over_push2": 20,
+      "open_after": 0,
+      "open_before": 20
+    },
+    "PQ-inf": {
+      "centres": 2,
+      "new_over_push2": 4,
+      "open_after": 0,
+      "open_before": 4
+    }
+  },
+  "centres": [
+    {
+      "base_pt": 245,
+      "base_tot": 490,
+      "beta": "inf",
+      "cubic_configs": [
+        "25^1 R(rho)^1 reg^1",
+        "25^1 reg^1 reg^1",
+        "25^1 reg^1 rhobar^1",
+        "25^1 reg^2",
+        "25^2 reg^1"
+      ],
+      "d_res": 1,
+      "delta_pt": 326,
+      "delta_tot": 652,
+      "dim_A": 652,
+      "dim_A_plus": 704,
+      "elapsed_sec": 129.07,
+      "ferrari_cubic_verified_all_branches": true,
+      "geo": 2,
+      "h": [
+        25,
+        6,
+        1
+      ],
+      "idx": 28,
+      "kind": "binf",
+      "max_H": 103,
+      "mu": 26,
+      "n_branches": 10,
+      "n_used": 512,
+      "nakayama_layer_passed": true,
+      "new_over_push2": 2,
+      "open_after": 0,
+      "place": "P=0",
+      "pq1_pt": 323,
+      "pq1_tot": 646,
+      "pq2_pt": 325,
+      "pq2_tot": 650,
+      "pq3_pt": 326,
+      "pq3_tot": 652,
+      "push2_generators": [
+        "1/(b*pi)",
+        "V=(V/b)*b",
+        "1/V"
+      ],
+      "push3_branch_orders": {
+        "pi/w": [
+          "0",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3",
+          "4",
+          "1",
+          "1"
+        ]
+      },
+      "push3_min_prec_surplus": {
+        "pi/w": 202
+      },
+      "push3_new_generators": [
+        "pi/w"
+      ],
+      "rule": "PQ-inf",
+      "total_dim": 1304
+    },
+    {
+      "base_pt": 245,
+      "base_tot": 490,
+      "beta": "inf",
+      "cubic_configs": [
+        "25^1 R(rho)^1 reg^1",
+        "25^1 reg^1 reg^1",
+        "25^1 reg^1 rhobar^1",
+        "25^1 reg^1(d2)",
+        "25^1 reg^2",
+        "25^2 reg^1"
+      ],
+      "d_res": 1,
+      "delta_pt": 326,
+      "delta_tot": 652,
+      "dim_A": 652,
+      "dim_A_plus": 704,
+      "elapsed_sec": 143.36,
+      "ferrari_cubic_verified_all_branches": true,
+      "geo": 2,
+      "h": [
+        25,
+        999997,
+        1
+      ],
+      "idx": 28,
+      "kind": "binf",
+      "max_H": 103,
+      "mu": 26,
+      "n_branches": 14,
+      "n_used": 512,
+      "nakayama_layer_passed": true,
+      "new_over_push2": 2,
+      "open_after": 0,
+      "place": "Q=0",
+      "pq1_pt": 323,
+      "pq1_tot": 646,
+      "pq2_pt": 325,
+      "pq2_tot": 650,
+      "pq3_pt": 326,
+      "pq3_tot": 652,
+      "push2_generators": [
+        "1/(b*pi)",
+        "V=(V/b)*b",
+        "1/V"
+      ],
+      "push3_branch_orders": {
+        "pi/w": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3",
+          "4"
+        ]
+      },
+      "push3_min_prec_surplus": {
+        "pi/w": 202
+      },
+      "push3_new_generators": [
+        "pi/w"
+      ],
+      "rule": "PQ-inf",
+      "total_dim": 1304
+    },
+    {
+      "base_pt": 316,
+      "base_tot": 632,
+      "beta": "0",
+      "cubic_configs": [
+        "0^1 oppPQ^1 oppPQ^1",
+        "R(rho)^1 oppPQ^1 oppPQ^1",
+        "inf^1 oppPQ^1 oppPQ^1",
+        "oppPQ^1 oppPQ^1 rhobar^1",
+        "oppPQ^1 oppPQ^2"
+      ],
+      "d_res": 1,
+      "delta_pt": 404,
+      "delta_tot": 808,
+      "dim_A": 808,
+      "dim_A_plus": 864,
+      "elapsed_sec": 157.32,
+      "ferrari_cubic_verified_all_branches": true,
+      "geo": 2,
+      "h": [
+        25,
+        6,
+        1
+      ],
+      "idx": 24,
+      "kind": "fin",
+      "max_H": 65,
+      "mu": 28,
+      "n_branches": 19,
+      "n_used": 256,
+      "nakayama_layer_passed": true,
+      "new_over_push2": 10,
+      "open_after": 0,
+      "place": "P=0",
+      "pq1_pt": 395,
+      "pq1_tot": 790,
+      "pq2_pt": 399,
+      "pq2_tot": 798,
+      "pq3_pt": 404,
+      "pq3_tot": 808,
+      "push2_generators": [
+        "o/pi",
+        "b/pi",
+        "o/V",
+        "V/o",
+        "b/V"
+      ],
+      "push3_branch_orders": {
+        "Dc/(pi+Dc^2)": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1/(Fd+grb1^2)": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "pi*thR": [
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "0",
+          "0",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2"
+        ]
+      },
+      "push3_min_prec_surplus": {
+        "Dc/(pi+Dc^2)": 58,
+        "grb1/(Fd+grb1^2)": 59,
+        "pi*thR": 60
+      },
+      "push3_new_generators": [
+        "pi*thR",
+        "Dc/(pi+Dc^2)",
+        "grb1/(Fd+grb1^2)"
+      ],
+      "rule": "PQ-b0",
+      "total_dim": 1616
+    },
+    {
+      "base_pt": 316,
+      "base_tot": 632,
+      "beta": "0",
+      "cubic_configs": [
+        "0^1 oppPQ^1 oppPQ^1",
+        "R(rho)^1 oppPQ^1 oppPQ^1",
+        "inf^1 oppPQ^1 oppPQ^1",
+        "oppPQ^1 oppPQ^1 rhobar^1",
+        "oppPQ^1 oppPQ^2"
+      ],
+      "d_res": 1,
+      "delta_pt": 404,
+      "delta_tot": 808,
+      "dim_A": 808,
+      "dim_A_plus": 864,
+      "elapsed_sec": 156.61,
+      "ferrari_cubic_verified_all_branches": true,
+      "geo": 2,
+      "h": [
+        25,
+        999997,
+        1
+      ],
+      "idx": 22,
+      "kind": "fin",
+      "max_H": 65,
+      "mu": 28,
+      "n_branches": 19,
+      "n_used": 256,
+      "nakayama_layer_passed": true,
+      "new_over_push2": 10,
+      "open_after": 0,
+      "place": "Q=0",
+      "pq1_pt": 395,
+      "pq1_tot": 790,
+      "pq2_pt": 399,
+      "pq2_tot": 798,
+      "pq3_pt": 404,
+      "pq3_tot": 808,
+      "push2_generators": [
+        "o/pi",
+        "b/pi",
+        "o/V",
+        "V/o",
+        "b/V"
+      ],
+      "push3_branch_orders": {
+        "Dc/(pi+Dc^2)": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "grb1/(Fd+grb1^2)": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "pi*thR": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "0",
+          "0",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2"
+        ]
+      },
+      "push3_min_prec_surplus": {
+        "Dc/(pi+Dc^2)": 58,
+        "grb1/(Fd+grb1^2)": 59,
+        "pi*thR": 60
+      },
+      "push3_new_generators": [
+        "pi*thR",
+        "Dc/(pi+Dc^2)",
+        "grb1/(Fd+grb1^2)"
+      ],
+      "rule": "PQ-b0",
+      "total_dim": 1616
+    }
+  ],
+  "elapsed_sec": 586.54,
+  "f22_negative_selftest_passed": true,
+  "prime": 1000003,
+  "script_sha256": "7e6fdd93298d43158a387a9c8fadb840087cacfd2fd5b7868ce7ff90ef5a0a2b",
+  "stream2_new_over_push2": 24,
+  "stream2_open_after_push3": 0,
+  "stream2_open_before_push3": 24,
+  "task": "Paper 4 Exact Genus Push-3 Stream 2 \u2014 Complete Closure of PQ-inf (4/4) and PQ-b0 (20/20)"
+}

@@ -1,0 +1,98 @@
+{
+  "PQ22_tight_tight_closed_points": [
+    {
+      "b0_Q": "3/16",
+      "b0_mod_p": "937503",
+      "diff_Fp": "108782*rho + 326346",
+      "diff_Qi": "24356988*I/148877",
+      "diff_Qi_norm": "593262864432144/22164361129",
+      "h": [
+        818182,
+        1
+      ],
+      "kappa2_over_B0_rho_Fp": "54391*rho + 180640",
+      "kappa2_over_B0_rhobar_Fp": "945612*rho + 854297",
+      "matches_Q_reduction": true,
+      "nonzero_mod_p": true,
+      "r0_Q": "25/11",
+      "r0_mod_p": "181821",
+      "vanishing": "P"
+    },
+    {
+      "b0_Q": "-3/10",
+      "b0_mod_p": "100000",
+      "diff_Fp": "561070*rho + 316796",
+      "diff_Qi": "3322863*I/97556",
+      "diff_Qi_norm": "11041418516769/9517173136",
+      "h": [
+        857149,
+        1
+      ],
+      "kappa2_over_B0_rho_Fp": "280535*rho + 762167",
+      "kappa2_over_B0_rhobar_Fp": "719468*rho + 445371",
+      "matches_Q_reduction": true,
+      "nonzero_mod_p": true,
+      "r0_Q": "-25/7",
+      "r0_mod_p": "142854",
+      "vanishing": "Q"
+    }
+  ],
+  "PQ22_tight_tight_symbolic": {
+    "A_0t_exact": "1/4 - t^2/6",
+    "A_and_D_even_in_t": true,
+    "D_00_exact": "-5/24",
+    "D_0t_exact": "(3*t^2 - 5)/24",
+    "D_num_at_00": "-40*B0**6",
+    "I1_0_exact": "6*a0 - 4*B1/B0",
+    "I1_independent_of_B2_B3_a1_a2": true,
+    "I_00_exact": "1",
+    "I_0t_exact": "25*(3 - 2*t^2)^3 / (27*(5 - 3*t^2)^2)",
+    "common_unit_den_at_00": "192*B0**6",
+    "ring_of_validity": "O_v[x0, t]_{(m_v, x0, t)} (all rank-one valuations, incl. non-discrete)"
+  },
+  "elapsed_sec": 73.9,
+  "f22_negative_selftest_passed": true,
+  "prime": 1000003,
+  "script_sha256": "2ad1cdc96cdfb6c7f8938fdc566bb1e8c2c9beb8b07f8f98a53b6d8f5f1e3d31",
+  "task": "Paper 4 Exact Genus Push-3 \u2014 Stream 1 Symbolic, Q(i), and Closed-Point Certificates",
+  "valuation_tables": {
+    "PQ11_new_2_all_nonnegative": true,
+    "PQ11_new_2_bounds": {
+      "grb1*V/(gR0*Dc)": {
+        "1a": "0",
+        "1b": "1/3",
+        "2a": "0",
+        "2b-i": "1/2",
+        "2b-ii": "2"
+      },
+      "grb1*w/pi": {
+        "1a": "1",
+        "1b": "0",
+        "2a": "1",
+        "2b-i": "1/2",
+        "2b-ii": "3"
+      }
+    },
+    "PQ22R1_19_generators_all_nonnegative": true,
+    "PQ22R1_new_3_bounds": {
+      "V*Fd*t_in^2/Dc": {
+        "cross_equal_sep": "0",
+        "cross_unequal_12": "0",
+        "cross_unequal_14": "1/2",
+        "within_pole": "0"
+      },
+      "V^2/Dc": {
+        "cross_equal_sep": "0",
+        "cross_unequal_12": "0",
+        "cross_unequal_14": "1",
+        "within_pole": "0"
+      },
+      "a1^4/Dc": {
+        "cross_equal_sep": "0",
+        "cross_unequal_12": "0",
+        "cross_unequal_14": "0",
+        "within_pole": "0"
+      }
+    }
+  }
+}

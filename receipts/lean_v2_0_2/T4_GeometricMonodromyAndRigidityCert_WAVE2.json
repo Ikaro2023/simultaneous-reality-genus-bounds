@@ -1,0 +1,246 @@
+{
+  "slug": "T4_GeometricMonodromyAndRigidityCert",
+  "track": "T4",
+  "toolchain": "4.33.1",
+  "module": "GeometricMonodromyAndRigidityCert",
+  "source_path": "../GeometricMonodromyAndRigidityCert.lean",
+  "source_sha256": "6baa651c7f774a041ddb4815f87d8dc422ca9feed71ff0a67295f5b62b20d4ab",
+  "exported_targets": [
+    "GeometricMonodromyAndRigidityCert.normal_subgroup_eq_top_of_isSwap",
+    "GeometricMonodromyAndRigidityCert.geometric_monodromy_S269_eq_top",
+    "GeometricMonodromyAndRigidityCert.E_r0_factorization",
+    "GeometricMonodromyAndRigidityCert.q267_monic_and_deg",
+    "GeometricMonodromyAndRigidityCert.q267_isCoprime_derivative",
+    "GeometricMonodromyAndRigidityCert.q267_separable",
+    "GeometricMonodromyAndRigidityCert.q267_squarefree",
+    "GeometricMonodromyAndRigidityCert.q267_nodup_roots_over_field",
+    "GeometricMonodromyAndRigidityCert.q267_eval_17723_ne_zero",
+    "GeometricMonodromyAndRigidityCert.E_r0_transverse_branch_derivatives",
+    "GeometricMonodromyAndRigidityCert.mobius_involution_images",
+    "GeometricMonodromyAndRigidityCert.E_R1p_natDegree_and_lc",
+    "GeometricMonodromyAndRigidityCert.E_R1p_isCoprime_derivative",
+    "GeometricMonodromyAndRigidityCert.E_R1p_separable",
+    "GeometricMonodromyAndRigidityCert.E_R1p_squarefree",
+    "GeometricMonodromyAndRigidityCert.E_R1p_nodup_roots_over_field",
+    "GeometricMonodromyAndRigidityCert.E_R2p_natDegree_and_lc",
+    "GeometricMonodromyAndRigidityCert.E_R2p_separable",
+    "GeometricMonodromyAndRigidityCert.ell_quad_R2p25_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_P_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_Q_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_Lm_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_Lp_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_Xi4a_irreducible",
+    "GeometricMonodromyAndRigidityCert.ell_quad_Xi4b_irreducible",
+    "GeometricMonodromyAndRigidityCert.paper4_p4_05c_cert"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "utc_start": "2026-11-27T21:10:09.809125+00:00",
+  "static_audit": {
+    "source_lines": 1289,
+    "source_bytes": 261270,
+    "source_sha256": "6baa651c7f774a041ddb4815f87d8dc422ca9feed71ff0a67295f5b62b20d4ab",
+    "forbidden_hits": {},
+    "clean": true
+  },
+  "lean": {
+    "exit": 0,
+    "sec": 13.863,
+    "warning_or_error_lines": [],
+    "axiom_audit": {
+      "axioms_by_decl": {
+        "GeometricMonodromyAndRigidityCert.normal_subgroup_eq_top_of_isSwap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.geometric_monodromy_S269_eq_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_r0_factorization": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_monic_and_deg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_isCoprime_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_separable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_squarefree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_nodup_roots_over_field": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.q267_eval_17723_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_r0_transverse_branch_derivatives": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.mobius_involution_images": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R1p_natDegree_and_lc": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R1p_isCoprime_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R1p_separable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R1p_squarefree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R1p_nodup_roots_over_field": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R2p_natDegree_and_lc": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.E_R2p_separable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_R2p25_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_P_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_Q_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_Lm_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_Lp_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_Xi4a_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.ell_quad_Xi4b_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GeometricMonodromyAndRigidityCert.paper4_p4_05c_cert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "parsed_count": 26,
+      "expected_count": 26,
+      "missing_targets": [],
+      "extra_targets": [],
+      "wrapped_decls": [
+        "GeometricMonodromyAndRigidityCert.normal_subgroup_eq_top_of_isSwap",
+        "GeometricMonodromyAndRigidityCert.geometric_monodromy_S269_eq_top",
+        "GeometricMonodromyAndRigidityCert.q267_nodup_roots_over_field",
+        "GeometricMonodromyAndRigidityCert.E_r0_transverse_branch_derivatives",
+        "GeometricMonodromyAndRigidityCert.E_R1p_isCoprime_derivative",
+        "GeometricMonodromyAndRigidityCert.E_R1p_nodup_roots_over_field",
+        "GeometricMonodromyAndRigidityCert.ell_quad_R2p25_irreducible"
+      ],
+      "duplicate_decls": [],
+      "all_targets_accounted": true,
+      "unpermitted_axioms": [],
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "clean": true
+    },
+    "olean_sha256": "30fa494b1e5b145732d0748ef508153ef3747508539dd552bf7486bbd2c156b4",
+    "olean_bytes": 4383840,
+    "stderr": ""
+  },
+  "leanchecker": {
+    "exit": 0,
+    "sec": 23.108,
+    "stdout": "",
+    "stderr": ""
+  },
+  "export": {
+    "exit": 0,
+    "sec": 9.893,
+    "bytes": 110528342,
+    "sha256": "d123f408e7283140c2404c0b979162d758f64d08332cfb43091742293007e315",
+    "stderr": ""
+  },
+  "con_leche_verified": {
+    "exit": 0,
+    "sec": 3.527,
+    "stdout": "con-leche: accepted 20549 declarations (--verified)\n",
+    "stderr": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "con_ron_verified": {
+    "exit": 0,
+    "sec": 5.939,
+    "stdout": "con-ron: accepted 20549 declarations (--verified)\n",
+    "stderr": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n"
+  },
+  "nanoda_bin": {
+    "exit": 0,
+    "sec": 7.833,
+    "stdout": "Checked 21734 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+    "stderr": ""
+  },
+  "all_five_passed": true,
+  "utc_end": "2026-11-27T21:11:14.489199+00:00"
+}
